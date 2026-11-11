@@ -62,7 +62,7 @@ Vládce | 5. dům | 5. dům | Radost ze života je silná, {1} přirozeně tvoř
 Vládce | 5. dům | 6. dům | Tvořivost se uplatňuje v práci a každodenních zálibách, často v kontaktu s dětmi, zvířaty nebo ve službě druhým. {1d} prospívá míra v požitcích, zábava by neměla vytlačit odpočinek.
 Vládce | 5. dům | 7. dům | Láska a partnerství se spojují, {1} hledá vztah plný radosti, hry a porozumění. Pozornost si zaslouží rovnováha mezi partnerem nebo partnerkou a dětmi.
 Vládce | 5. dům | 8. dům | Láska a tvorba jdou do hloubky a {1} prožívá vztahy naplno a s velkou vášní. Tvořivost se {1:mu|jí} obnovuje, když nechá odejít staré zvyklosti a pustí se do něčeho skutečně nového. Pozor si dát na žárlivost v lásce, druhému je potřeba nechat volnost a nespojovat radost s kontrolou.
-Vládce | 5. dům | 9. dům | Radost přináší poznání, cesty a cizí kultury, {1} může učit, publikovat nebo najít lásku daleko od domova. Děti často přinášejí potěšení svým studiem a rozhledem.
+Vládce | 5. dům | 9. dům | Radost přináší poznání, cesty a cizí kultury, {1} může učit, publikovat nebo najít lásku daleko od domova. Studium a hledání smyslu {1:ho|ji} opravdu baví. Když si děti hledají vlastní přesvědčení, potřebují od {1:něj|ní} volnost.
 Vládce | 5. dům | 10. dům | Tvorba se stává povoláním a {1} může být vidět v umění, sportu, divadle nebo práci s mládeží. Důležité je, aby pracovní úspěch nevzal hře její lehkost.
 Vládce | 5. dům | 11. dům | Přátelé a radost patří k sobě, {1} se baví ve společnosti a přátelství {1:mu|jí} může přinést i lásku. Spolky a tvůrčí skupiny {1:mu|jí} pomáhají k naplnění přání.
 Vládce | 5. dům | 12. dům | Láska a tvorba mají skrytou podobu, {1} tvoří v soukromí a může mít tajné záliby či city. Tvorba potřebuje klid, časem ale stojí za to vyjít s ní i s vlastní radostí na světlo.
@@ -95,7 +95,7 @@ Vládce | 7. dům | 12. dům | Vztah má skrytou nebo obětavou stránku, {1} v 
 
 Vládce | 8. dům | 1. dům | Hloubka, proměny a cizí prostředky přímo formují {1a}, {1:který bývá silný|která bývá silná} v krizích a umí spravovat majetek druhých. Učí se nedržet kontrolu za každou cenu.
 Vládce | 8. dům | 2. dům | Vlastní příjmy se opírají o peníze druhých, partnerské prostředky, dědictví nebo správu cizích záležitostí. {1} umí vymáhat pohledávky, v dluzích a závazcích ale potřebuje mít jasno.
-Vládce | 8. dům | 3. dům | Mysl se zabývá tím, co je skryté, {1} zkoumá, ptá se a nebojí se těžkých rozhovorů. Citlivé bývají vztahy se sourozenci a na cestách je na místě opatrnost.
+Vládce | 8. dům | 3. dům | Mysl se zabývá tím, co je skryté, {1} zkoumá, ptá se a nebojí se těžkých rozhovorů. Dokáže otevřeně mluvit i o věcech, o kterých se jinde mlčí, a tím druhým pomáhá. Citlivé bývají vztahy se sourozenci a o hlubokých otázkách se vyplatí mluvit s ohledem na druhé.
 Vládce | 8. dům | 4. dům | Hlubší rodinné otázky a majetek po předcích mají v životě důležité místo, {1} může získat nemovitost děděním. Uleví se {1:mu|jí}, když se vyrovná s rodinnou minulostí a ponese ji lehčeji.
 Vládce | 8. dům | 5. dům | Tvorba a láska mají silný náboj a {1} v nich hledá intenzitu. Aby tvořivost rostla, potřebuje čas od času opustit staré vzorce a pustit se do něčeho nového. U riskantních investic a sázek je na místě opatrnost.
 Vládce | 8. dům | 6. dům | Práce se může týkat krizí, výzkumu nebo správy cizího majetku, často i zdraví a léčení. {1} stále hledá, jak své postupy a dovednosti zlepšit, a tím obnovuje i sebe. Dobře {1:mu|jí} dělá dbát na rezervy sil, nepřehlížet únavu a chránit si příjem z práce jasnými dohodami.

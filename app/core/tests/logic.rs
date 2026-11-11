@@ -315,14 +315,14 @@ mod vyklady {
     }
 
     #[test]
-    fn aspect_uses_own_text_or_falls_back() {
+    fn aspect_uses_own_text() {
         let own = texts::aspect("Slunce", "Saturn", "Kvadratura").unwrap();
         let close = only(natal_aspects(&[aspect(0, 6, 2, 1.0)]));
         assert!(close.starts_with(own) && close.contains("těsný"), "{close}");
         let wide = only(natal_aspects(&[aspect(0, 6, 2, 6.0)]));
         assert!(wide.contains("volný"), "{wide}");
-        let old = only(natal_aspects(&[aspect(12, 13, 0, 3.0)]));
-        assert!(old.starts_with("Vnější projev"), "{old}");
+        // Ascendent and MC never meet, so there is no text and nothing composed in its place.
+        assert!(natal_aspects(&[aspect(12, 13, 0, 3.0)]).items.is_empty());
     }
 
     #[test]
@@ -350,9 +350,8 @@ mod vyklady {
     }
 
     #[test]
-    fn preposition_before_sibilant() {
-        let t = only(active_moving(&[aspect(1, 10, 0, 3.0)], "", "Bez textu"));
-        assert!(t.contains("se starými ranami"), "{t}");
+    fn unknown_family_shows_nothing() {
+        assert!(active_moving(&[aspect(1, 10, 0, 3.0)], "", "Bez textu").items.is_empty());
     }
 }
 

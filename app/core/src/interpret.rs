@@ -1,6 +1,5 @@
-//! Czech interpretation texts, rewritten from Astrolog's intrpret.cpp and data.cpp tables.
-//! Astrolog glues English fragments together; Czech grammar would break that, so subjects are
-//! always plural noun pairs and signs are adverbs, which avoids gender agreement entirely.
+//! Builds the reading sections from the hand-written texts in `data/vyklady`.
+//! Every combination the app can show has its own text (tests/pokryti.rs checks it), so nothing is composed here.
 use crate::aspects::Aspect;
 use crate::chart::{Body, Chart};
 use crate::data::*;
@@ -9,89 +8,6 @@ use crate::names::{self, Name};
 use crate::search::Hit;
 use crate::texts;
 use serde::Serialize;
-
-/// (nominative, instrumental) per object in `OBJECTS` order.
-pub const PARTS: [(&str, &str); 14] = [
-    ("Vůle a vědomí sebe sama", "vůlí a vědomím sebe sama"),
-    ("City a nálady", "city a náladami"),
-    ("Myšlení a komunikace", "myšlením a komunikací"),
-    ("Láska a smysl pro krásu", "láskou a smyslem pro krásu"),
-    ("Energie a průbojnost", "energií a průbojností"),
-    ("Optimismus a touha po růstu", "optimismem a touhou po růstu"),
-    ("Disciplína a smysl pro odpovědnost", "disciplínou a smyslem pro odpovědnost"),
-    ("Originalita a touha po svobodě", "originalitou a touhou po svobodě"),
-    ("Intuice a duchovní citlivost", "intuicí a duchovní citlivostí"),
-    ("Vnitřní síla a schopnost proměny", "vnitřní silou a schopností proměny"),
-    ("Staré rány a schopnost léčit", "starými ranami a schopností léčit"),
-    ("Životní směr a karmické úkoly", "životním směrem a karmickými úkoly"),
-    ("Vnější projev a první dojem", "vnějším projevem a prvním dojmem"),
-    ("Pověst a společenské postavení", "pověstí a společenským postavením"),
-];
-
-pub const SIGN_STYLE: [&str; 12] = [
-    "rázně, energicky, přímo a odvážně",
-    "prakticky, často skepticky a tvrdohlavě",
-    "zvídavě, vtipně, bystře a přizpůsobivě",
-    "hloubavě, citově a ochranitelsky",
-    "hrdě, společensky, dramaticky a důstojně",
-    "analyticky, kriticky, skromně a ochotně",
-    "laskavě, tolerantně, často váhavě a se smyslem pro krásu",
-    "pronikavě, podezíravě a hloubavě",
-    "žoviálně, otevřeně a svobodomyslně",
-    "pilně, prakticky a disciplinovaně",
-    "pokrokově, nevyzpytatelně, idealisticky a vynalézavě",
-    "obrazotvorně, nepozemsky a vnímavě",
-];
-
-pub const SIGN_DESIRE: [&str; 12] = [
-    "hledají dobrodružství a výzvy",
-    "touží po klidu a vnitřním míru",
-    "vyhledávají informace",
-    "chtějí vnitřní i vnější bezpečí",
-    "touží po sebevyjádření",
-    "usilují o dokonalost",
-    "hledají rovnováhu, vztah a klid",
-    "touží po proměně a odložení vnějších masek",
-    "hledají smysl a nové zkušenosti",
-    "usilují o soustředění a osobní integritu",
-    "touží po jedinečnosti",
-    "hledají přesah sebe sama",
-];
-
-/// Genitive, follows "v oblasti".
-pub const HOUSE_AREA: [&str; 12] = [
-    "budování vlastní identity",
-    "sebehodnocení a hmotného zabezpečení",
-    "komunikace s okolím",
-    "představivosti, vnitřních pocitů a domácího života",
-    "radosti, potěšení a tvořivého vyjádření",
-    "práce a pocitu vlastní užitečnosti",
-    "osobních vztahů a blízkosti",
-    "sexuality, smrti, okultna a dalších těžko uchopitelných témat",
-    "změn, objevování a vybočení ze stereotypu",
-    "kariéry, společenského postavení a osudu",
-    "budoucnosti, životních cílů, přátel a skupin",
-    "toho, co osobnost narušuje nebo od ní odvádí",
-];
-
-/// Verb with `{}` for the strength word, per major aspect, then the wording for each strength.
-pub const ASPECT_VERB: [(&str, [&str; 3]); 5] = [
-    ("{}splývají s", ["vždy ", "", "částečně "]),
-    ("se {}střetávají a jsou v napětí s", ["vždy ", "", "občas "]),
-    ("jsou {}v rozporu s", ["nesmiřitelně ", "", "poněkud "]),
-    ("jsou {}v souladu s", ["vždy ", "", "do jisté míry "]),
-    ("mají {}příležitostí k růstu a výměně ve vztahu s", ["hodně ", "", "několik "]),
-];
-
-pub const ASPECT_MINOR: &str = "jsou v jemném, méně výrazném vztahu s";
-
-pub const ASPECT_NOTE: [&str; 5] = [
-    "Obě části mají v osobnosti výrazné místo.",
-    "Je třeba hledat rovnováhu.",
-    "Přizpůsobit se musejí obě strany.",
-    "",
-    "",
-];
 
 /// What a reading item points at in the wheel, so the UI can highlight it.
 /// `outer` bodies are in the outer ring of a double wheel; `line` is an aspect (a, b) as drawn.
@@ -128,43 +44,8 @@ pub struct Section {
     pub items: Vec<Item>,
 }
 
-fn verb(asp: usize, strength: usize) -> String {
-    match ASPECT_VERB.get(asp) {
-        Some((v, words)) => v.replace("{}", words[strength]),
-        None => ASPECT_MINOR.to_string(),
-    }
-}
-
-/// Astrolog: every 2.5 degrees of orb weakens the wording (nOrb).
-fn strength(orb: f64) -> usize {
-    ((orb / 2.5) as usize).min(2)
-}
-
 fn has_house(b: &Body) -> bool {
     !matches!(OBJECTS[b.index].kind, ObjKind::Asc | ObjKind::Mc)
-}
-
-fn sign_sentence(b: &Body) -> String {
-    let very = if (b.lon % 30.0) < 10.0 { "velmi " } else { "" };
-    format!("{} se projevují {very}{}; {}.", PARTS[b.index].0, SIGN_STYLE[b.sign], SIGN_DESIRE[b.sign])
-}
-
-fn dignity_sentence(b: &Body) -> &'static str {
-    match b.dignity {
-        Some('R') => " Je to výrazná část osobnosti.",
-        Some('d') => " V osobnosti to hraje spíše menší roli.",
-        Some('X') => " Tuto stránku lze projevit snadno.",
-        Some('f') => " Tuto stránku je těžší projevit.",
-        _ => "",
-    }
-}
-
-fn retro_note(b: &Body) -> &'static str {
-    if b.retro && b.index != OBJECTS.iter().position(|o| o.id == "node").unwrap() {
-        "nezávisle, spíše dovnitř a uzavřeně, a to "
-    } else {
-        ""
-    }
 }
 
 fn placement_title(b: &Body) -> String {
@@ -177,7 +58,7 @@ fn placement_title(b: &Body) -> String {
 }
 
 /// Which family of hand-written texts a chart uses. Radix texts speak about a birth,
-/// so solar returns and composites have their own, and fall back to composed sentences.
+/// so solar returns, lunar returns and composites have their own.
 #[derive(Clone, Copy, PartialEq)]
 pub enum Kind {
     Radix,
@@ -195,11 +76,6 @@ impl Kind {
             Kind::Composite => "Složený | ",
         }
     }
-
-    /// Returns show only their own texts; a sentence composed for a birth would not fit a year or a month.
-    fn own_texts_only(self) -> bool {
-        matches!(self, Kind::Solar | Kind::Lunar)
-    }
 }
 
 pub fn placements(c: &Chart) -> Section {
@@ -215,26 +91,18 @@ fn placement_section(c: &Chart, kind: Kind) -> Section {
     let items = c
         .bodies
         .iter()
-        .map(|b| {
-            let own_sign = texts::sign(&format!("{p}{}", b.name), b.sign_name);
-            let mut text = own_sign.map(str::to_string).unwrap_or_else(|| if kind.own_texts_only() { String::new() } else { sign_sentence(b) });
+        .filter_map(|b| {
+            // Returns read the sign only for the angles (and the Moon of a solar return); a body
+            // without a house then has nothing of its own to say and is left out.
+            let mut parts: Vec<&str> = texts::sign(&format!("{p}{}", b.name), b.sign_name).into_iter().collect();
             if let (Some(h), true) = (b.house, has_house(b)) {
-                match texts::house(&format!("{p}{}", b.name), h) {
-                    Some(t) => text = format!("{text} {t}").trim_start().to_string(),
-                    None if !kind.own_texts_only() => text += &format!(" Nejčastěji se to projeví {}v oblasti {}.", retro_note(b), HOUSE_AREA[h - 1]),
-                    None => {}
-                }
-            }
-            if own_sign.is_none() && !kind.own_texts_only() {
-                text += dignity_sentence(b);
+                parts.extend(texts::house(&format!("{p}{}", b.name), h));
             }
             if let (true, Kind::Radix, Some(t)) = (b.retro, kind, texts::get(&format!("{} | Zpětný pohyb", b.name))) {
-                text += &format!(" {t}");
+                parts.push(t);
             }
-            Item { title: placement_title(b), text, mark: Mark::body(b.index, b.house.filter(|_| has_house(b))) }
+            (!parts.is_empty()).then(|| Item { title: placement_title(b), text: parts.join(" "), mark: Mark::body(b.index, b.house.filter(|_| has_house(b))) })
         })
-        // A return without its own text for a body leaves it out rather than showing a bare title.
-        .filter(|i| !(kind.own_texts_only() && i.text.trim().is_empty()))
         .collect();
     Section { title: "Planety ve znameních a domech".into(), items }
 }
@@ -248,24 +116,8 @@ fn exactness(a: &Aspect) -> &'static str {
     }
 }
 
-/// Czech preposition "s" becomes "se" before s, š, z, ž.
-fn with(verb: &str, tail: &str) -> String {
-    let needs_e = tail.chars().next().is_some_and(|c| "sšzž".contains(c));
-    match verb.strip_suffix(" s") {
-        Some(stem) if needs_e => format!("{stem} se {tail}"),
-        _ => format!("{verb} {tail}"),
-    }
-}
-
 fn aspect_title(a: &Aspect) -> String {
     format!("{} – {} – {} (orb {:.1}°)", a.a_name, a.aspect_name.to_lowercase(), a.b_name, a.orb)
-}
-
-fn note_of(asp: usize) -> String {
-    match ASPECT_NOTE.get(asp) {
-        Some(n) if !n.is_empty() => format!(" {n}"),
-        _ => String::new(),
-    }
 }
 
 pub fn natal_aspects(list: &[Aspect]) -> Section {
@@ -277,37 +129,26 @@ pub fn aspects_of(list: &[Aspect], kind: Kind) -> Section {
 }
 
 fn aspect_section(list: &[Aspect], kind: Kind) -> Section {
-    let own = |a: &&Aspect| texts::aspect(&format!("{}{}", kind.prefix(), a.a_name), a.b_name, a.aspect_name).is_some();
     let items = list
         .iter()
-        .filter(|a| !kind.own_texts_only() || own(a))
-        .map(|a| Item {
-            title: aspect_title(a),
-            mark: Mark::aspect(a.a, a.b, false, false),
-            text: match texts::aspect(&format!("{}{}", kind.prefix(), a.a_name), a.b_name, a.aspect_name) {
-                Some(t) => format!("{t}{}", exactness(a)),
-                None => format!("{} {}.{}", PARTS[a.a].0, with(&verb(a.aspect_index, strength(a.orb)), PARTS[a.b].1), note_of(a.aspect_index)),
-            },
+        .filter_map(|a| {
+            let t = texts::aspect(&format!("{}{}", kind.prefix(), a.a_name), a.b_name, a.aspect_name)?;
+            Some(Item { title: aspect_title(a), mark: Mark::aspect(a.a, a.b, false, false), text: format!("{t}{}", exactness(a)) })
         })
         .collect();
     Section { title: "Aspekty".into(), items }
 }
 
 /// One line about a moving body touching a natal point; shared by transits and progressions.
-fn moving_text(family: &str, mover: usize, asp: usize, natal: usize, adjective: &str) -> String {
+fn moving_text(family: &str, mover: usize, asp: usize, natal: usize) -> Option<&'static str> {
     let axis = matches!(OBJECTS[mover].kind, ObjKind::Asc | ObjKind::Mc);
     let family = if family == PROGRESSION_FAST_AXES && !axis { PROGRESSION } else { family };
-    if let Some(t) = texts::aspect(&format!("{family} | {}", OBJECTS[mover].name), OBJECTS[natal].name, ASPECTS[asp].name) {
-        return t.to_string();
-    }
-    let tail = if mover == natal { format!("stejnou oblastí v {adjective}") } else { format!("{} v {adjective}", PARTS[natal].1) };
-    let note = if asp == 0 { " Tato část osobnosti bude silně ovlivněna.".to_string() } else { note_of(asp) };
-    format!("{} {}.{}", PARTS[mover].0, with(&verb(asp, 1), &tail), note)
+    texts::aspect(&format!("{family} | {}", OBJECTS[mover].name), OBJECTS[natal].name, ASPECTS[asp].name)
 }
 
 pub const TRANSIT: &str = "Tranzit";
 pub const PROGRESSION: &str = "Progrese";
-/// Astrolog's axes circle the chart once a year, so their contacts last days and have their own texts.
+/// Daily-progressed axes circle the chart once a year, so their contacts last days and have their own texts.
 /// Planets move the same under both methods and read the plain progression texts.
 const PROGRESSION_FAST_AXES: &str = "Progrese denní";
 
@@ -316,13 +157,13 @@ pub fn progression_family(s: &Settings) -> &'static str {
 }
 
 pub fn transit_text(h: &Hit, family: &str) -> String {
-    moving_text(family, h.mover, h.aspect, h.natal, "radixu")
+    moving_text(family, h.mover, h.aspect, h.natal).unwrap_or_default().to_string()
 }
 
 pub fn active_moving(list: &[Aspect], title: &str, family: &str) -> Section {
     let items = list
         .iter()
-        .map(|a| Item { title: aspect_title(a), text: moving_text(family, a.a, a.aspect_index, a.b, "radixu"), mark: Mark::aspect(a.a, a.b, true, false) })
+        .filter_map(|a| Some(Item { title: aspect_title(a), text: moving_text(family, a.a, a.aspect_index, a.b)?.to_string(), mark: Mark::aspect(a.a, a.b, true, false) }))
         .collect();
     Section { title: title.into(), items }
 }
@@ -338,46 +179,29 @@ pub fn overlay(guest: &Chart, host: &Chart, owner: &Name, host_person: &Name, dr
         .filter_map(|b| {
             let h = crate::chart::house_of(b.lon, host.cusps.as_ref()?);
             let mark = if drawn { Mark { outer: vec![b.index], house: Some(h), ..Default::default() } } else { Mark::body(b.index, None) };
-            if let Some(t) = texts::house(&format!("Synastrie dům | {}", b.name), h) {
-                return Some(Item { title: format!("{} ({who}) {}, {h}. dům ({host_name})", b.name, SIGNS_LOC[b.sign]), text: names::fill(t, owner, host_person), mark });
-            }
-            let mut text = format!("{who}: {}", lower_first(&sign_sentence(b)));
-            text += &format!(" {host_name} to pocítí v oblasti {}.", HOUSE_AREA[h - 1]);
-            match b.dignity {
-                Some('X') => text += " Působí to harmonicky.",
-                Some('f') => text += " Působí to spíše nesouladně.",
-                _ => {}
-            }
-            Some(Item { title: format!("{} ({who}) {}, {h}. dům ({host_name})", b.name, SIGNS_LOC[b.sign]), text, mark })
+            let t = texts::house(&format!("Synastrie dům | {}", b.name), h)?;
+            Some(Item { title: format!("{} ({who}) {}, {h}. dům ({host_name})", b.name, SIGNS_LOC[b.sign]), text: names::fill(t, owner, host_person), mark })
         })
         .collect();
     Section { title: format!("Planety {} v domech {}", owner.gen(), host_person.gen()), items }
 }
 
-fn lower_first(s: &str) -> String {
-    let mut c = s.chars();
-    match c.next() {
-        Some(f) => f.to_lowercase().chain(c).collect(),
-        None => String::new(),
-    }
-}
-
 /// A synastry pair reads the same both ways, so its key keeps the bodies in table order.
-fn relation_text(x: &Aspect, a: &Name, b: &Name) -> String {
+fn relation_text(x: &Aspect, a: &Name, b: &Name) -> Option<String> {
     let (first, second, one, other) = if x.a <= x.b { (x.a_name, x.b_name, a, b) } else { (x.b_name, x.a_name, b, a) };
-    match texts::aspect(&format!("Synastrie | {first}"), second, x.aspect_name) {
-        Some(t) => format!("{}{}", names::fill(t, one, other), exactness(x)),
-        None => format!("{} ({}) {} ({}).{}", PARTS[x.a].0, a.nom(), with(&verb(x.aspect_index, strength(x.orb)), PARTS[x.b].1), b.nom(), note_of(x.aspect_index)),
-    }
+    let t = texts::aspect(&format!("Synastrie | {first}"), second, x.aspect_name)?;
+    Some(format!("{}{}", names::fill(t, one, other), exactness(x)))
 }
 
 pub fn relation_aspects(list: &[Aspect], a: &Name, b: &Name) -> Section {
     let items = list
         .iter()
-        .map(|x| Item {
-            title: format!("{} ({}) – {} – {} ({}), orb {:.1}°", x.a_name, a.nom(), x.aspect_name.to_lowercase(), x.b_name, b.nom(), x.orb),
-            text: relation_text(x, a, b),
-            mark: Mark::aspect(x.a, x.b, false, true),
+        .filter_map(|x| {
+            Some(Item {
+                title: format!("{} ({}) – {} – {} ({}), orb {:.1}°", x.a_name, a.nom(), x.aspect_name.to_lowercase(), x.b_name, b.nom(), x.orb),
+                text: relation_text(x, a, b)?,
+                mark: Mark::aspect(x.a, x.b, false, true),
+            })
         })
         .collect();
     Section { title: "Aspekty mezi horoskopy".into(), items }

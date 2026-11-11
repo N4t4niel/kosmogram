@@ -507,7 +507,7 @@ const HELP_TOPICS = [
     summary: "Jak texty vznikly a jak je číst.",
     keys: "výklad texty původ interpretace zdraví předpověď",
     html: `
-<p>Výklady jsou vlastní české texty napsané pro tento program. Obecně známé astrologické významy jsou v nich popsané nově vlastními slovy, nejsou překladem ani převyprávěním žádného cizího textu. Pokud výklad pro nějakou kombinaci chybí, program použije krátkou větu složenou podle původního Astrologu.</p>
+<p>Výklady jsou vlastní české texty napsané pro tento program. Obecně známé astrologické významy jsou v nich popsané nově vlastními slovy, nejsou překladem ani převyprávěním žádného cizího textu. Každá kombinace, kterou program ukazuje, má vlastní text.</p>
 <p>Texty popisují <b>oblasti pozornosti a sklony</b>. Nepředpovídají události, nestanovují diagnózy a nenahrazují lékaře, právníka ani jiného odborníka. Stejná konstelace se u různých lidí projevuje různě.</p>
 <p>Autoři se v detailech liší a astrologie není ověřená vědecká metoda. Berte texty jako podnět k přemýšlení.</p>`,
   },
@@ -519,7 +519,7 @@ const HELP_TOPICS = [
 <p>Program je svobodný software pod licencí <b>GNU GPL verze 2 nebo novější</b>. Smíte ho používat, kopírovat a dál šířit. Protože obsahuje knihovny pod licencí Apache 2.0, šíří se sestavený program podle GPL verze 3, což tato licence dovoluje. Program je bez jakékoli záruky. Zdrojový kód je veřejně na GitHubu: github.com/N4t4niel/kosmogram.</p>
 <h3>Z čeho program vychází</h3>
 <dl>
-  <dt>Astrolog</dt><dd>Kosmogram je samostatná česká verze, ne původní program. Výpočty, tabulky a složené věty výkladu vychází z programu Astrolog 8.00, jehož autorem je Walter D. Pullen (astrolog.org). Upozornění autora je níže beze změny.</dd>
+  <dt>Astrolog</dt><dd>Kosmogram je samostatná česká verze, ne původní program. Výpočty a tabulky vychází z programu Astrolog 8.00, jehož autorem je Walter D. Pullen (astrolog.org). Upozornění autora je níže beze změny.</dd>
   <dt>Polohy těles</dt><dd>NASA JPL, data DE440 a Horizons.</dd>
   <dt>Precese a nutace</dt><dd>Modely IAU, koeficienty z knihovny ERFA odvozené z IAU SOFA, licence BSD.</dd>
   <dt>Místa</dt><dd>GeoNames (geonames.org), licence CC BY 4.0. Data jsou upravená: výběr obydlených míst a česká jména.</dd>

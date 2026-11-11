@@ -299,3 +299,448 @@ Progrese | Jupiter | Saturn | Seskvikvadrát | Velké plány se po léta poměř
 Progrese | Jupiter | Uran | Kvinkunx | Touha po velkém průlomu a každodenní život se dlouho nesnášejí a {1} si musí pořád znovu ujasňovat, kolik volnosti si může dovolit.
 Progrese | Jupiter | Uran | Polosextil | Nová cesta nebo nečekaná šance se otvírá pozvolna a {1} ji využije, když se nebude bát vyzkoušet něco neobvyklého a vydrží u toho.
 Progrese | Jupiter | Uran | Polokvadrát | Bezmezný optimismus a neklid po celá léta tlačí k velkým změnám, a i šťastný zvrat přitom potřebuje rozvahu.
+Progrese | Jupiter | Uran | Seskvikvadrát | Netrpělivá touha po velkém obratu se po celá léta hromadí a svádí {1a} k přehnaným skokům, takže nejvíc získá, když každou novou svobodu dobuduje dřív, než se pustí do další.
+Progrese | Jupiter | Neptun | Kvinkunx | Ideály a všední povinnosti jdou po řadu let každé jinudy, takže {1} stále dolaďuje, kolik důvěry, času a peněz věnuje dobré věci a kolik si ponechá pro vlastní život.
+Progrese | Jupiter | Neptun | Polosextil | Zájem o víru, umění nebo pomoc druhým se v delším úseku života pozvolna rozvíjí, nedostaví se ale sám od sebe a {1} pro něj musí udělat vědomý krok.
+Progrese | Jupiter | Neptun | Polokvadrát | Pod povrchem se léta hromadí neklid z toho, že skutečnost nedosahuje snů, a ten tlak {1a} žene k velkorysým gestům, která je lepší nejdřív přepočítat.
+Progrese | Jupiter | Neptun | Seskvikvadrát | Zklamání z osoby nebo myšlenky, které {1} {1:věřil|věřila}, může během těchto let vyvolat přehnanou reakci, a tak pomáhá oddělit skutečnou ztrátu od rozbitého obrazu.
+Progrese | Jupiter | Pluto | Kvinkunx | Přesvědčení a skrytá potřeba vlivu se v delším období nedají snadno sladit, takže {1} stále přehodnocuje, za čím jde z víry a za čím z touhy mít věci ve své moci.
+Progrese | Jupiter | Pluto | Polosextil | Hlubší pohled na vlastní přesvědčení se otevírá pomalu a {1} se k němu dostává vytrvalým studiem a otázkami, které si dřív {1:netroufal|netroufala} položit.
+Progrese | Jupiter | Pluto | Polokvadrát | Vnitřní tlak dokázat něco velkého {1a} po celá léta žene k rozmachu a úkolem je nezaměnit sílu přesvědčení za právo rozhodovat za druhé.
+Progrese | Jupiter | Pluto | Seskvikvadrát | Ambice se v tomto dlouhém úseku snadno vyhrotí do krajnosti a {1} pod tlakem okolností reaguje silněji, než věc žádá, takže prospívá odstup a ochota ustoupit.
+Progrese | Jupiter | Chiron | Kvinkunx | Hledání smyslu a staré místo pochybností o sobě se léta nedají spojit a {1} se učí, kdy dát přednost vlastní víře a kdy přijmout radu, aniž by {1:ztratil|ztratila} půdu pod nohama.
+Progrese | Jupiter | Chiron | Polosextil | Z vlastní zkušenosti s nejistotou se v průběhu let rodí porozumění pro druhé, cesta k němu ale vede přes úsilí a ochotu znovu se učit.
+Progrese | Jupiter | Chiron | Polokvadrát | Nadšení pro velký smysl a stará pochybnost o sobě se řadu let tlačí proti sobě, a dokud {1} nenajde víru, která obstojí i bez přehánění, nedá {1:mu|jí} to pokoj.
+Progrese | Jupiter | Chiron | Seskvikvadrát | Otřes důvěry v učitele, víru nebo vlastní přesvědčení může v tomto období zasáhnout hlouběji, než by se čekalo, a {1} z něj vychází silnější, když si nezačne hned stavět nový idol.
+Progrese | Jupiter | Severní uzel | Kvinkunx | Lákavé možnosti a směr, kterým má život vést, se po dlouhý čas rozcházejí a {1} musí neustále přeskupovat, které nabídky přijme a které nechá být.
+Progrese | Jupiter | Severní uzel | Polosextil | Lidé, kteří rozšiřují obzor, se v těchto letech objevují nenápadně a užitek z nich má {1}, jen když je {1:sám|sama} vyhledá a vydrží se od nich učit.
+Progrese | Jupiter | Severní uzel | Polokvadrát | Pohodlné jistoty, které připomíná Jižní uzel, a chuť růst se léta přetahují a {1} stojí před otázkou, co z dosavadního přesvědčení vezme s sebou.
+Progrese | Jupiter | Severní uzel | Seskvikvadrát | Velkorysé spolupráce a sliby se v delším úseku snadno přeženou a {1} se pod jejich tlakem učí vybírat spojence podle cesty, ne podle toho, co hned nabízejí.
+Progrese | Jupiter | Ascendent | Kvinkunx | Ochota pomáhat každému a péče o vlastní záležitosti se po řadu let nedají srovnat najednou a {1} se v jednání s lidmi učí, komu a kolik nabídnout.
+Progrese | Jupiter | Ascendent | Polosextil | Vstřícnost k novým lidem se během let pozvolna rozvíjí, i když první kroky stojí úsilí, a každé další setkání {1d} přidá na jistotě.
+Progrese | Jupiter | Ascendent | Polokvadrát | Chuť zapůsobit a být {1:oblíbený|oblíbená} se v delším období stupňuje k velkým slibům, takže {1} poznává, že velkorysost ve vystupování musí mít krytí v činech.
+Progrese | Jupiter | Ascendent | Seskvikvadrát | Ve vztazích se léta snadno slibuje víc, než je možné dodržet, a když se to ukáže, {1} reaguje přehnaně, a proto je moudré říkat ano až po rozmyšlení.
+Progrese | Jupiter | Medium coeli | Kvinkunx | Studium, cesty nebo vedlejší zájmy se po řadu let hlásí o místo vedle povolání a {1} je musí stále přerovnávat, protože jedno s druhým nemá mnoho společného.
+Progrese | Jupiter | Medium coeli | Polosextil | Dobré jméno v práci se rozšiřuje pozvolna, a když {1} vytrvá a dál se učí, začnou se během let otevírat dveře, které dřív zůstávaly zavřené.
+Progrese | Jupiter | Medium coeli | Polokvadrát | Ctižádost v delším úseku tlačí ke změně postavení a {1} cítí, že na současném místě už neroste, jen je potřeba odlišit skutečnou příležitost od netrpělivosti.
+Progrese | Jupiter | Medium coeli | Seskvikvadrát | Úspěch v povolání může přijít s velkými nároky, a když {1} pod tlakem nabere příliš mnoho, je dobré včas vrátit tempo do rozumných mezí.
+Progrese | Saturn | Slunce | Kvinkunx | {1} po velkou část dospělosti nese povinnosti, které s {1:jeho|jejími} osobními touhami nemají mnoho společného, a stále se učí rozpoznat, kdy říct ne a kdy úkol přijmout.
+Progrese | Saturn | Slunce | Polosextil | Vážnost a smysl pro zodpovědnost se do sebevědomí vkládají pomalu, během mnoha let, a {1} z nich čerpá oporu, když přijme i práci, kterou by dřív {1:obešel|obešla}.
+Progrese | Saturn | Slunce | Polokvadrát | Pocit, že {1} musí vše nést {1:sám|sama}, po desetiletí sílí, až {1:ho|ji} přiměje uspořádat síly a přestat se prodírat přes vlastní únavu.
+Progrese | Saturn | Slunce | Seskvikvadrát | Přetížení a dojem, že snaha nestačí, mohou mnoho let vyvolávat prudké reakce na drobné překážky, a {1} se pod tímto tlakem učí trpělivosti a rozumnému tempu.
+Progrese | Saturn | Měsíc | Kvinkunx | Citové potřeby a nároky na sebe jdou po desetiletí každé jinudy, takže {1} stále hledá, kolik péče může dát druhým, aniž by {1:zapomněl|zapomněla} na vlastní odpočinek.
+Progrese | Saturn | Měsíc | Polosextil | Vedle citů pomalu roste schopnost je unést a uspořádat, a i když to zpočátku působí chladně, {1} se během dlouhých let učí dávat svým náladám pevný rámec.
+Progrese | Saturn | Měsíc | Polokvadrát | Zadržované city a pocit osamění se mnoho let hromadí pod povrchem, a čím déle je {1} nosí v sobě, tím naléhavěji potřebuje přiznat, co {1:ho|ji} tíží, a říct si o oporu.
+Progrese | Saturn | Měsíc | Seskvikvadrát | Starost o domov nebo rodinu může během desetiletí přerůst v nepřiměřenou přísnost k sobě, a úleva přichází, když {1} dovolí citům i únavě ozvat se nahlas.
+Progrese | Saturn | Merkur | Kvinkunx | Učení, psaní nebo jednání s lidmi se po dlouhá léta tře s pocitem, že musí být bez chyby, a {1} stále hledá, kde stačí udělat věc dobře a kde ji opravdu dotáhnout.
+Progrese | Saturn | Merkur | Polosextil | Myšlení postupně získává vážnost a pevnou stavbu, tato důkladnost se ale rodí pomalu a {1} si ji vypracovává soustavnou prací s fakty.
+Progrese | Saturn | Merkur | Polokvadrát | Vnitřní kritik se dlouhá léta ozývá při každém slově a {1} si pod jeho dohledem musí vybojovat právo mluvit věcně, místo aby {1:mlčel|mlčela} ze strachu z omylu.
+Progrese | Saturn | Merkur | Seskvikvadrát | Těžké myšlenky a obavy o budoucnost se dlouho točí v kruhu a {1} na ně může reagovat tvrdými soudy, a proto se osvědčuje rozložit starosti do konkrétních kroků.
+Progrese | Saturn | Venuše | Kvinkunx | Láska a závazek, radost a povinnost žijí v tomto dlouhém úseku každé vlastním životem a {1} se učí rozlišit, co blízkým opravdu dluží a co dává jen ze strachu ze ztráty.
+Progrese | Saturn | Venuše | Polosextil | Důvěra v lásku se buduje pomalu, často ve vztahu s někým starším nebo vážnějším, a {1} si ji během let pěstuje trpělivostí a vlastní snahou.
+Progrese | Saturn | Venuše | Polokvadrát | Zdrženlivost v citech se po desetiletí mění v napětí, které vydrží jen do chvíle, kdy {1} přestane skrývat náklonnost a riskne upřímné slovo.
+Progrese | Saturn | Venuše | Seskvikvadrát | Pocit nedocenění ve vztahu nebo v práci může léta vyvolávat prudké stažení do sebe, a vyplatí se říct, co {1} postrádá, dřív než to schová za chlad.
+Progrese | Saturn | Mars | Kvinkunx | Vlastní plány a povinnosti vůči druhým si po mnoho let berou tutéž sílu a {1} musí stále rozhodovat, kterým úkolům ji dá a které odmítne, aby se {1:nevyčerpal|nevyčerpala}.
+Progrese | Saturn | Mars | Polosextil | Odvaha se během dlouhých let učí vytrvalosti a {1} pozvolna zjišťuje, že rozvážný postup dovede dál než prudký nápor, i když to stojí sebeovládání.
+Progrese | Saturn | Mars | Polokvadrát | Brzdy a zdržení v práci se dlouhodobě kupí a v {1l} roste vztek, který je lepší proměnit v soustavnou námahu než ve vzdor.
+Progrese | Saturn | Mars | Seskvikvadrát | Nahromaděná frustrace se po léta může uvolnit v nepřiměřené reakci, proto {1d} prospívá vybíjet sílu pohybem a nebrat na sebe víc námahy, než tělo unese.
+Progrese | Saturn | Jupiter | Kvinkunx | Chuť rozvíjet se a nutnost šetřit si po mnoho let nerozumějí a {1} průběžně přepočítává, do čeho vloží čas a peníze a co odloží na později.
+Progrese | Saturn | Jupiter | Polosextil | Optimismus se během desetiletí učí počítat a {1} pozvolna zjišťuje, že skromnější a vytrvalý plán přinese víc než velký skok.
+Progrese | Saturn | Jupiter | Polokvadrát | Opatrnost a touha po rozmachu se celá léta přetlačují a velké plány {1g} se rozběhnou, teprve až dostanou rozpočet a termíny.
+Progrese | Saturn | Jupiter | Seskvikvadrát | Když se příležitost zdá ztracená, může {1} po dlouhou dobu reagovat buď přehnaným škrcením, nebo zbrklým rozmachem, a nejlépe obstojí pomalejší, ale jistá cesta.
+Progrese | Saturn | Uran | Kvinkunx | Osvědčené postupy a nápady, které se do nich nevejdou, leží po desetiletí vedle sebe bez spojení a {1} průběžně třídí, co z nového převést do praxe a co nechat čekat.
+Progrese | Saturn | Uran | Polosextil | Odpovědnost se pomalu učí od nového a {1} během let zjišťuje, že moderní nástroj nebo nezvyklý postup {1:mu|jí} pomůže unést starý úkol, jen když se ho poctivě naučí.
+Progrese | Saturn | Uran | Polokvadrát | Pravidla, která {1} dlouho {1:dodržoval|dodržovala}, {1:ho|ji} léta svírají a dráždí, a nejlépe se z nich vyváže postupnou změnou, ne útěkem.
+Progrese | Saturn | Uran | Seskvikvadrát | Napětí mezi starým a novým se po mnoho let hromadí a může vybuchnout v náhlém rozhodnutí odejít, proto je rozumné měnit věci po krocích dřív, než si změnu vynutí okolnosti.
+Progrese | Saturn | Neptun | Kvinkunx | Skutečné závazky a nejasná touha po něčem vyšším spolu po dlouhá léta nemají mnoho společného a {1} musí průběžně třídit, který ideál stojí za práci a který jen ubírá síly.
+Progrese | Saturn | Neptun | Polosextil | Sny se během desetiletí učí trpělivosti a {1} zjišťuje, že i tichá inspirace potřebuje pevný rozvrh, aby z ní něco vzniklo.
+Progrese | Saturn | Neptun | Polokvadrát | Rozčarování z toho, co se nepodařilo, se během desetiletí ozývá jako vtíravá nespokojenost a ta {1a} vede k opuštění nedosažitelných představ ve prospěch toho, co se dá postavit.
+Progrese | Saturn | Neptun | Seskvikvadrát | Dojem, že {1} nese cizí břemeno a nikdo to nevidí, může po léta přerůst v přehnané sebeobětování, a proto se učí rozpoznat, kdy služba ještě dává smysl.
+Progrese | Saturn | Pluto | Kvinkunx | Snaha udržet věci pod kontrolou a změny, které přicházejí zespodu, spolu po mnoho let nemají společnou řeč a {1} průběžně hledá, které staré stavby opravit a které nechat zaniknout.
+Progrese | Saturn | Pluto | Polosextil | Vytrvalost se v průběhu let spojuje se schopností jít k jádru věci, tato síla se ale probouzí pomalu a {1} ji získává jen poctivou, soustavnou prací.
+Progrese | Saturn | Pluto | Polokvadrát | Tvrdá práce bez viditelného výsledku po dlouhá léta dráždí a {1} dříve či později pozná, že to, co už nedrží, je třeba přestavět, ne dál zpevňovat.
+Progrese | Saturn | Pluto | Seskvikvadrát | Okolnosti, které nelze ovlivnit, mohou po desetiletí vyvolávat zatvrzelý odpor, dokud {1} nepřijme, že některé konce otevírají místo pro pevnější začátek.
+Progrese | Saturn | Chiron | Kvinkunx | Přísné nároky na sebe a staré citlivé místo se po dlouhá léta těžko potkávají a {1} musí stále rozlišovat, kde je kázeň užitečná a kde už jen trestá.
+Progrese | Saturn | Chiron | Polosextil | Zkušenost s vlastní nedokonalostí se během let pomalu mění v odbornost a {1} se ji učí používat, i když to stojí přiznat, co dřív {1:skrýval|skrývala}.
+Progrese | Saturn | Chiron | Polokvadrát | Vnitřní soudce se ozývá hlasitěji a nárok na bezchybnost {1a} po mnoho let vrací k otázce, odkud tato přísnost pochází, třeba i z rodinného dědictví.
+Progrese | Saturn | Chiron | Seskvikvadrát | Výtka nebo nezdar mohou v tomto dlouhém úseku vyvolat přehnaný pocit viny a {1} se učí nést odpovědnost, aniž by se za každou chybu {1:trestal|trestala}.
+Progrese | Saturn | Severní uzel | Kvinkunx | Vztahy se staršími nebo vlivnějšími lidmi a vlastní cesta se po desetiletí nedají snadno skloubit a {1} stále dolaďuje, čí radu přijme a kde půjde po svém.
+Progrese | Saturn | Severní uzel | Polosextil | Rada zkušenější osoby se během let ukazuje jako užitečná, {1} ji ale přijímá ztěžka a teprve s vlastní snahou z ní vznikne opora pro další krok.
+Progrese | Saturn | Severní uzel | Polokvadrát | Opatrnost, kterou připomíná Jižní uzel, se po léta mění ve vnitřní tlak a {1} cítí, že bez vážného rozhodnutí se na své cestě dál nepohne.
+Progrese | Saturn | Severní uzel | Seskvikvadrát | Vážné závazky vůči druhým mohou mnoho let působit jako přítěž, a když {1} reaguje stažením do samoty, je dobré hledat lidi, se kterými lze odpovědnost sdílet.
+Progrese | Saturn | Ascendent | Kvinkunx | Povinnosti vůči druhým a péče o vlastní síly si po dlouhá léta berou tentýž čas a {1} musí stále hledat, kolik závazků přijmout, aby {1:ho|ji} nevyčerpaly.
+Progrese | Saturn | Ascendent | Polosextil | Vystupování během desetiletí pozvolna získává klidnou vážnost a {1} si důvěru druhých vypracovává vytrvale, krok za krokem.
+Progrese | Saturn | Ascendent | Polokvadrát | Pocit, že se {1} pořád musí hlídat, po léta sílí v napětí, které povolí, až se přestane schovávat za zdrženlivost a ukáže se {1:takový, jaký|taková, jaká} je.
+Progrese | Saturn | Ascendent | Seskvikvadrát | Ve vztazích a spolupráci se dlouhodobě hromadí napětí z nevyslovených požadavků, a když se {1} pod ním uzavře, pomáhá otevřeně říct, co od druhých čeká a co jim může dát.
+Progrese | Saturn | Medium coeli | Kvinkunx | Cesta k uznání a vlastní představa o správném spolu po mnoho let nemají mnoho společného a {1} se opakovaně rozhoduje, kolik pravidel přijme a kde si postaví vlastní měřítko.
+Progrese | Saturn | Medium coeli | Polosextil | Postavení v práci se buduje pomalu a vytrvale a {1} se k větší odpovědnosti během let dopracovává poctivým učením řemesla, ne rychlým postupem.
+Progrese | Saturn | Medium coeli | Polokvadrát | Překážky na pracovní dráze se po dlouhá léta vracejí a {1} z nich čte výzvu převzít větší odpovědnost nebo změnit místo, kde už nemůže růst.
+Progrese | Saturn | Medium coeli | Seskvikvadrát | Nároky povolání a domova mohou po léta vyvolávat napětí, na které {1} reaguje přepínáním, a vyplatí se zvážit, kterou zátěž lze odložit nebo rozdělit.
+Progrese | Uran | Slunce | Kvinkunx | Touha po vlastní cestě a každodenní závazky k druhým se po většinu života nedají srovnat a {1} se v této fázi zřetelněji učí, kdy ustoupit a kdy si svou volnost obhájit.
+Progrese | Uran | Slunce | Polosextil | Potřeba být {1:svůj|svá}, kterou {1} nese od narození, se teď ozývá jasněji a dává podnět zkusit nový postup, který ale chce trpělivé úsilí.
+Progrese | Uran | Slunce | Polokvadrát | Vrozený neklid se hlásí naléhavěji než dřív a {1} snáší svazování hůř, takže přestavuje život tak, aby v něm bylo víc vlastního prostoru.
+Progrese | Uran | Slunce | Seskvikvadrát | Napětí mezi vlastní nezávislostí a tím, co od {1g} čeká okolí, se může uvolnit náhlým rozchodem se zaběhnutým, a změna dopadne lépe, když dostane čas a tvar předem.
+Progrese | Uran | Měsíc | Kvinkunx | Potřeba citového bezpečí a nutkání ke změně spolu po celá léta nemají mnoho společného a {1} průběžně hledá, jaké uspořádání domova a vztahů unese obojí.
+Progrese | Uran | Měsíc | Polosextil | Zvyky a nálady se po celá léta pozvolna uvolňují a {1} se učí vítat v domově i v citech nové věci, i když každá změna zpočátku vyvádí z klidu.
+Progrese | Uran | Měsíc | Polokvadrát | Citová nervozita, kterou {1} zná odmala, se v této fázi ozývá silněji a nutí {1:ho|ji} najít domov nebo vztah, ve kterém má prostor i pevný bod.
+Progrese | Uran | Měsíc | Seskvikvadrát | Pocit, že {1a} blízcí svazují, může během těchto let vyvolat přehnanou reakci, a víc než odchod pomáhá včas říct, kolik prostoru potřebuje.
+Progrese | Uran | Merkur | Kvinkunx | Rychlé závěry a trpělivost, kterou chce učení nebo jednání s lidmi, se po dlouhý čas míjejí a {1} musí stále dolaďovat, kolik nového řekne hned a kolik si nechá ověřit.
+Progrese | Uran | Merkur | Polosextil | Mysl se v této dlouhé fázi otevírá novým oborům a nástrojům, {1} si je ale osvojuje postupně a zpočátku s námahou, než se z nich stane přirozená dovednost.
+Progrese | Uran | Merkur | Polokvadrát | Nervová napjatost, která k povaze patří odmala, v těchto letech sílí a nutí {1a} zpomalit řeč i myšlení, aby se nápady neztrácely v netrpělivosti.
+Progrese | Uran | Merkur | Seskvikvadrát | Pod tlakem nových zpráv se {1} může rozhodovat příliš rychle, třeba při cestách nebo smlouvách, a po dlouhou dobu se vyplácí nechat si den na rozmyšlenou.
+Progrese | Uran | Venuše | Kvinkunx | Vkus, záliby a to, co {1} od lásky čeká, se po léta mění rychleji, než stačí dosavadní vztahy, a obě strany se musí stále znovu domlouvat, co si ponechat.
+Progrese | Uran | Venuše | Polosextil | Do citů a vkusu se nenápadně dostává chuť po něčem novém a {1} se během let učí dát jí místo, aniž by kvůli ní {1:zahodil|zahodila} to, na čem {1:mu|jí} záleží.
+Progrese | Uran | Venuše | Polokvadrát | Neklid v lásce se ozývá naléhavěji než dřív a dosavadní podoba vztahu je {1d} těsná, proto je lepší ji změnit domluvou než útěkem.
+Progrese | Uran | Venuše | Seskvikvadrát | Silná přitažlivost k někomu neobvyklému může rozkolísat dosavadní vztahy a {1} se pod tímto tlakem učí rozlišit skutečnou potřebu změny od touhy po vzrušení.
+Progrese | Uran | Mars | Kvinkunx | Chuť jednat okamžitě a situace, které vyžadují čekání, se po mnoho let střídají a {1} musí neustále odhadovat, kdy se rozběhnout a kdy brzdit.
+Progrese | Uran | Mars | Polosextil | Energie se během desetiletí učí novým postupům a {1} zjišťuje, že odvaha zkusit to jinak přinese víc, když ji podpoří vytrvalý trénink.
+Progrese | Uran | Mars | Polokvadrát | Napětí, které se v těle a jednání hromadí od mládí, se teď ozývá silněji a nutí {1a} najít mu bezpečný ventil v pohybu nebo práci.
+Progrese | Uran | Mars | Seskvikvadrát | Prudká vůle může po dlouhou dobu vést k riskantním krokům, a proto se při námaze i za volantem vyplatí dbát na bezpečnost a nespěchat.
+Progrese | Uran | Jupiter | Kvinkunx | Lákavé nové možnosti a dosavadní přesvědčení spolu po celá léta nemají společnou řeč a {1} musí stále vybírat, kterou šanci zkusit a kterou nechat odplout.
+Progrese | Uran | Jupiter | Polosextil | Nový obor, cesta nebo neobvyklá skupina lidí se po dlouhou dobu nabízí jako cesta k širšímu rozhledu, přínos ale přijde až po vytrvalém úsilí.
+Progrese | Uran | Jupiter | Polokvadrát | Optimismus a chuť riskovat, které {1} zná odmala, sílí do vnitřního tlaku, jenž {1:ho|ji} žene k velkým změnám, a je dobré mít plán i pro případ, že se nepovedou.
+Progrese | Uran | Jupiter | Seskvikvadrát | Nadšení z velké příležitosti může v této dlouhé fázi přerůst v přehnané sázky a {1} se pod tímto tlakem učí držet si rezervu a počítat s nečekaným.
+Progrese | Uran | Saturn | Kvinkunx | Struktury, na kterých život stojí, a chuť je předělat se nedají spojit jedním tahem a {1} po desetiletí znovu rozhoduje, co zachová a co pustí ke změně.
+Progrese | Uran | Saturn | Polosextil | Zavedený řád se po celá léta osvěžuje novými podněty a {1} se učí přijímat změnu po částech, i když to zpočátku stojí přemáhání.
+Progrese | Uran | Saturn | Polokvadrát | Touha po větší svobodě narušuje zaběhnutý řád práce i domova a {1} se po desetiletí snaží vyjednat nové podmínky, místo aby {1:lpěl|lpěla} na starých.
+Progrese | Uran | Saturn | Seskvikvadrát | Změna, kterou {1} dlouho {1:odkládal|odkládala}, se může v tomto úseku prosadit náhle a s přehnanou silou, proto pomáhá přestavovat život postupně, dokud je ještě čas volit tempo.
+Progrese | Uran | Neptun | Kvinkunx | Generační rozpor mezi touhou po pokroku a nejasnými ideály se v této fázi dotýká osobního života a {1} musí stále rozlišovat, které nové myšlence věří a která jen láká.
+Progrese | Uran | Neptun | Polosextil | Vrozená citlivost pro nové a neuchopitelné, kterou sdílí celá generace, se v těchto letech promítá i do zájmů {1g} a chce trpělivé úsilí, aby přinesla užitek.
+Progrese | Uran | Neptun | Polokvadrát | Napětí, které sdílí celá generace, se po léta ozývá i v osobních plánech a nutí {1a} zkoušet tvořivé nápady v praxi, místo aby zůstaly jen snem.
+Progrese | Uran | Neptun | Seskvikvadrát | Generační přetlak mezi novotou a snem se může v těchto letech projevit náhlým nadšením pro novou víru nebo směr a stojí za to ověřit, kam {1a} vlastně vede.
+Progrese | Uran | Pluto | Kvinkunx | Generační proud změn se po desetiletí míjí s osobními možnostmi a {1} stále hledá, kde se přizpůsobit a kde může něco opravdu změnit.
+Progrese | Uran | Pluto | Polosextil | Vynalézavost a síla měnit věci od kořene, společné celé generaci, se v těchto letech dají využít i v osobním životě, pokud {1} vynaloží soustavnou snahu.
+Progrese | Uran | Pluto | Polokvadrát | Tlak doby na zásadní změny se po desetiletí přenáší i do osobních rozhodnutí a některou oblast života {1} přestavuje od základu, nejlépe s rozvahou, ne pod náporem.
+Progrese | Uran | Pluto | Seskvikvadrát | Velké společenské otřesy se mohou v této fázi dotknout i {1g} a vyvolat prudkou snahu změnit směr, a sílu je lepší zaměřit na to, co je opravdu v {1:jeho|jejích} rukou.
+Progrese | Uran | Chiron | Kvinkunx | Potřeba být {1:jiný|jiná} a touha někam patřit se po dlouhý úsek života těžko potkávají a {1} se opakovaně rozhoduje, kde se přizpůsobí a kde zůstane po svém.
+Progrese | Uran | Chiron | Polosextil | Odlišný pohled na staré zranění se během let pozvolna otevírá a {1} z něj čerpá, když se nebojí vyzkoušet neobvyklou cestu k uzdravení nebo k poznání sebe.
+Progrese | Uran | Chiron | Polokvadrát | Stará bolest z nepochopení se ozývá silněji a po léta nutí {1a} vzepřít se tomu, co {1:ho|ji} dusí, nejlépe tvořivě a bez pálení mostů.
+Progrese | Uran | Chiron | Seskvikvadrát | Pocit, že {1} nikam nezapadá, může v tomto dlouhém úseku vyvolat prudkou vzpouru, ale víc než útok na pravidla přinese způsob, jak odlišnost nabídnout jako užitek.
+Progrese | Uran | Severní uzel | Kvinkunx | Nečekané známosti a směr, kterým má život jít, spolu nemají mnoho společného a {1} během let průběžně zjišťuje, které setkání {1:ho|ji} posouvá a které jen rozptyluje.
+Progrese | Uran | Severní uzel | Polosextil | Skupina, spolek nebo nezvyklí přátelé se po léta nabízejí jako most k novému směru, {1} se s nimi ale sbližuje pozvolna a s úsilím.
+Progrese | Uran | Severní uzel | Polokvadrát | Neklid ve vztazích k lidem a skupinám v těchto letech sílí a zvyklé kruhy, které připomíná Jižní uzel, {1d} přestávají stačit, takže hledá nové.
+Progrese | Uran | Severní uzel | Seskvikvadrát | Náhlé rozchody s přáteli nebo se skupinou mohou v této dlouhé fázi otřást pocitem, kam {1} patří, a první popud je lepší nebrat jako konečné rozhodnutí.
+Progrese | Uran | Ascendent | Kvinkunx | Touha po změně prostředí a závazky k lidem kolem se po dlouhou dobu nedají snadno skloubit a {1} stále hledá, kolik nového si může dovolit, aniž by blízkým ujela půda pod nohama.
+Progrese | Uran | Ascendent | Polosextil | Vystupování se po desetiletí pozvolna mění a {1} si osvojuje svobodnější styl, i když zpočátku musí překonávat ostych z toho, že působí jinak.
+Progrese | Uran | Ascendent | Polokvadrát | Neklid se promítá do vztahů a po léta nutí {1a} přestavět spolupráci nebo partnerství tak, aby v nich bylo víc vzduchu.
+Progrese | Uran | Ascendent | Seskvikvadrát | Prudké rozhodnutí přestěhovat se nebo začít znovu může během těchto let přijít dřív, než je připravené, a vyplatí se dát mu čas a pevný plán.
+Progrese | Uran | Medium coeli | Kvinkunx | Chuť změnit obor a odpovědnost za domov a zázemí jdou po mnoho let každá jinudy a {1} musí stále vyvažovat, kolik nejistoty unese rodina.
+Progrese | Uran | Medium coeli | Polosextil | Nový způsob práce, třeba spojený s technikou, se během let pozvolna otevírá a {1} si k němu musí cestu vybudovat učením a trpělivostí.
+Progrese | Uran | Medium coeli | Polokvadrát | Nespokojenost s pracovním postavením se dlouhodobě stupňuje, až {1} začne hledat volnější dráhu nebo nové podmínky.
+Progrese | Uran | Medium coeli | Seskvikvadrát | Náhlé změny v práci nebo v uspořádání domova mohou po léta vyvolávat prudké reakce a do nového je lepší neskákat dřív, než {1} zváží, co opouští.
+Progrese | Neptun | Slunce | Kvinkunx | {1} se v této dlouhé fázi rozchází s rolemi, které od {1:něj|ní} čekají druzí, a stále dolaďuje, co z cizích očekávání přijme a co ne, aby si {1:uchoval|uchovala} vlastní obrys.
+Progrese | Neptun | Slunce | Polosextil | Jemná citlivost, kterou {1} nese od narození, se teď hlásí výrazněji a dává podnět k tvorbě nebo víře, jen jí musí věnovat vědomé úsilí.
+Progrese | Neptun | Slunce | Polokvadrát | Nejistota v tom, co {1} vlastně chce, po léta roste do neklidu, který utichne teprve tehdy, když se vzdá iluze a pojmenuje skutečný cíl.
+Progrese | Neptun | Slunce | Seskvikvadrát | Zklamání z vlastních ideálů nebo z druhých může po dlouhou dobu vyvolávat přehnaný únik do snění, ze kterého {1a} vrací práce, kterou má v rukou, a lidé, kteří věci vidí střízlivě.
+Progrese | Neptun | Měsíc | Kvinkunx | Vysněný domov a ten skutečný se po dlouhou dobu míjejí a {1} musí stále dolaďovat, co z představy obětovat a co si opravdu zařídit.
+Progrese | Neptun | Měsíc | Polosextil | Vnímavost k náladám domova a blízkých se během let prohlubuje a {1} se ji učí používat, když si zároveň hlídá vlastní klid.
+Progrese | Neptun | Měsíc | Polokvadrát | Nálady okolí se v této dlouhé fázi vpíjejí hlouběji než dřív, a proto si {1} musí doma i v citech vymezit jasnější hranice.
+Progrese | Neptun | Měsíc | Seskvikvadrát | Pocit, že doma nebo ve vztahu něco nehraje, ale nedá se pojmenovat, může léta vyvolávat nepřiměřené obavy, a víc než domýšlení přinese přímá otázka.
+Progrese | Neptun | Merkur | Kvinkunx | Ochota vyhovět každé prosbě a čas, který na ni skutečně zbývá, se po mnoho let míjejí a {1} se učí slibovat jen to, co opravdu stihne.
+Progrese | Neptun | Merkur | Polosextil | Obrazné myšlení se po celá léta pozvolna rozvíjí a {1} se z něj učí čerpat při psaní nebo vyprávění, i když převést nápad do slov stojí úsilí.
+Progrese | Neptun | Merkur | Polokvadrát | Nejasnosti v dohodách a nedorozumění se v těchto letech kupí a nutí {1a} mluvit přesněji a ptát se, co druhý skutečně myslel.
+Progrese | Neptun | Merkur | Seskvikvadrát | Fámy nebo zavádějící zprávy mohou po dlouhou dobu vyvolávat přehnané reakce a {1d} pomáhá nevynášet soud dřív, než má ověřená fakta.
+Progrese | Neptun | Venuše | Kvinkunx | Tvořivé nadání a péče o vztahy si berou tutéž citlivost a {1} musí po léta rozdělovat, kolik jí dá umění a kolik blízkým, aby se {1:nevyčerpal|nevyčerpala}.
+Progrese | Neptun | Venuše | Polosextil | Smysl pro krásu a něhu se během let jemně prohlubuje a {1} ho rozvíjí hudbou, uměním nebo přátelstvím, pokud mu dopřeje pravidelný čas.
+Progrese | Neptun | Venuše | Polokvadrát | Touha po dokonalém citu po léta dráždí a {1} musí rozpoznat, kde ve vztahu miluje skutečnou osobu a kde jen vlastní sen.
+Progrese | Neptun | Venuše | Seskvikvadrát | Okouzlení může v této dlouhé fázi přerůst v přehnanou důvěru a zklamání pak dopadne tvrdě, proto je dobré dát novým citům čas a nepouštět se do velkých závazků v prvním nadšení.
+Progrese | Neptun | Mars | Kvinkunx | Rozdělaná práce a lákavější cesta, která se zdá snazší, se po dlouhou dobu přetahují a {1} opakovaně zkoumá, kdy změna směru dává smysl a kdy je jen únikem z nesnází.
+Progrese | Neptun | Mars | Polosextil | Jednání se během desetiletí propojuje s intuicí a {1} zjišťuje, že síla vydrží déle, když slouží něčemu, v co věří, i když to chce vytrvalost.
+Progrese | Neptun | Mars | Polokvadrát | Nespokojenost s tím, kam vede vynaložená námaha, se po léta hromadí a nutí {1a} vyjasnit si, za čím vlastně jde, než síly rozdá jinam.
+Progrese | Neptun | Mars | Seskvikvadrát | Únava a zklamání se mohou v tomto dlouhém úseku proměnit v náhlé opuštění rozdělané věci, a než se {1} rozhodne odejít, je dobré si nejdřív pořádně odpočinout.
+Progrese | Neptun | Jupiter | Kvinkunx | Duchovní nebo filozofické hledání a smluvní či úřední záležitosti spolu v tomto dlouhém úseku nemají mnoho společného a {1} se učí číst drobné písmo i tam, kde by nejraději jen {1:důvěřoval|důvěřovala}.
+Progrese | Severní uzel | Venuše | Seskvikvadrát | Po celá léta se v lásce a v tom, čeho si {1} cení, hromadí neklid, který nedovolí spokojit se s příjemnými vztahy bez hloubky a vede {1:ho|ji} hledat lidi, se kterými se opravdu posouvá.
+Progrese | Severní uzel | Mars | Kvinkunx | Popud jednat hned a cesta, která žádá trpělivost a spolupráci, se dlouhodobě míjejí, a {1} se znovu a znovu přizpůsobuje, kdy vyrazit a kdy počkat na druhé.
+Progrese | Severní uzel | Mars | Polosextil | Během let se nenápadně otevírá možnost spojit chuť do práce s plány druhých, využít ji ale jde jen vlastní iniciativou a ochotou učit se od lidí, kteří táhnou jinak.
+Progrese | Severní uzel | Mars | Polokvadrát | Pod povrchem dlouho doutná podráždění, když okolí nejde tak rychle jako {1}, a ten tlak {1:ho|ji} nutí nasadit sílu tam, kde vede dál, a ne tam, kde jen dráždí.
+Progrese | Severní uzel | Mars | Seskvikvadrát | Snaha prorazit {1:sám|sama} se v tomto dlouhém období opakovaně tříští o odpor lidí kolem a napětí povolí teprve, když {1} najde cíl, do kterého stojí za to vložit společné síly.
+Progrese | Severní uzel | Jupiter | Kvinkunx | Víra, že všechno dobře dopadne, a skutečné kroky, které vývoj žádá, k sobě celá léta nesedí, a {1} hledá, kolik optimismu si nechat a kde přidat střízlivou práci.
+Progrese | Severní uzel | Jupiter | Polosextil | Studium, cesty nebo nový obor po léta tiše ukazují, kudy dál, užitek z nich má ale {1}, jen když vydrží přes počáteční nejistotu a pustí se do nich naplno.
+Progrese | Severní uzel | Jupiter | Polokvadrát | Dlouho {1a} pohání pocit, že by všechno mělo jít víc a rychleji, a tento neklid se dá zúročit jen tehdy, když se rozmach podřídí jednomu jasnému cíli.
+Progrese | Severní uzel | Jupiter | Seskvikvadrát | Sklon slibovat víc, než lze splnit, se v delším úseku života vrací jako vnitřní tlak a {1} se učí měřit vlastní velkorysost tím, co skutečně unese.
+Progrese | Severní uzel | Saturn | Kvinkunx | Samota v odpovědné roli a potřeba sdílet cestu s druhými se po léta nedají sladit jednou provždy a {1} stále hledá, kde stát {1:sám|sama} a kde přijmout společnost.
+Progrese | Severní uzel | Saturn | Polosextil | Pravidelná, nenápadná práce a ochota převzít malý díl odpovědnosti pomalu staví most k dalšímu kroku, i když zpočátku {1} nevidí, kam vede.
+Progrese | Severní uzel | Saturn | Polokvadrát | Vážnost a zdrženlivost ve vztazích k lidem tíží celá léta víc, než je na první pohled znát, a nutí {1a} rozhodnout, které povinnosti si ponechá a které už jen brání v pohybu.
+Progrese | Severní uzel | Saturn | Seskvikvadrát | Nároky okolí a vlastní přísnost se dlouhodobě sčítají v tlak, který se nedá odbýt, a {1} zjišťuje, že vytrvalost má smysl jen u cílů, které jsou opravdu {1:jeho|její}.
+Progrese | Severní uzel | Uran | Kvinkunx | Touha po nezávislosti a potřeba někam patřit se v těchto letech těžko snášejí a {1} pořád dolaďuje, kolik volnosti si vezme, aniž by {1:ztratil|ztratila} lidi, kteří {1:ho|ji} nesou dál.
+Progrese | Severní uzel | Uran | Polosextil | Nový nápad nebo neobvyklý obor se dlouho vrací jako výzva a {1} se k němu propracovává postupně, zkouškou a omylem, dokud nenajde, jak ho zapojit do vlastní cesty.
+Progrese | Severní uzel | Uran | Polokvadrát | Podrážděnost z pravidel a očekávání okolí se po léta stupňuje a žene {1a} k rozhodnutí, kde je svoboda opravdu potřeba a kde jde jen o vzdor.
+Progrese | Severní uzel | Uran | Seskvikvadrát | Snaha prosadit nezvyklé řešení proti vůli většiny vyvolává dlouhodobé napětí a {1} se učí získat spojence dřív, než všechno vsadí na jedinou kartu.
+Progrese | Severní uzel | Neptun | Kvinkunx | Představa ideálního společenství a skuteční lidé, se kterými {1} žije a pracuje, se během let rozcházejí, a tak pořád znovu upravuje svá očekávání, aby nevedla ke zklamání.
+Progrese | Severní uzel | Neptun | Polosextil | Tvorba, hudba nebo společné duchovní hledání se dlouhodobě nabízejí jako cesta k lidem, kteří {1a} posunou, chtějí ale kázeň a vytrvalost, jinak zůstanou jen u snění.
+Progrese | Severní uzel | Neptun | Polokvadrát | Pocit, že okolí {1d} nerozumí nebo že stojí mimo skupinu, se léta tiše hromadí a nutí ujasnit si, komu opravdu důvěřuje a s kým sdílí cestu.
+Progrese | Severní uzel | Neptun | Seskvikvadrát | Přehnaná očekávání od druhých a nejasné dohody vytvářejí v tomto dlouhém období vnitřní napětí, které {1} uvolní nejlépe tím, že věci pojmenuje a ověří, místo aby jim slepě {1:věřil|věřila}.
+Progrese | Severní uzel | Pluto | Kvinkunx | Vliv silných osobností nebo velké skupiny a vlastní směr se po léta nedají dobře spojit a {1} stále hledá, kolik moci druhým dovolí a kde si podrží vlastní rozhodnutí.
+Progrese | Severní uzel | Pluto | Polosextil | Setkání s lidmi, kteří mají vliv nebo hlubokou zkušenost, se během let ukazuje jako možnost proměny, která od {1g} chce odvahu a vlastní úsilí.
+Progrese | Severní uzel | Pluto | Polokvadrát | Ve vztazích ke skupině nebo k vlivným lidem roste pod povrchem tlak na kontrolu a {1} se dlouho učí rozlišit, kdy jde o skutečnou proměnu a kdy jen o boj, kdo převáží.
+Progrese | Severní uzel | Pluto | Seskvikvadrát | Touha po vlivu a uznání se v delším úseku života vrací s velkou naléhavostí a úkolem je nenechat ji rozhodovat o tom, s kým {1} spojí svou cestu.
+Progrese | Severní uzel | Chiron | Kvinkunx | Vlastní zranitelnost a cesta, po které se {1} potřebuje vydat, jdou léta každá jinudy, a tak se znovu učí, kdy o bolest pečovat a kdy ji nechat stranou a jít dál.
+Progrese | Severní uzel | Chiron | Polosextil | Rozhovor s někým, kdo prošel podobnou zkušeností, nebo pomoc jinému v nesnázích se v těchto letech nabízí jako nenápadný most dál, chce ale, aby {1} {1:udělal|udělala} první krok.
+Progrese | Severní uzel | Chiron | Polokvadrát | Staré zranění se dlouhodobě ozývá právě ve chvílích, kdy se {1} chystá vykročit, a toto napětí {1:ho|ji} vede přestat se mu vyhýbat a vyhledat oporu u někoho, kdo rozumí.
+Progrese | Severní uzel | Chiron | Seskvikvadrát | Citlivé místo se po léta vrací v nečekaně silných reakcích na druhé a z tohoto napětí se rodí schopnost doprovázet ty, kdo zažívají něco podobného.
+Progrese | Severní uzel | Ascendent | Kvinkunx | Dojem, který {1} na lidi dělá, a setkání, která {1:ho|ji} mají posunout, se v těchto letech nepotkávají sama od sebe a je potřeba stále dolaďovat, jak a kde se mezi lidmi ukázat.
+Progrese | Severní uzel | Ascendent | Polosextil | Nové prostředí nebo jiný okruh známých se během let nabízí jako příležitost k růstu, přijmout ji ale znamená vystoupit z obvyklé role, a to {1d} jde zpočátku ztuha.
+Progrese | Severní uzel | Ascendent | Polokvadrát | Navyklý způsob, jak se {1} k lidem staví, dlouhodobě vyvolává tlak, protože blízké vztahy chtějí víc otevřenosti, než je zvyklé, a ten rozpor vede k poctivějšímu vystupování.
+Progrese | Severní uzel | Ascendent | Seskvikvadrát | Setkání, která vyvádějí z rovnováhy, se po léta opakují a {1} se díky nim učí vystupovat podle sebe, ne podle toho, co od {1:něj|ní} druzí právě čekají.
+Progrese | Severní uzel | Medium coeli | Kvinkunx | Pracovní ambice a lidé, kteří {1a} mají v životě posunout, leží v různých oblastech a dlouho se hledá, jak je skloubit, aby jedno nedusilo druhé.
+Progrese | Severní uzel | Medium coeli | Polosextil | Kolegové, lidé z oboru nebo společný projekt se během let nabízejí jako cesta k uznání, která se otevře, jen když {1} vyjde z ústraní a nabídne svou práci druhým.
+Progrese | Severní uzel | Medium coeli | Polokvadrát | Požadavky povolání a potřeba věnovat se vztahům se v tomto dlouhém období tlačí do stejného času a právě tento střet {1a} přiměje ujasnit si, co od práce opravdu chce.
+Progrese | Severní uzel | Medium coeli | Seskvikvadrát | Snaha uspět bez podpory druhých naráží v těchto letech na své meze a {1} zjišťuje, že další krok v práci vede přes spojence a poctivé dohody.
+Progrese | Neptun | Jupiter | Polosextil | Zájem o duchovní a filozofické otázky {1a} provází od mládí jako nenápadný podnět a víra se v {1:něm|ní} prohlubuje, až když jí věnuje vlastní studium a čas.
+Progrese | Neptun | Jupiter | Polokvadrát | Velkorysost a víra v lepší svět {1a} po desetiletí pobízejí slibovat a rozdávat víc, než unese, a u smluv nebo úředních věcí se vyplácí číst i drobné písmo.
+Progrese | Neptun | Jupiter | Seskvikvadrát | Neklidná touha po něčem vznešeném zůstává v pozadí celá desetiletí, a když ji probudí rychlejší planeta, svádí {1a} k přepjatým nadějím i k dopřávání si bez míry.
+Progrese | Neptun | Saturn | Kvinkunx | Pevné povinnosti a rozostřené sny si po dlouhá léta nerozumějí a {1} musí znovu přeměřovat, kolik představivosti snese {1:jeho|její} práce, aby {1:neztratil|neztratila} z očí, o co usiluje.
+Progrese | Neptun | Saturn | Polosextil | Vnímavost pro věci, které nejdou spočítat, se otírá o střízlivou ctižádost a {1} se z toho tření pomalu učí stavět cíle tak, aby v nich bylo místo i pro soucit.
+Progrese | Neptun | Saturn | Polokvadrát | Ctižádost se pod tímto dlouhým tlakem opakovaně rozmazává a {1a} přepadá pocit, že {1:mu|jí} svět křivdí, proti čemuž nejlépe pomáhá dotáhnout jeden konkrétní úkol do konce.
+Progrese | Neptun | Saturn | Seskvikvadrát | Únava z povinností, které nedávají smysl, se v pozadí drží desítky let a v rušnějších obdobích přerůstá ve sklíčenost, ze které {1a} vyvádí poctivé rozhodnutí, co dál nést a co odložit.
+Progrese | Neptun | Uran | Kvinkunx | Rozpor mezi chutí po převratu a mlhavými ideály sdílí celý ročník. {1} ho pocítí hlavně tehdy, když se otřese {1:jeho|její} postavení a je třeba znovu hledat, kam patří.
+Progrese | Neptun | Uran | Polosextil | Vrstevníci s tímto aspektem pozvolna objevují duchovní rozměr nových myšlenek a {1} z toho čerpá, když svou zvědavost promění ve vlastní úsilí, ne jen v zasnění.
+Progrese | Neptun | Uran | Polokvadrát | Generační neklid mezi touhou po změně a neurčitými sny {1a} dráždí hlavně v nejistých pracovních obdobích, kdy se snadno rozplyne, za čím vlastně jde, a přidá se podrážděnost.
+Progrese | Neptun | Uran | Seskvikvadrát | Celá generace žije s přetlakem mezi novými ideály a rozpuštěnými jistotami a v osobním životě se ozve pocitem, že pevná půda mizí, kdykoli se postavení {1g} mění.
+Progrese | Neptun | Pluto | Kvinkunx | Ročník, ke kterému {1} patří, se celý život vyrovnává s nesourodostí snů a hlubokých proměn a osobně se to ukazuje zájmem o neobvyklé zkušenosti, které je třeba převádět do všedních dnů.
+Progrese | Neptun | Pluto | Polosextil | Generační spojení snu s proměnou dává {1d} chuť do tvořivých podniků s hlubším přesahem, které ale rostou jen s vytrvalou prací.
+Progrese | Neptun | Pluto | Polokvadrát | Vrstevnické napětí mezi viditelným a skrytým světem přináší podivné, těžko vysvětlitelné situace a {1d} pomáhá vkládat ten neklid do tvorby místo do hledání tajných znamení.
+Progrese | Neptun | Pluto | Seskvikvadrát | Tlak mezi kolektivními sny a skrytou proměnou doby {1a} osobně žene k neobvyklým zážitkům i tvůrčím plánům, a vyplatí se u nich držet pevnou míru skutečnosti.
+Progrese | Neptun | Chiron | Kvinkunx | Touha po světě bez hranic se léta nesnadno snáší s vlastní zranitelností a {1} musí znovu a znovu hledat podobu, v níž může citlivost dávat, aniž by se v ní {1:rozplynul|rozplynula}.
+Progrese | Neptun | Chiron | Polosextil | Představivost se s bolavým místem sbližuje pomalu a {1} se po léta učí dávat jí tvar v umění, v léčení nebo v učení, kde má soucit pevné okraje.
+Progrese | Neptun | Chiron | Polokvadrát | Střety a pevné hranice {1a} zraňují víc, než by musely, a dlouhodobým úkolem je říct, co potřebuje, i když tím naruší vysněný klid.
+Progrese | Neptun | Chiron | Seskvikvadrát | Střídání idealizace a podceňování sebe i druhých se vrací po celá desetiletí a slábne, když {1} svým snům dá skromnou, ale skutečnou podobu.
+Progrese | Neptun | Severní uzel | Kvinkunx | Ve vztahu ke skupinám a spojencům {1a} táhnou staré zvyky splývat s cizími představami, a protože to {1:jeho|její} cestě neslouží, musí stále přeměřovat, komu a čemu věří.
+Progrese | Neptun | Severní uzel | Polosextil | Sdílení víry, umění nebo duchovních zájmů s druhými postupně otevírá směr, kterým má {1} růst, jen to chce vlastní snahu, ne čekání na znamení.
+Progrese | Neptun | Severní uzel | Polokvadrát | {1a} dlouhá léta provází pocit, že stojí mimo skupinu a lidé {1:mu|jí} nerozumějí, a nutí {1:ho|ji} hledat spojení s těmi, s nimiž sdílí opravdovou víru.
+Progrese | Neptun | Severní uzel | Seskvikvadrát | Nejasná spojenectví a přehnaná důvěra k lidem, kteří slibují víc, než dají, patří ke starým vzorcům, a jejich opakování {1a} učí opírat vztahy o fakta.
+Progrese | Neptun | Ascendent | Kvinkunx | Neptun stojí v sousedství Descendentu a partneři nebo společníci {1d} dlouhodobě kladou nejasné nároky, ke kterým se musí stále přizpůsobovat, aniž by se v nich {1:ztratil|ztratila}.
+Progrese | Neptun | Ascendent | Polosextil | Citlivost na nálady prostředí postupně vstupuje do vystupování a {1} se celý život učí používat ji jako vnímavost, ne jako závoj, za který se schová.
+Progrese | Neptun | Ascendent | Polokvadrát | Silná vnímavost k okolí {1a} dlouhodobě znejišťuje v tom, kým je mezi lidmi, a pomáhá vědomě rozlišovat vlastní pocity od nálady, kterou jen {1:nasál|nasála}.
+Progrese | Neptun | Ascendent | Seskvikvadrát | Ve vztazích snadno nastane, že druhý v {1l} vidí, koho chce vidět, a dlouhodobou úlohou je ukázat se bez masky a rozpoznat, kdy si i {1} partnera přibarvuje.
+Progrese | Neptun | Medium coeli | Kvinkunx | Domov a rodinné kořeny mají kvůli blízkosti Neptunu k nejnižšímu bodu horoskopu nejasné obrysy a {1} musí dlouhodobě dolaďovat, co od rodiče v pozadí, nejčastěji otce, přijme a co nechá být.
+Progrese | Neptun | Medium coeli | Polosextil | V práci {1} pozvolna objevuje, že {1:mu|jí} sedí obory, kde rozhoduje představivost nebo pomoc, cesta k nim ale vede přes trpělivé učení, ne přes náhodu.
+Progrese | Neptun | Medium coeli | Polokvadrát | Pracovní role se v průběhu let rozplývá v nejasných zadáních a {1} snadno ztrácí pocit, k čemu {1:jeho|její} úsilí směřuje, takže pomáhají písemné dohody a výsledky, které jsou vidět.
+Progrese | Neptun | Medium coeli | Seskvikvadrát | Napětí mezi veřejnou rolí a nejasnou atmosférou domova z dětství se táhne desítky let a {1} se z něj vymaní, když si poctivě pojmenuje, co si z domova {1:odnesl|odnesla}.
+Progrese | Pluto | Slunce | Kvinkunx | Hluboký tlak na proměnu sebe sama a běžné nároky dne se těžko scházejí a {1} po celá desetiletí ladí, kolik ze své síly ukáže a kolik ponechá ve skrytu.
+Progrese | Pluto | Slunce | Polosextil | Poloha je daná narozením a z jejího tření se {1} postupně učí, že vlastní vliv roste z práce na sobě, ne z toho, jak velkou pozornost na sebe strhne.
+Progrese | Pluto | Slunce | Polokvadrát | Silná vnitřní hnací síla tlačí {1a} k proměně toho, kým je, a když ji oživí rychlejší planeta, přichází nutkání prosadit se naplno, které je dobré vést k jasnému cíli.
+Progrese | Pluto | Slunce | Seskvikvadrát | Proměna vlastní identity tu neproběhne jednou, ale vrací se během života v několika vlnách a každá {1a} nutí pustit dosavadní obraz o sobě a postavit se na nové místo.
+Progrese | Pluto | Měsíc | Kvinkunx | Silné city a nároky domova jdou dlouhodobě každý jinudy a {1} se musí přizpůsobovat, aby citové vlny nepřevracely každodenní řád rodiny.
+Progrese | Pluto | Měsíc | Polosextil | Z hlubokých citových prožitků {1} postupně těží schopnost plánovat dopředu a dávat domovu pevnější základ, jen to chce trpělivé úsilí.
+Progrese | Pluto | Měsíc | Polokvadrát | Citové vzedmutí přichází s nečekanou silou a {1a} láká rozjíždět velké nové plány v domově nebo v rodině, které je moudré nechat chvíli uzrát.
+Progrese | Pluto | Měsíc | Seskvikvadrát | Hluboké citové otřesy, které tato poloha nese od narození, se nejvíc ozvou, když ji zasáhne tranzit, a pak pomáhá nestavět rozhodnutí o domově na prvním návalu emocí.
+Progrese | Pluto | Merkur | Kvinkunx | Pronikavá mysl a běžná výměna slov se dlouhodobě míjejí a {1} se učí volit slova tak, aby {1:jeho|její} přesvědčivost nebyla pro druhé nátlakem.
+Progrese | Pluto | Merkur | Polosextil | Schopnost přesvědčit se v {1l} rozvíjí pozvolna, s každým rozhovorem, ve kterém se odváží vyslovit nepohodlný, ale nový pohled.
+Progrese | Pluto | Merkur | Polokvadrát | Potřeba získat druhé pro nový pohled na věc je silná a vytrvalá a {1} si musí hlídat, aby se z vysvětlování nestalo vymáhání souhlasu.
+Progrese | Pluto | Merkur | Seskvikvadrát | V myšlení se hromadí touha prosadit vlastní výklad věcí, a když ji rozbudí rychlejší planeta, mluví {1} ostře a neústupně, takže se vyplatí nechat druhým prostor odpovědět.
+Progrese | Pluto | Venuše | Kvinkunx | Hluboké touhy a obyčejná něha se nesnadno snášejí a {1} hledá míru, aby {1:ho|ji} síla citů nevyčerpávala a nepřetěžovala blízké.
+Progrese | Pluto | Venuše | Polosextil | Citový život má od narození zvláštní hloubku a {1} se učí, že opravdová blízkost roste z důvěry, ne z toho, kolik citu do vztahu vloží.
+Progrese | Pluto | Venuše | Polokvadrát | Zesílené touhy v lásce {1a} táhnou k nutkavému lpění na osobě, o kterou stojí, a vyplatí se všímat si, kdy cit už jen vyčerpává.
+Progrese | Pluto | Venuše | Seskvikvadrát | Citová intenzita se v pozadí drží desetiletí a v obdobích, kdy ji něco rozdmýchá, se {1} snadno vydává do vztahů, které stojí víc citu, než vracejí.
+Progrese | Pluto | Mars | Kvinkunx | Velká hnací síla a běžné povinnosti se těžko slaďují a {1} musí soustavně upravovat tempo, aby přehnané nasazení nevyčerpalo tělo.
+Progrese | Pluto | Mars | Polosextil | Odhodlání a vytrvalost se v činech {1g} pozvolna spojují v sílu, kterou lze použít v náročné práci nebo ve sportu, jen chce kázeň.
+Progrese | Pluto | Mars | Polokvadrát | Krajní nasazení a sklon tlačit věci silou {1a} provázejí od narození, a protože při nich snadno přepíná síly, pomáhá stanovit si dopředu, kdy přestat.
+Progrese | Pluto | Mars | Seskvikvadrát | Přetlak vůle se ozve hlavně tehdy, když ho podnítí tranzit, a {1} pak chce mít situaci pevně v rukou, i když by místo tlaku stačilo přesvědčování.
+Progrese | Pluto | Jupiter | Kvinkunx | Velké plány a skutečné možnosti se dlouhodobě míjejí a {1} je musí znovu přepočítávat, aby touha po vlivu nepřehlušila zdravý úsudek.
+Progrese | Pluto | Jupiter | Polosextil | Optimismus a vůle k vedení se v {1l} sbližují postupně a nejlépe se uplatní v úkolu, kde se dá vliv používat ve prospěch druhých.
+Progrese | Pluto | Jupiter | Polokvadrát | Bezmezný optimismus a chuť mít rozhodující slovo {1a} pohánějí k velkým podnikům, které se vyplácejí, jen když se k nim přidá střízlivý odhad sil.
+Progrese | Pluto | Jupiter | Seskvikvadrát | Touha stát v čele a dokázat něco mimořádného zůstává vnitřním motorem po celý život a nutí {1a} rozhodovat, zda vliv slouží věci, nebo jen vlastní velikosti.
+Progrese | Pluto | Saturn | Kvinkunx | Hluboký tlak na změnu a pevné struktury života se míjejí a {1} musí neustále vyvažovat, kdy v těžké práci vytrvat a kdy ji změnit.
+Progrese | Pluto | Saturn | Polosextil | Odolnost se tu buduje krok za krokem, z každé zkušenosti, kdy {1} {1:musel|musela} pracovat tvrdě a bez okamžité odměny.
+Progrese | Pluto | Saturn | Polokvadrát | Obava, že o něco důležitého přijde, {1a} dlouhodobě žene k velmi tvrdé práci, a vyplácí se dopřát si odpočinek dřív, než únava vezme sílu.
+Progrese | Pluto | Saturn | Seskvikvadrát | Strach ze ztráty a přísné nároky na sebe se v pozadí drží desítky let a v těžších obdobích {1} nese víc, než je zdravé, proto pomáhá rozdělit břemeno s druhými.
+Progrese | Pluto | Uran | Kvinkunx | Vrstevníci s touto polohou nosí v sobě chuť změnit svět, kterou nejde přímo použít, a {1} ji osobně zužitkuje, až když pro ni najde konkrétní, i když skromnější úkol.
+Progrese | Pluto | Uran | Polosextil | Generační spojení vynalézavosti a hluboké síly {1d} dává možnost dosáhnout velkého cíle, pokud do něj vloží dlouhé a soustředěné úsilí.
+Progrese | Pluto | Uran | Polokvadrát | Celý ročník pohání zesílené sebevědomí a {1} ho osobně cítí, když tuto polohu oživí rychlejší planeta, jako napětí a zvraty na cestě k velkému cíli.
+Progrese | Pluto | Uran | Seskvikvadrát | Generační přetlak mezi touhou po volnosti a nutností proměny se v soukromí ozve tehdy, když jde o velký krok, a ten pak žádá velké úsilí i odolnost vůči zvratům.
+Progrese | Pluto | Neptun | Kvinkunx | Generační spojení moci a snů se v osobním životě ukazuje zjitřenou vnímavostí, kterou je třeba soustavně srovnávat s tím, jak věci opravdu jsou.
+Progrese | Pluto | Neptun | Polosextil | Vrstevnická citlivost na skryté proudy doby se v {1l} pomalu proměňuje v intuici, kterou může rozvíjet v umění nebo v práci s lidmi.
+Progrese | Pluto | Neptun | Polokvadrát | Smysly a tušení jsou u celé generace zostřené a {1d} se v obdobích, kdy se poloha ozve, vyplácí držet se faktů a nepřistupovat na skryté hry.
+Progrese | Pluto | Neptun | Seskvikvadrát | Celý ročník nese přetlak mezi silou proměny a rozpuštěnými jistotami, a když se ho dotkne tranzit, {1} snadno ztrácí pevný rámec skutečnosti, proto pomáhá spolehlivý řád dne.
+Progrese | Pluto | Chiron | Kvinkunx | Zkušenost s mocí a bezmocí se nesnadno vejde do běžného života a {1} dlouhodobě hledá, jak hluboké instinkty používat, aniž by {1:ho|ji} ovládly.
+Progrese | Pluto | Chiron | Polosextil | Z hlubokých krizí se {1} učí vstávat znovu a ta zkušenost se s léty mění v sílu provázet druhé jejich vlastními proměnami.
+Progrese | Pluto | Chiron | Polokvadrát | Pocit, že {1a} druzí chtějí ovládat, se po léta ozývá i v obyčejných situacích, a pomáhá poznat, kdy jde o skutečný tlak a kdy o starou ránu.
+Progrese | Pluto | Chiron | Seskvikvadrát | Hluboký vnitřní tlak nedovolí starou bolest odložit a {1} ji zpracovává tak dlouho, až se z ní stane síla k obnově.
+Progrese | Pluto | Severní uzel | Kvinkunx | Pluto leží v sousedství Jižního uzlu a staré vzorce vztahů, kde jde o moc a závislost, se dlouhodobě vracejí, takže {1} musí vážit, kterým poutům dá prostor.
+Progrese | Pluto | Severní uzel | Polosextil | Setkání s vlivnými lidmi nebo silnými skupinami pozvolna otevírají směr, kterým má {1} jít, i když vyžadují námahu a odvahu se přidat.
+Progrese | Pluto | Severní uzel | Polokvadrát | Silná potřeba patřit k větší skupině a mít v ní váhu {1a} léta tlačí do důležitých spojenectví, jen je dobré hlídat, aby z nich nebyl boj o vliv.
+Progrese | Pluto | Severní uzel | Seskvikvadrát | Starý zvyk nést za druhé těžké břemeno nebo s nimi skrytě zápasit o moc se vrací ve významných vztazích a uvolní se, když {1} přestane věřit, že bez kontroly vztah nevydrží.
+Progrese | Pluto | Ascendent | Kvinkunx | Pluto stojí blízko Descendentu a v partnerství nebo ve spolupráci {1} opakovaně naráží na silné osobnosti, kvůli kterým musí znovu přeskupovat vlastní hranice.
+Progrese | Pluto | Ascendent | Polosextil | Vystupování {1g} s léty nabírá na síle a jistotě a ochota převzít vedení roste s každou situací, kterou {1:zvládl|zvládla}.
+Progrese | Pluto | Ascendent | Polokvadrát | Proměna toho, jak {1} působí a kým se cítí, se vrací v obdobích, kdy polohu oživí tranzit, a často souvisí se změnou prostředí nebo místa, kde žije.
+Progrese | Pluto | Ascendent | Seskvikvadrát | Ve vztazích s partnery a společníky se {1} dlouhodobě přetahuje o to, kdo udává směr, a pomáhá spojit převzetí odpovědnosti s ochotou naslouchat.
+Progrese | Pluto | Medium coeli | Kvinkunx | Hluboké proudy z domova, kde hrál silnou roli rodič v pozadí, nejčastěji otec, se léta mísí do pracovních rozhodnutí a {1} je musí stále přerovnávat.
+Progrese | Pluto | Medium coeli | Polosextil | Zásadní pracovní změny tu nepřicházejí jako jeden zlom, ale jako postupné kroky, ve kterých se {1} učí brát na sebe víc odpovědnosti.
+Progrese | Pluto | Medium coeli | Polokvadrát | Povolání se v průběhu let několikrát zásadně mění a každá taková změna {1a} posune k jiné představě o tom, kým chce ve světě být.
+Progrese | Pluto | Medium coeli | Seskvikvadrát | Změny v rodině z dětství zasahují do pracovní dráhy víc, než se zdá, a pomáhá oddělit rozhodnutí o kariéře od starých rodinných očekávání.
+Progrese | Chiron | Slunce | Kvinkunx | Zvyk pomáhat zazářit druhým a vlastní cíle odsouvat se tře s potřebou žít podle sebe a {1} musí opakovaně vážit, komu dá své síly.
+Progrese | Chiron | Slunce | Polosextil | Během dlouhého období {1} nachází vlastní střed, když přestane hledat potvrzení své hodnoty jen v očích druhých.
+Progrese | Chiron | Slunce | Polokvadrát | Vnitřní neklid kolem otázky, k čemu je život {1g}, {1:ho|ji} pobízí ukazovat se a dokazovat, a hlubší jistotu přinese teprve to, co má smysl i bez potlesku.
+Progrese | Chiron | Slunce | Seskvikvadrát | Hlad po tom být {1:viděn a uznán|viděna a uznána} se znovu probouzí a {1} má příležitost postavit sebeúctu na vlastních základech, ne na cizím obdivu.
+Progrese | Chiron | Měsíc | Kvinkunx | Role toho, kdo se o všechny stará, a vlastní hlad po bezpečí se dlouho nesnadno potkávají a {1} pořád znovu hledá, kdy pečovat a kdy si o péči říct.
+Progrese | Chiron | Měsíc | Polosextil | Vztah k matce se během dlouhého období pomalu vyjasňuje a {1} z něj čerpá porozumění, které uplatní ve vlastní rodině i v péči o sebe.
+Progrese | Chiron | Měsíc | Polokvadrát | Snaha pečovat lépe, než se kdysi pečovalo o {1a}, se stává vnitřním tlakem a ulevuje, když si {1} dovolí i vlastní únavu a slabost.
+Progrese | Chiron | Měsíc | Seskvikvadrát | Staré pocity citového nedostatku se znovu ozývají v domově i v blízkých vztazích a nutí {1a} najít pro sebe péči, kterou dosud {1:dával|dávala} jen druhým.
+Progrese | Chiron | Merkur | Kvinkunx | Myšlení a vyjadřování se jen ztěžka slaďují s bolavým místem a {1} pořád znovu hledá slova pro to, co vnitřně ví, i když se nevejdou do běžného hovoru.
+Progrese | Chiron | Merkur | Polosextil | Stará zkušenost, že {1a} druzí neposlouchali, se s léty proměňuje v trpělivost, se kterou umí naslouchat a vysvětlovat.
+Progrese | Chiron | Merkur | Polokvadrát | Strach, že řekne něco hloupého, {1a} dlouhodobě nutí slova úzkostně vážit nebo raději mlčet, a právě odvaha promluvit nedokonale tu léčí.
+Progrese | Chiron | Merkur | Seskvikvadrát | Pocit, že nemluví ani nemyslí dost dobře, se vrací v dlouhých vlnách a {1} ho nejlépe zpracuje tím, že své myšlenky zkouší psát nebo předávat po svém.
+Progrese | Chiron | Venuše | Kvinkunx | Vztahy a vlastní pocit hodnoty spolu dlouho neladí a {1} musí znovu a znovu rozlišovat, kdy jde cizí cestou jen proto, aby {1:byl milován|byla milována}.
+Progrese | Chiron | Venuše | Polosextil | Citlivost na nesoulad ve vztazích se léty zjemňuje ve smysl pro krásu a harmonii, který může {1} nabídnout v tvorbě nebo v péči o druhé.
+Progrese | Chiron | Venuše | Polokvadrát | Idealizovaná představa lásky naráží na obyčejné lidi a obyčejné dny a {1a} vnitřně dráždí, dokud se nenaučí mít {1:rád|ráda} i to, co dokonalé není.
+Progrese | Chiron | Venuše | Seskvikvadrát | Pochybnost, zda si zaslouží lásku a dostatek, se v dlouhých vlnách vrací do vztahů i do zacházení s penězi a vede {1a} k tomu, aby si vlastní hodnotu {1:nenechal|nenechala} určovat zvenčí.
+Progrese | Chiron | Mars | Kvinkunx | Chuť jednat a stará nejistota ve vlastní síle jdou na čas každá jinudy a {1} musí hledat, kam svou energii vložit, aby nebyla marná.
+Progrese | Chiron | Mars | Polosextil | Z marného úsilí minulých let se rodí lepší odhad sil a {1} se učí bojovat za věci, které za to stojí.
+Progrese | Chiron | Mars | Polokvadrát | Hněv, který se dřív obracel dovnitř, se v těchto letech hlásí o slovo a {1d} pomáhá dát mu podobu jasného ne, než přeroste ve výčitky vůči sobě.
+Progrese | Chiron | Mars | Seskvikvadrát | Potřeba být první a nejlepší {1a} v tomto dlouhém období pohání i vyčerpává a skutečná síla roste, když přestane dokazovat a začne jednat pro sebe.
+Progrese | Chiron | Jupiter | Kvinkunx | Velké ideály a osobní zranitelnost se nesnadno scházejí a {1} léta dolaďuje, kolik ze svého poslání skutečně unese, aniž by {1:zanedbal|zanedbala} vlastní život.
+Progrese | Chiron | Jupiter | Polosextil | Hledání smyslu se během těchto let pomalu odvrací od velkých slov k osobní zkušenosti a {1} objevuje víru, která vydrží i zklamání.
+Progrese | Chiron | Jupiter | Polokvadrát | Zápal pro velké věci a společné cíle může zakrývat vlastní bolest a {1d} prospívá ptát se, co z toho úsilí patří {1:jemu samotnému|jí samotné}.
+Progrese | Chiron | Jupiter | Seskvikvadrát | Ztráta vysněného poslání nebo zklamání z učitele se vrací jako bolestné téma a {1} z něj postupně vyvozuje skromnější, ale pevnější smysl života.
+Progrese | Chiron | Saturn | Kvinkunx | Pocit viny a nároky povinností se dlouho míjejí s tím, co {1} opravdu potřebuje, a je třeba rozlišovat, za co odpovídá a co jde mimo {1:něj|ni}.
+Progrese | Chiron | Saturn | Polosextil | Trpělivá práce na tom, co dřív bolelo, přináší pomalé uzrání a {1} začíná cítit vlastní autoritu, ne jen cizí měřítka.
+Progrese | Chiron | Saturn | Polokvadrát | Přísný vnitřní soudce {1a} léta pobízí obviňovat sebe nebo okolnosti a úlevu přináší poctivá zpětná vazba bez sebetrestání.
+Progrese | Chiron | Saturn | Seskvikvadrát | Stud za vlastní chyby se v tomto dlouhém období vrací v napjatých situacích a {1} ho uvolní, když přestane dokazovat, že není {1:špatný|špatná}.
+Progrese | Chiron | Uran | Kvinkunx | Touha po volnosti a strach z odmítnutí se těžko snášejí a {1} musí znovu a znovu hledat, jak měnit život, aniž by za sebou {1:pálil|pálila} všechny mosty.
+Progrese | Chiron | Uran | Polosextil | Polohu sdílí celá skupina vrstevníků a {1} z ní osobně čerpá chuť zkoušet nové cesty, která se léty mění v užitečnou odvahu pro druhé.
+Progrese | Chiron | Uran | Polokvadrát | Náhlé rozhodnutí přerušit vztah nebo opustit zavedené místo {1a} v tomto období láká víc než jindy a stojí za to nejdřív poznat, zda {1:ho|ji} žene svoboda, nebo stará rána.
+Progrese | Chiron | Uran | Seskvikvadrát | Generační neklid mezi zraněním a vzpourou se v osobním životě ozve tehdy, když ho rozbudí tranzit, a pak pomáhá převést prudký odpor v tvořivou změnu.
+Progrese | Chiron | Neptun | Kvinkunx | Dojem, že svět je pro jemnou duši příliš drsný, se špatně slučuje s nároky dne a {1} musí opakovaně přeměřovat, kolik snění si dovolí.
+Progrese | Chiron | Neptun | Polosextil | Umění, hudba nebo práce s obrazy se postupně stávají cestou, jak {1} hojí staré bolesti a podporuje druhé.
+Progrese | Chiron | Neptun | Polokvadrát | Únik do představ před bolestí, kterou nejde hned vyřešit, je v tomto období lákavý a vyplácí se dát snění pevný čas a místo, ne celé dny.
+Progrese | Chiron | Neptun | Seskvikvadrát | Zklamání z lidí nebo z víry, do kterých {1} {1:vložil|vložila} naději, se vrací v dlouhých vlnách a pomalu se z nich rodí schopnost pomáhat, aniž by se {1:obětoval|obětovala}.
+Progrese | Chiron | Pluto | Kvinkunx | Silné instinkty a staré zkušenosti s ovládáním se těžko vejdou do obyčejných vztahů a {1} je musí stále překládat do míry, kterou druzí unesou.
+Progrese | Chiron | Pluto | Polosextil | Schopnost vytušit, kde hrozí potíže, se během dlouhého období zpřesňuje a {1} se jí učí věřit, i když ji nedokáže vysvětlit.
+Progrese | Chiron | Pluto | Polokvadrát | Přitažlivost k vypjatým a riskantním situacím je silnější než obvykle a stojí za to ptát se, co v nich {1} vlastně hledá.
+Progrese | Chiron | Pluto | Seskvikvadrát | Staré rány spojené s mocí nebo ovládáním se v tomto dlouhém období znovu otvírají a {1} z nich může vyjít silnější, když si dovolí projít jimi až na dno.
+Progrese | Chiron | Severní uzel | Kvinkunx | Chiron se blíží Jižnímu uzlu a zažité způsoby ochrany před bolestí táhnou {1a} zpět, takže musí v těchto letech rozlišovat, co z nich ještě potřebuje.
+Progrese | Chiron | Severní uzel | Polosextil | Setkání s učiteli, poradci nebo lidmi, kteří {1d} pomohou pojmenovat staré zranění, pozvolna otevírají směr dalšího růstu.
+Progrese | Chiron | Severní uzel | Polokvadrát | Silný pocit, že {1a} čeká určitý úkol, nedá pokoj ani tehdy, když se opakovaně potkává s vlastní slabostí, a právě vytrvalost tu cestu otevírá.
+Progrese | Chiron | Severní uzel | Seskvikvadrát | Staré bolesti a zvyk ustupovat před nimi se vracejí v krizích, kterými je potřeba poctivě projít, aby se cesta dál uvolnila.
+Progrese | Chiron | Ascendent | Kvinkunx | Chiron se blíží Descendentu a v blízkých vztazích {1} dlouho přitahuje lidi s vlastním zraněním, takže musí vážit, kdy pomáhat a kdy nechat druhého jít jeho cestou.
+Progrese | Chiron | Ascendent | Polosextil | Vystupování mezi lidmi se během dlouhého období zjemňuje a {1} se učí ukázat i svou citlivost, aniž by se za ni {1:styděl|styděla}.
+Progrese | Chiron | Ascendent | Polokvadrát | Nesoulad mezi tím, jak {1a} vidí okolí, a tím, jak se cítí, se znovu ozývá a nutí {1:ho|ji} hledat podobu, ve které je {1:sám|sama} sebou.
+Progrese | Chiron | Ascendent | Seskvikvadrát | Partneři a společníci mohou v tomto období nevědomky šlápnout na staré citlivé místo a {1} se učí mluvit o něm otevřeně, místo aby se {1:stáhl|stáhla}.
+Progrese | Chiron | Medium coeli | Kvinkunx | Chiron se blíží nejnižšímu bodu horoskopu a staré zranění z domova, spojené s otcem nebo jiným rodičem v pozadí, se v těchto letech mísí do otázek povolání.
+Progrese | Chiron | Medium coeli | Polosextil | Vlastní zkušenost s bolestí se postupně stává součástí profese a {1} zjišťuje, že právě ona {1:mu|jí} dává v práci autoritu.
+Progrese | Chiron | Medium coeli | Polokvadrát | Pochybnost, zda si zaslouží uznání, {1a} v práci léta pohání k velkým výkonům, a víc pomůže přijmout pochvalu než přidat další úkol.
+Progrese | Chiron | Medium coeli | Seskvikvadrát | Napětí mezi veřejnou rolí a citlivými místy z rodiny se v tomto dlouhém období vrací a {1} ho uvolňuje, když přestane skrývat, odkud přichází.
+Progrese | Severní uzel | Slunce | Kvinkunx | Slunce leží v sousedství Jižního uzlu a {1} se dlouho opírá o to, co už umí, takže musí dolaďovat, kolik ze známých jistot vezme s sebou k novým lidem.
+Progrese | Severní uzel | Slunce | Polosextil | Noví lidé, kteří nyní vstupují do života {1g}, ukazují, kterým směrem rozvíjet vlastní osobnost, jen je potřeba jim jít naproti.
+Progrese | Severní uzel | Slunce | Polokvadrát | Nové známosti a spolupráce přicházejí v době, kdy si {1} ujasňuje vlastní cíl, a vnitřní tlak {1:ho|ji} nutí rozhodnout, se kterými lidmi chce jít dál.
+Progrese | Severní uzel | Slunce | Seskvikvadrát | Kontakty, které se objevují, často připomínají staré role, ve kterých se {1} {1:cítil|cítila} jistě, a vyplácí se je nepřijímat ze zvyku, ale podle toho, kam opravdu míří.
+Progrese | Severní uzel | Měsíc | Kvinkunx | Měsíc stojí blízko Jižního uzlu a citové zvyky z domova {1a} dlouho táhnou k lidem, u kterých se cítí bezpečně, i když {1:ho|ji} nikam neposouvají.
+Progrese | Severní uzel | Měsíc | Polosextil | Lidé, kteří nabídnou pomoc nebo útěchu, se objevují postupně a {1} se od nich učí pečovat o své city jinak, než je {1:zvyklý|zvyklá}.
+Progrese | Severní uzel | Měsíc | Polokvadrát | Potřeba citové opory se v blízkých vztazích ozývá naléhavěji a {1} je {1:nucen|nucena} hledat lidi, u kterých najde skutečnou pomoc, ne jen známé pohodlí.
+Progrese | Severní uzel | Měsíc | Seskvikvadrát | Staré citové vazby a nálady z domova se vracejí do nových přátelství a {1d} pomáhá všimnout si, kdy hledá útěchu tam, kde ji už najít nemůže.
+Progrese | Severní uzel | Merkur | Kvinkunx | Merkur leží v sousedství Jižního uzlu a zaběhlé názory {1a} léta drží u známých rozhovorů, takže musí stále zkoušet, co nového se dozví od jiných lidí.
+Progrese | Severní uzel | Merkur | Polosextil | Setkání, při kterých si lidé vyměňují myšlenky, pozvolna rozšiřují obzor {1g}, i když zpočátku vyžadují odvahu zeptat se a naslouchat.
+Progrese | Severní uzel | Merkur | Polokvadrát | Výměna názorů s novými lidmi je živá a dráždivá a {1} cítí tlak domyslet, které myšlenky {1:ho|ji} skutečně vedou dál.
+Progrese | Severní uzel | Merkur | Seskvikvadrát | Rozhovory se opakovaně stáčejí k tématům, která {1} dávno zná, a vnitřní neklid {1:ho|ji} pobízí hledat lidi, od nichž se může opravdu něco naučit.
+Progrese | Severní uzel | Venuše | Kvinkunx | Venuše stojí blízko Jižního uzlu a {1} se v lásce i ve vkusu dlouho drží osvědčených vzorů, takže musí stále vážit, kolik pohodlí vymění za nové setkání.
+Progrese | Severní uzel | Venuše | Polosextil | Kulturní akce, umění nebo společná setkání přivádějí do života {1g} lidi, se kterými se může rozvíjet citem i vkusem.
+Progrese | Severní uzel | Venuše | Polokvadrát | Romantická nebo umělecká setkání přicházejí s neklidem, který {1a} nutí rozlišit, zda {1:ho|ji} vztah posouvá, nebo jen příjemně zaměstnává.
+Progrese | Ascendent | Slunce | Kvinkunx | Někdo blízký nebo společník teď táhne jinam, než kam {1} míří, a vztah se rok či dva dolaďuje po malých krocích, bez jasné odpovědi, kdo má ustoupit.
+Progrese | Ascendent | Slunce | Polosextil | Reakce lidí na první dojem {1d} ukazují, co ze sebe zatím schovává, a ochota ukázat se {1:celý|celá} stojí úsilí, které se ale vrací.
+Progrese | Ascendent | Slunce | Polokvadrát | Dosavadní image přestává {1d} sedět a vnitřní tlak {1:ho|ji} žene vyjasnit si, jak chce působit, třeba změnou vzhledu nebo stylu jednání s lidmi.
+Progrese | Ascendent | Slunce | Seskvikvadrát | Partner nebo blízký spolupracovník teď zpochybňuje, co {1} považuje za své, a z třenice vyjde jasněji, když si obhájí vlastní cíl bez soupeření.
+Progrese | Ascendent | Měsíc | Kvinkunx | Citové potřeby {1g} a nároky partnera nebo lidí ve společné domácnosti se v těchto letech nekryjí a denní rytmus je třeba opakovaně přestavovat, než najde snesitelnou podobu.
+Progrese | Ascendent | Měsíc | Polosextil | Domov, jídlo a odpočinek získávají větší místo v tom, jak {1} žije, a nový denní rytmus se zabydlí, jen když mu dá vědomou pozornost.
+Progrese | Ascendent | Měsíc | Polokvadrát | Potřeba citové jistoty teď naléhá čím dál víc a {1} cítí neklid, dokud nezmění to, co ve svém prostředí nebo ve vztazích dlouho {1:snášel|snášela}.
+Progrese | Ascendent | Měsíc | Seskvikvadrát | Ve vztahu s partnerem nebo s blízkou ženou se ozývají nenaplněné citové nároky a {1d} prospěje mluvit o nich otevřeně, než se promění ve vyčítání.
+Progrese | Ascendent | Merkur | Kvinkunx | Společné plány s partnerem nebo obchodním společníkem se v této době přepisují znovu a znovu a {1} se učí, které podrobnosti si nechat potvrdit písemně.
+Progrese | Ascendent | Merkur | Polosextil | Nová dovednost, kurz nebo psaní se nabízejí jako cesta, jak se {1} může lidem ukázat, a výsledek přinese teprve pravidelné cvičení.
+Progrese | Ascendent | Merkur | Polokvadrát | Co {1} říká a píše, se dostává pod drobnohled okolí a tlak na vyjádření {1a} nutí promyslet si názor dřív, než ho vysloví nahlas.
+Progrese | Ascendent | Merkur | Seskvikvadrát | Debaty ve dvojici se rok či dva mění v přezkoušení, kdo má pravdu, a {1} získá víc, když klade otázky a poslouchá, než když hned vyvrací.
+Progrese | Ascendent | Venuše | Kvinkunx | Partner a {1} mají teď jinou představu o tom, co si ve vztahu dopřát, a soužití chce opakované dohody o čase, penězích i něžnosti.
+Progrese | Ascendent | Venuše | Polosextil | Za vstřícnost a takt přichází {1d} víc ocenění, ale skutečné nové přátelství vznikne až z vlastního podnětu, ne čekáním na pozvání.
+Progrese | Ascendent | Venuše | Polokvadrát | Nespokojenost se vzhledem nebo s tím, jak {1} působí na lidi, se v těchto letech hromadí a pobízí ke změně, jen je dobré nehledat ocenění v utrácení.
+Progrese | Ascendent | Venuše | Seskvikvadrát | Vztah s partnerem se ocitá pod tlakem nevyslovených přání a {1} nejvíc získá, když nahlas řekne, co v lásce postrádá, místo aby mlčky {1:čekal|čekala}.
+Progrese | Ascendent | Mars | Kvinkunx | Společné podnikání nebo sport ve dvojici chtějí stálé dolaďování tempa, protože {1} a partner jedou každý jinou rychlostí.
+Progrese | Ascendent | Mars | Polosextil | Odvaha jít do věcí po svém se teprve rozjíždí a {1} ji posílí, když začne s jedním konkrétním úkolem, který dotáhne {1:sám|sama}.
+Progrese | Ascendent | Mars | Polokvadrát | Potřeba ozvat se za sebe teď sílí a {1} se přestává nechat odsouvat, jen je dobré rozlišit pevný postoj od zbytečné hádky.
+Progrese | Ascendent | Mars | Seskvikvadrát | Žár a podráždění se ve vztahu snadno slévají a {1} s partnerem nejlépe vyjde, když spory řeší hned a nahlas, ne skrytým vzdorem.
+Progrese | Ascendent | Jupiter | Kvinkunx | Velkorysé plány partnera nebo společníka se nekryjí s tím, co {1} právě potřebuje, a společná cesta se hledá stálým upravováním slibů i rozpočtu.
+Progrese | Ascendent | Jupiter | Polosextil | Chuť učit se nebo poznat jiné prostředí se probouzí a skutečnou podobu dostane, až když {1} {1:sám|sama} zařídí první krok.
+Progrese | Ascendent | Jupiter | Polokvadrát | Dobrá nálada se snadno přelije do přemíry, ať jde o jídlo, výdaje nebo plány, a rovnováhu vrátí jasná míra, kterou si {1} {1:sám|sama} stanoví.
+Progrese | Ascendent | Jupiter | Seskvikvadrát | Rada nebo pomoc od partnera, právníka či učitele teď přichází s podmínkami, které {1a} svazují, a dohodu je dobré zvážit dřív, než ji přijme.
+Progrese | Ascendent | Saturn | Kvinkunx | Někdo starší nebo přísnější po boku {1g} klade nároky, ke kterým se musí stále přizpůsobovat, a vyjasní se, když si řekne, kterou odpovědnost přijme za svou a kterou ne.
+Progrese | Ascendent | Saturn | Polosextil | Pevnější denní řád a péče o záda, klouby či zuby se teď vyplácejí a {1} si je osvojí jen trpělivým opakováním, ne jedním předsevzetím.
+Progrese | Ascendent | Saturn | Polokvadrát | Odpovědnost, kterou {1} dosud {1:nesl|nesla} potichu, vychází na světlo a tlak {1:ho|ji} nutí jednat dospěle, i když by raději ještě {1:počkal|počkala}.
+Progrese | Ascendent | Saturn | Seskvikvadrát | Partner nebo společník zkouší trpělivost {1g} chladem či kritikou a vztah unese víc, když se obě strany dohodnou na pravidlech místo mlčení.
+Progrese | Ascendent | Uran | Kvinkunx | Závazek k partnerovi nebo plán společného života teď {1d} nesedí tak, jak by měl, a místo rychlého rozhodnutí pomáhá postupně zkoušet, kolik volnosti vztah snese.
+Progrese | Ascendent | Uran | Polosextil | Nová skupina lidí, technika nebo neobvyklý koníček otvírají {1d} cestu k svobodnějšímu projevu, která se ale otevře jen vytrvalým zkoušením.
+Progrese | Ascendent | Uran | Polokvadrát | Touha ukázat se jinak, než {1a} lidé znají, sílí až k neklidu a dobře poslouží dát jí podobu, která neboří všechno najednou.
+Progrese | Ascendent | Uran | Seskvikvadrát | Partnerství otřásají nečekané změny nálad či plánů a {1} lépe obstojí, když druhému nechá prostor a {1:sám|sama} si ho také vezme.
+Progrese | Ascendent | Neptun | Kvinkunx | Partner nebo společník se v této době jeví jinak, než ve skutečnosti je, a {1} si obraz o něm musí opakovaně opravovat podle toho, co dělá, ne co slibuje.
+Progrese | Ascendent | Neptun | Polosextil | Umělecký sklon nebo zvláštní citlivost {1g} si získávají uznání u lidí, ale ukázat je stojí odvahu a pravidelnou práci.
+Progrese | Ascendent | Neptun | Polokvadrát | Snaha vyhovět představám druhých se teď vrací jako únava a nejasnost, co {1} vlastně chce, a pomáhá častěji říct ne a víc spát.
+Progrese | Ascendent | Neptun | Seskvikvadrát | Partnerovi nebo společníkovi {1} snadno věří víc, než je zdrávo, a u peněz či společných plánů je moudré poměřovat sliby skutečnými činy.
+Progrese | Ascendent | Pluto | Kvinkunx | Partner, šéf nebo společník chce mít rozhodující slovo ve věcech, které {1} pokládá za své, a soužití se ustaluje jen pomalým vyjednáváním.
+Progrese | Ascendent | Pluto | Polosextil | Starý způsob, jak se {1} brání a schovává, ztrácí smysl a hlubší proměna osobnosti začne, když se odváží jeden zvyk opravdu pustit.
+Progrese | Ascendent | Pluto | Polokvadrát | Chuť držet všechno pevně v rukou v {1l} sílí a vnitřní napětí se nejlépe vybije v úkolu, kde se dá něco opravdu přestavět, ne v ovládání lidí.
+Progrese | Ascendent | Pluto | Seskvikvadrát | Mocenské napětí ve vztahu se dostává na povrch a {1} z něj vyjde silnější, když přestane přesvědčovat a řekne jasně, co je pro {1:něj|ni} nepřijatelné.
+Progrese | Ascendent | Chiron | Kvinkunx | Do života {1g} vstupuje někdo, v jehož příběhu poznává kus svého vlastního, a vztah s ním chce stálé rozlišování, co patří komu.
+Progrese | Ascendent | Chiron | Polosextil | Péče o tělo nebo rozhovory s terapeutem se rok či dva nabízejí jako začátek léčivé cesty, přínos ale přijde jen s pravidelností.
+Progrese | Ascendent | Chiron | Polokvadrát | Staré pocity nedostatečnosti vyplouvají při setkání s novými lidmi a tlak povolí, když {1} přestane zakrývat, co {1:mu|jí} jde ztěžka.
+Progrese | Ascendent | Chiron | Seskvikvadrát | Blízký vztah odkrývá, kde {1} od partnera čeká uzdravení vlastní bolesti, a úkolem je vzít péči o ni zpátky do vlastních rukou.
+Progrese | Ascendent | Severní uzel | Kvinkunx | Staré známosti a navyklé role táhnou {1a} zpátky, zatímco nová setkání ještě nemají pevný tvar, a obojí chce průběžné vyvažování.
+Progrese | Ascendent | Severní uzel | Polosextil | Rozhovor nebo spolupráce s někým novým naznačí směr, kterým {1} dál poroste, a stojí za to tu stopu sledovat, i když vede mimo pohodlí.
+Progrese | Ascendent | Severní uzel | Polokvadrát | Lidé, se kterými {1} teď spolupracuje, kladou otázky, kam vlastně směřuje, a ten tlak je podnětem udělat krok, který dlouho {1:odkládal|odkládala}.
+Progrese | Ascendent | Severní uzel | Seskvikvadrát | Návrat ke starým vazbám nebo k pohodlné roli v partě je lákavý a {1} pozná, že spokojenost přinese spíš to, co je zatím nezvyklé.
+Progrese | Ascendent | Ascendent | Polosextil | Ascendent se vzdálil o třicet stupňů od místa z narození a {1} zkouší nový způsob, jak se představovat a starat o tělo, který si osvojí jen vědomou snahou.
+Progrese | Ascendent | Ascendent | Polokvadrát | Ascendent se vzdálil od místa z narození o pětačtyřicet stupňů a dosavadní způsob vystupování začíná tlačit jako těsný oděv, takže {1} hledá podobu odpovídající dnešnímu věku.
+Progrese | Ascendent | Medium coeli | Kvinkunx | Ve zralejším věku se Ascendent blíží protějšku Medium coeli a domov, kořeny i pracovní role si žádají nové rozdělení, které se hledá postupně.
+Progrese | Ascendent | Medium coeli | Polosextil | Úhel vzniká jen u narozených daleko na severu nebo na jihu, kde Ascendent stojí blízko Medium coeli, a přináší snahu sladit vlastní povahu s tím, kam {1a} táhne povolání.
+Progrese | Ascendent | Medium coeli | Polokvadrát | Tento úhel se objeví jen u horoskopů z vysokých zeměpisných šířek, kde osy stojí těsně u sebe, a přináší tlak ujasnit si, kým {1} chce být ve světě.
+Progrese | Ascendent | Medium coeli | Seskvikvadrát | Později v životě se Ascendent dostává do napjatého úhlu k Medium coeli z narození a {1} cítí potřebu přestavět poměr mezi prací a domovem podle toho, kým se mezitím {1:stal|stala}.
+Progrese | Medium coeli | Slunce | Kvinkunx | Rodinné zázemí a otec nebo jiný rodič v pozadí si žádají pozornost, kterou ambice nechtějí pustit, a rovnováha se hledá opakovaně.
+Progrese | Medium coeli | Slunce | Polosextil | Představa o vlastním povolání se zostřuje a {1} se k ní přiblíží, když o svých výsledcích začne mluvit nahlas a nečeká, až si jich všimnou jiní.
+Progrese | Medium coeli | Slunce | Polokvadrát | Pocit, že práce nepřináší tolik, kolik {1} odvádí, se mění v tlak na změnu a dobře poslouží jednat s vedením věcně, s doklady v ruce.
+Progrese | Medium coeli | Slunce | Seskvikvadrát | Rodinné povinnosti nebo stěhování se kříží s pracovními cíli a {1} potřebuje rozhodnout, co z toho má na rok či dva přednost.
+Progrese | Medium coeli | Měsíc | Kvinkunx | Potřeby domácnosti, péče o děti nebo o stárnoucího rodiče se vlamují do pracovního plánu a {1} hledá uspořádání, které se dá stále upravovat.
+Progrese | Medium coeli | Měsíc | Polosextil | Nálady a intuice napovídají {1d}, kde v práci hledat své místo, a stojí za to brát je vážně, i když je zatím těžké vysvětlit je ostatním.
+Progrese | Medium coeli | Měsíc | Polokvadrát | Pozornost lidí se obrací k {1d}, často díky přátelům nebo společné akci, a z tohoto rozruchu se rodí nová pracovní etapa, pokud nezůstane jen u nálady.
+Progrese | Medium coeli | Měsíc | Seskvikvadrát | Citové vazby k domovu a k rodině z dětství se připomínají silněji než obvykle a {1d} pomůže dát jim čas, než se pustí do velkých pracovních změn.
+Progrese | Medium coeli | Merkur | Kvinkunx | Doma se teď řeší věci, o kterých se dlouho mlčelo, a {1} se učí mluvit s rodinou jinak než v práci, aby se obojí nepletlo.
+Progrese | Medium coeli | Merkur | Polosextil | Odborný názor {1g} se začíná prosazovat, ale uznání si žádá doklad, třeba osvědčení, článek nebo dobře připravenou prezentaci.
+Progrese | Medium coeli | Merkur | Polokvadrát | V práci se čeká, že {1} řekne jasně, co si myslí, a tlak vyjádřit se veřejně {1a} donutí utřídit vlastní postoj.
+Progrese | Medium coeli | Merkur | Seskvikvadrát | Rozhovor s rodičem v pozadí, nejčastěji s otcem, nebo rodinná dohoda ovlivňuje pracovní rozhodnutí a {1} si potřebuje oddělit radu od povinnosti.
+Progrese | Medium coeli | Venuše | Kvinkunx | Krása a pohodlí domova lákají víc než kariéra a {1} hledá, jak doma utrácet a odpočívat, aniž by pracovní závazky zůstaly stranou.
+Progrese | Medium coeli | Venuše | Polosextil | Lepší ohodnocení nebo práce s uměním či s lidmi se nabízejí a {1} k nim dojde, když si o ně řekne {1:sám|sama}.
+Progrese | Medium coeli | Venuše | Polokvadrát | Touha po lepším platu nebo hezčím pracovním prostředí teď {1a} tlačí k vyjednávání a nejlépe dopadne, když vlídnost spojí s jasným požadavkem.
+Progrese | Medium coeli | Venuše | Seskvikvadrát | Vztahy v rodině z dětství, hlavně s otcem nebo jiným rodičem v pozadí, si žádají víc vlídnosti a usmíření a pokoj v rodině se pak projeví i v pracovní pohodě.
+Progrese | Medium coeli | Mars | Kvinkunx | Opravy domu, stěhování nebo spory doma spotřebují sílu, kterou {1} {1:chtěl|chtěla} dát práci, a rozvrh se musí opakovaně měnit.
+Progrese | Medium coeli | Mars | Polosextil | Chuť pustit se v práci do něčeho rázně nového se probouzí, a aby se proměnila ve výsledek, potřebuje konkrétní plán a vytrvalost.
+Progrese | Medium coeli | Mars | Polokvadrát | Odpovědnost v práci roste rychleji, než {1} {1:čekal|čekala}, a vnitřní tlak dokázat, že na ni stačí, je dobré proměnit ve výkon, ne v souboj s kolegy.
+Progrese | Medium coeli | Mars | Seskvikvadrát | Napjatá atmosféra doma nebo spor s rodičem {1a} pobízejí k činu, třeba k odchodu z prostředí, které {1d} nesvědčí, a rozhodnutí je dobré udělat s chladnou hlavou.
+Progrese | Medium coeli | Jupiter | Kvinkunx | Větší byt, výpomoc rodině nebo péče o širší příbuzenstvo si žádají prostředky i čas, které {1} znovu a znovu dělí mezi domov a kariéru.
+Progrese | Medium coeli | Jupiter | Polosextil | Kontakt se zahraničím, studium nebo právní obor se nabízejí jako pracovní rozšíření a {1} je využije, když se jim cíleně věnuje.
+Progrese | Medium coeli | Jupiter | Polokvadrát | Pracovní úspěch láká k rychlému rozšíření a {1} si udrží zisk, když každý další krok, smlouvu či výdaj nejprve propočítá.
+Progrese | Medium coeli | Jupiter | Seskvikvadrát | Velkorysost vůči rodině nebo velké plány s domem snadno přerostou možnosti {1g} a rozumné je držet rodinné sliby v mezích toho, co se dá splnit.
+Progrese | Medium coeli | Saturn | Kvinkunx | Povinnosti vůči otci, jinému stárnoucímu rodiči nebo k domu narušují pracovní plány a {1} hledá uspořádání, které se dá dlouhodobě udržet.
+Progrese | Medium coeli | Saturn | Polosextil | Ctižádost dostává jasnější tvar a {1} se k cíli přiblíží, když si sestaví realistický plán na několik let a začne jeho první částí.
+Progrese | Medium coeli | Saturn | Polokvadrát | Velké rozhodnutí o povolání nebo o přestěhování teď naléhavě dozrává a {1} ho zvládne nejlépe s pečlivým plánem a bez ukvapených zkratek.
+Progrese | Medium coeli | Saturn | Seskvikvadrát | Rodinné starosti, třeba kolem domu nebo rodiče v pozadí, nejčastěji otce, zatěžují i pracovní výkon a {1d} prospěje sdílet odpovědnost s ostatními v rodině.
+Progrese | Medium coeli | Uran | Kvinkunx | Nečekané změny doma nebo nový způsob bydlení rozkolísají pracovní rytmus a {1} se musí stále přizpůsobovat, než se poměry usadí.
+Progrese | Medium coeli | Uran | Polosextil | Nápad, jak pracovat po svém, se setkává s ohlasem a {1} ho prosadí, když najde spojence mezi kolegy nebo v nějakém spolku.
+Progrese | Medium coeli | Uran | Polokvadrát | Chuť prosadit se po svém vyvolává rozruch v práci i ve společenském postavení a {1} ho využije, když změnu připraví a nevyhlásí ji v hněvu.
+Progrese | Medium coeli | Uran | Seskvikvadrát | Touha odpoutat se od rodinných očekávání sílí a {1} lépe obstojí, když svou cestu vysvětlí, místo aby za sebou prudce {1:zavřel|zavřela} dveře.
+Progrese | Medium coeli | Neptun | Kvinkunx | Nejasné poměry doma, třeba kolem nemovitosti nebo péče o člena rodiny, rozmazávají pracovní priority a {1} si je musí co chvíli znovu ujasňovat.
+Progrese | Medium coeli | Neptun | Polosextil | Tvořivý nápad nebo práce pro dobrou věc {1a} přitahují a smysl dostanou, když se z představy stane úkol s termínem.
+Progrese | Medium coeli | Neptun | Polokvadrát | V práci {1} snadno ztrácí směr nebo se nechá postrkovat jinými a pomáhá vrátit se k tomu, co {1:sám|sama} považuje za smysluplné.
+Progrese | Medium coeli | Neptun | Seskvikvadrát | Domov ztrácí pevné obrysy, třeba kvůli nejistému bydlení nebo citlivé rodinné situaci, a {1d} pomáhá oddělit vlastní pocity od nálad ostatních v rodině.
+Progrese | Medium coeli | Pluto | Kvinkunx | Domov prochází hlubokou přestavbou, ať jde o stavbu, rozdělení majetku, nebo vztahy, a {1} musí průběžně skládat pracovní plány kolem toho, co se doma mění.
+Progrese | Medium coeli | Pluto | Polosextil | Schopnost jít v práci ke kořeni problému se dostává do popředí a {1} si jí získá respekt, když ji použije pro věc, ne pro moc.
+Progrese | Medium coeli | Pluto | Polokvadrát | Postavení v práci se zásadně hýbe a staré chyby nebo nedořešené věci mohou vyjít najevo, proto se vyplatí uklidit je dřív, než to udělá někdo jiný.
+Progrese | Medium coeli | Pluto | Seskvikvadrát | Rodinný majetek nebo spor o to, kdo doma rozhoduje, si teď žádají pevnost a {1} uspěje spíš trpělivým vyjednáváním než tlakem.
+Progrese | Medium coeli | Chiron | Kvinkunx | Péče o někoho z rodiny nebo vlastní citlivé místo z dětství si berou čas, který chtěla práce, a {1} hledá rozvrh, ve kterém nebude zapomínat na sebe.
+Progrese | Medium coeli | Chiron | Polosextil | Veřejná role, kterou {1} hraje, začíná vadit tím, co zakrývá, a úleva přichází s každým krokem k upřímnějšímu obrazu v práci.
+Progrese | Medium coeli | Chiron | Polokvadrát | Rozpor mezi tím, jak {1} působí na veřejnosti, a tím, jak se uvnitř cítí, tlačí k přiznání vlastní slabiny před kolegy, které nakonec posílí důvěru.
+Progrese | Medium coeli | Chiron | Seskvikvadrát | Rodinný příběh, o kterém se doma nemluvilo, se ozývá jako únava nebo nechuť k práci a pomáhá dopřát si rozhovor s někým, kdo umí naslouchat.
+Progrese | Medium coeli | Severní uzel | Kvinkunx | Pracovní vztahy z minulosti se znovu hlásí a {1} opakovaně zvažuje, které z nich ještě nesou dál a které už jen drží na místě.
+Progrese | Medium coeli | Severní uzel | Polosextil | Setkání v pracovním prostředí může přerůst v blízký vztah nebo trvalé spojenectví, pokud {1} vystoupí z role pozorovatele.
+Progrese | Medium coeli | Severní uzel | Polokvadrát | Potřeba být {1:uznáván|uznávána} tlačí {1a} k lidem, kteří mají vliv, a napětí se uvolní, když spolupráci postaví na tom, co {1:sám|sama} opravdu nabízí.
+Progrese | Medium coeli | Severní uzel | Seskvikvadrát | Lákavá je jistota starého místa a známého kolektivu, ale {1} cítí, že posunout se znamená opustit pohodlnou roli, kterou už zná nazpaměť.
+Progrese | Medium coeli | Ascendent | Kvinkunx | V běžném životě se tento úhel téměř neobjeví, neboť vrchol horoskopu se k Ascendentu z narození s léty jen blíží, a kdyby vznikl, žádal by sladit pracovní roli s osobním vystupováním {1g}.
+Progrese | Medium coeli | Ascendent | Polosextil | Třicet stupňů před Ascendentem z narození se pracovní dráha začíná víc spojovat s osobností a {1} zkouší vystupovat v práci svým vlastním stylem.
+Progrese | Medium coeli | Ascendent | Polokvadrát | Na cestě Medium coeli k Ascendentu přichází chvíle, kdy pracovní role a osobní identita {1g} přestávají souhlasit, a tlak vede k ujasnění, za čím si chce stát.
+Progrese | Medium coeli | Ascendent | Seskvikvadrát | Úhel vzniká jen tehdy, když osy stojí v horoskopu nezvykle daleko od sebe, a přináší napětí mezi rodinným zázemím a tím, jak {1} chce působit na lidi.
+Progrese | Medium coeli | Medium coeli | Polosextil | Zhruba ve třiceti letech se pracovní cesta dostává na první rozcestí a {1} zjišťuje, že nový směr si musí vybudovat vlastní snahou, ne setrvačností.
+Progrese | Medium coeli | Medium coeli | Polokvadrát | Okolo pětačtyřicátého roku přichází tlak přehodnotit povolání a postavení ve světě a {1} hledá, jak dát další polovině pracovního života jasnější cíl.

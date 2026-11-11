@@ -85,7 +85,7 @@ Progrese | Měsíc | Měsíc | Konjunkce | Měsíc se po sedmadvaceti letech vra
 Progrese | Měsíc | Měsíc | Opozice | Polovina citového cyklu, asi čtrnáct let po návratu Měsíce na své místo. Přicházejí měsíce vnitřní nespokojenosti a neklidu, kdy {1} může chtít změnu, ale s rozhodnutím je lepší počkat, až se nálada usadí.
 Progrese | Měsíc | Měsíc | Kvadratura | Bod napětí v citovém cyklu, kdy staré zvyky přestávají vyhovovat. Jde spíš o vnitřní nespokojenost než o skutečný problém, proto je rozumné změny v bydlení a vztazích dělat s rozmyslem.
 Progrese | Měsíc | Měsíc | Trigon | Měsíce pohody, kdy se {1} cítí doma ve svém životě. Přeje to rodině, stěhování k lepšímu, novým přátelům a cestám, změny tu přicházejí snadno.
-Progrese | Měsíc | Měsíc | Sextil | Drobná příznivá změna ve zvycích, domácnosti nebo mezi známými. Je čas pozvat lidi k sobě, začít nový režim a dopřát si to, co {1d} dělá dobře.
+Progrese | Měsíc | Měsíc | Sextil | Zvyky, domácnost i vztahy se známými se teď dají snadno změnit k lepšímu. Je čas pozvat lidi k sobě, začít nový režim a dopřát si to, co {1d} dělá dobře.
 Progrese | Měsíc | Merkur | Konjunkce | Hlava je plná nápadů, {1} víc mluví, píše, telefonuje a vyřizuje. Dobré měsíce pro učení a zařizování, jen je třeba nenechat myšlenky běžet i v noci.
 Progrese | Měsíc | Merkur | Opozice | V rozhovorech s příbuznými a sousedy se snadno objeví neporozumění. Na místě je poslouchat a nevyřizovat si věci v rozčilení, zvlášť písemně, protože slova se teď lehko obrátí proti {1d}.
 Progrese | Měsíc | Merkur | Kvadratura | Neklidná mysl a mnoho starostí v hlavě, při kterých se snadno přehlédne detail. Pomůže si texty před podpisem přečíst ještě jednou, nešířit klepy a dát si pozor, aby úzkost nekazila spánek.
@@ -115,7 +115,7 @@ Progrese | Měsíc | Uran | Konjunkce | Náhlá změna nálady, plánů nebo pro
 Progrese | Měsíc | Uran | Opozice | Blízcí lidé mohou překvapit a domácí poměry se náhle změnit. Lepší je nereagovat příkře, nechat ostatním i sobě prostor a nedělat z nálady důvod k roztržce.
 Progrese | Měsíc | Uran | Kvadratura | Neklidné měsíce plné překvapení a rozčilení, kdy {1} jedná z popudu a zneklidňují {1:ho|ji} změny doma. Rozumné je vyhnout se ukvapeným krokům a chránit si spánek a klid.
 Progrese | Měsíc | Uran | Trigon | Příjemná změna, nová známost nebo nečekaný nápad osvěží všední dny. Vhodné měsíce pro cestu, stěhování nebo pro zkoušení nových věcí.
-Progrese | Měsíc | Uran | Sextil | Drobná nečekaná příležitost změnit zaběhnuté věci. Příhodné je vyzkoušet novou cestu, režim nebo skupinu lidí, intuice {1a} teď vede správně.
+Progrese | Měsíc | Uran | Sextil | Nečekaně se otevírá možnost změnit zaběhnuté věci. Příhodné je vyzkoušet novou cestu, režim nebo skupinu lidí, intuice {1a} teď vede správně.
 Progrese | Měsíc | Neptun | Konjunkce | Citlivost roste, sny jsou živé a {1} vnímá nálady okolí jako vlastní. Je to dobrá doba pro hudbu, modlitbu nebo pomoc druhým, je však vhodné nerozhodovat, dokud je v hlavě mlha, a dopřát si klid.
 Progrese | Měsíc | Neptun | Opozice | {1} snadno vidí blízké lidi jinak, než jací jsou, a může být {1:oklamán nebo zklamán|oklamána nebo zklamána}. Pomůže ověřovat si, co slyší, chránit se před citovým vyčerpáním a neutíkat do snění.
 Progrese | Měsíc | Neptun | Kvadratura | Mlhavé nálady, nejistota a neurčité obavy, které nemají jasnou příčinu. Stojí za to držet pevný řád, být {1:opatrný|opatrná} s alkoholem a léky, neposlouchat fámy a neřešit důležité věci, dokud se nerozjasní.
@@ -135,7 +135,7 @@ Progrese | Měsíc | Severní uzel | Konjunkce | Citové rozpoložení se shoduj
 Progrese | Měsíc | Severní uzel | Opozice | Měsíc stojí na Jižním uzlu a {1} se vrací k známému, k návykům a k lidem z minulosti. Nálada bývá níž a snaha jako by narážela na překážky. Zároveň je to čas, kdy se dá odpočinout a nabrat síly z toho, co {1} dobře zná. Pomáhá nebrat to jako selhání, opřít se o blízké a nezůstávat ve starých zvycích déle, než je nutné.
 Progrese | Měsíc | Severní uzel | Kvadratura | City se dostávají do křížku s tím, kam {1} jde. Rozumné je nerozhodovat se pouze podle pohodlí a přiznat si, co teď opravdu pomáhá růst.
 Progrese | Měsíc | Severní uzel | Trigon | Příznivé měsíce, kdy lidé a okolnosti přirozeně podporují krok vpřed. {1} cítí, co má dělat, a nemusí o tom dlouho přemýšlet.
-Progrese | Měsíc | Severní uzel | Sextil | Drobná příležitost poznat lidi nebo prostředí, které {1a} posunou dál. Prospěje říct ano a nezůstat doma ze zvyku.
+Progrese | Měsíc | Severní uzel | Sextil | Teď se nabízí poznat lidi nebo prostředí, které {1a} posunou dál. Prospěje říct ano a nezůstat doma ze zvyku.
 Progrese | Měsíc | Ascendent | Konjunkce | {1} je citlivější a viditelnější a nálada je {1:mu|jí} vidět na tváři. Často dochází ke změně bydlení, k cestě nebo k většímu zájmu o tělo a vzhled.
 Progrese | Měsíc | Ascendent | Opozice | Měsíc přechází na Descendent a pozornost se obrací k partnerovi a blízkým lidem. Citová závislost na druhých je teď silnější a je dobré mluvit otevřeně, nečekat, že se partner domyslí sám.
 Progrese | Měsíc | Ascendent | Kvadratura | {1} je {1:neklidný|neklidná} a nemá stálost v náladě ani v plánech. Spory se ženskými postavami v životě se snadno vyostří. Stojí za to vyhnout se ukvapeným změnám a dbát na pravidelný spánek a jídlo.
@@ -377,7 +377,7 @@ Progrese | Ascendent | Venuše | Konjunkce | {1} působí příjemně, přitažl
 Progrese | Ascendent | Venuše | Opozice | Descendent stojí na Venuši a láska, partnerství a harmonie jsou v popředí. Vztah může začít, prohloubit se nebo změnit podobu. Vyplatí se hlídat výdaje a nepřizpůsobovat se druhým za každou cenu.
 Progrese | Ascendent | Venuše | Kvadratura | Sklon k pohodlí a přehnaným výdajům si žádá pozornost a v citech může přijít zklamání. Vyplatí se dbát na střídmost a nečekat, že láska vyřeší všechno.
 Progrese | Ascendent | Venuše | Trigon | Radost, přátelství a příjemné vystupování jdou ruku v ruce. Roky jsou vhodné pro lásku, umění, finance a společenské události.
-Progrese | Ascendent | Venuše | Sextil | Drobná změna vzhledu, nový přítel nebo příležitost k přivýdělku se teď nabízejí téměř samy. Stačí přijmout, co přichází.
+Progrese | Ascendent | Venuše | Sextil | Nový přítel, změna vzhledu nebo možnost přivydělat si teď přicházejí skoro samy. Stačí přijmout, co se nabízí.
 Progrese | Ascendent | Mars | Konjunkce | {1} je odvážnější, ráznější a chce něco podnikat. Přeje to sportu a akci, je však dobré dávat si pozor na neopatrnost, horkokrevnost a úrazy.
 Progrese | Ascendent | Mars | Opozice | Descendent stojí na Marsu a do popředí se dostávají vztahy plné vášně i napětí. Často začíná silné partnerství, jindy se objeví soupeř nebo ostrý spor. Vyplatí se jednat přímo, ale nedělat ze vztahu bojiště.
 Progrese | Ascendent | Mars | Kvadratura | {1} se snadno rozčílí a chce víc, než tělo snese. Důležité je dbát na bezpečnost, nepřehánět to a vybít se pohybem místo sporem.
@@ -391,7 +391,7 @@ Progrese | Ascendent | Jupiter | Sextil | Je tu příležitost získat nové př
 Progrese | Ascendent | Saturn | Konjunkce | {1} vystupuje vážněji, cítí víc odpovědnosti a méně energie. Vyplatí se dbát na teplo, pohyb a pravidelný režim a nenakládat si příliš.
 Progrese | Ascendent | Saturn | Opozice | Descendent stojí na Saturnu a vztahy se prověřují nebo vstupuje do života někdo starší či přísný. Vyplatí se nečekat hned vřelost a brát závazek vážně.
 Progrese | Ascendent | Saturn | Kvadratura | Těžší doba, kdy překážky dopadají na náladu a na tělo. Prospívá chránit se před prochladnutím a přetížením a nepřebírat cizí břemena.
-Progrese | Ascendent | Saturn | Trigon | {1} je {1:klidný, důstojný a spolehlivý|klidná, důstojná a spolehlivá} a lidé {1:mu|jí} důvěřují. Roky jsou příznivé pro trvalé závazky, dlouhodobé plány a spolupráci se staršími.
+Progrese | Ascendent | Saturn | Trigon | {1} teď působí klidně, důstojně a spolehlivě a lidé {1:mu|jí} důvěřují. Roky jsou příznivé pro trvalé závazky, dlouhodobé plány a spolupráci se staršími.
 Progrese | Ascendent | Saturn | Sextil | Rozumný krok teď upevní postavení {1g} mezi lidmi, kteří od {1:něj|ní} čekají spolehlivost. Pomůže přijít včas a splnit, co {1:slíbil|slíbila}.
 Progrese | Ascendent | Uran | Konjunkce | Přichází náhlá změna ve vystupování, vzhledu nebo životním stylu. {1} překvapuje i {1:sám|sama} sebe a touží po volnosti, je však dobré nepálit za sebou mosty.
 Progrese | Ascendent | Uran | Opozice | Descendent stojí na Uranu a partnerství se může náhle změnit nebo do života vstoupí někdo neobvyklý. Rozumné je dát vztahu víc prostoru a nedělat rozhodnutí v afektu.

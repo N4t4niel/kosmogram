@@ -5,16 +5,16 @@ Progrese denní | Ascendent | Slunce | Polokvadrát | Chuť prosadit se a být v
 Progrese denní | Ascendent | Slunce | Seskvikvadrát | Snaha obhájit se před ostatními může přerůst v ostřejší výměnu, než situace žádá, a klid se vrací, jakmile {1} přestane dokazovat svou pravdu.
 Progrese denní | Ascendent | Měsíc | Kvinkunx | Domácí starosti a setkání s lidmi se během několika dní nevejdou do jednoho programu a {1} je přeskládává podle toho, co zrovna snese.
 Progrese denní | Ascendent | Měsíc | Polosextil | Citlivost na atmosféru kolem se dá krátce obrátit v dobrý odhad lidí, pokud {1} dá na první pocit a ověří si ho rozhovorem.
-Progrese denní | Ascendent | Měsíc | Polokvadrát | Podrážděnost z věcí doma nebo v okolí se na několik dní přenáší do jednání s lidmi, a proto je moudré dopřát si mezi tím chvíli o samotě.
+Progrese denní | Ascendent | Měsíc | Polokvadrát | Podrážděnost z věcí doma nebo v okolí se na několik dní přenáší do jednání s lidmi, a proto je moudré dopřát si mezitím chvíli o samotě.
 Progrese denní | Ascendent | Měsíc | Seskvikvadrát | Citová reakce teď snadno předběhne rozvahu a z jedné výtky se stane velká věc, pokud si {1} nedá čas vychladnout.
 Progrese denní | Ascendent | Merkur | Kvinkunx | Co {1} říká a jak to lidé slyší, se nyní rozchází, takže domluvy je potřeba několikrát upřesnit, než sednou.
 Progrese denní | Ascendent | Merkur | Polosextil | Krátký rozhovor nebo zpráva mohou v příštích dnech otevřít užitečný kontakt, když se {1} přemůže a ozve se první.
 Progrese denní | Ascendent | Merkur | Polokvadrát | Myšlenky běží rychleji než slova a pár dní se vyplácí číst zprávy dvakrát, než odejdou.
 Progrese denní | Ascendent | Merkur | Seskvikvadrát | Hádka o slovíčka nebo zbytečně ostrá odpověď se tyto dny rodí snadno a {1} ji odvrátí, když s odpovědí počká do druhého dne.
-Progrese denní | Ascendent | Venuše | Kvinkunx | Chuť vyjít všem vstříc se zrovna nesnadno snáší s vlastním vkusem a přáním, a {1} hledá, kde je ústupek laskavostí a kde už přetvářkou.
-Progrese denní | Ascendent | Venuše | Polosextil | Příjemné setkání se dá domluvit, jen je potřeba vyjít z pohodlí a pozvat druhé bez čekání na jejich krok.
+Progrese denní | Ascendent | Venuše | Kvinkunx | Chuť vyjít všem vstříc se teď tluče s vlastním vkusem a přáními a {1} hledá, kde je ústupek ještě laskavost a kde už přetvářka.
+Progrese denní | Ascendent | Venuše | Polosextil | Teď se dá domluvit příjemné setkání, jen je potřeba přemoct pohodlnost, pozvat druhé a nečekat, až se ozvou sami.
 Progrese denní | Ascendent | Venuše | Polokvadrát | Touha po pohodlí a hezkých věcech {1a} na pár dní pobízí k utrácení nebo k ústupkům jen kvůli klidu, a má smysl zeptat se, co z toho opravdu chce.
-Progrese denní | Ascendent | Venuše | Seskvikvadrát | Nepozornost od někoho blízkého působí jako odmítnutí a {1} reaguje uraženěji, než by za klidnějších dnů {1:reagoval|reagovala}.
+Progrese denní | Ascendent | Venuše | Seskvikvadrát | {1} teď snadno bere jako odmítnutí, když si {1:ho|ji} někdo blízký nevšimne, a urazí se rychleji než jindy.
 Progrese denní | Ascendent | Mars | Kvinkunx | Nečekaný požadavek zvenčí {1a} na několik dní vytrhne z rozjeté práce a nutí přesunout síly tam, kde jsou právě potřeba.
 Progrese denní | Ascendent | Mars | Polosextil | Pustit se do něčeho nového stojí v nejbližších dnech za pokus, i když začátek jde ztuha a výsledek přijde až s vytrvalostí.
 Progrese denní | Ascendent | Mars | Polokvadrát | Netrpělivost s pomalými lidmi a věcmi {1a} krátce žene do spěchu a nejlépe se vybije pohybem, ne slovy.
@@ -25,7 +25,7 @@ Progrese denní | Ascendent | Jupiter | Polokvadrát | Chuť si dopřát a mít 
 Progrese denní | Ascendent | Jupiter | Seskvikvadrát | Velkorysé gesto nebo přehnané sebevědomí může krátce narazit na lidi, kteří ho nesdílejí, a kus pokory {1d} ušetří zbytečné rozladění.
 Progrese denní | Ascendent | Saturn | Kvinkunx | Povinnosti vůči druhým a vlastní únava se teď nedají sladit a {1} na několik dní pečlivě volí, co odloží a co splní hned.
 Progrese denní | Ascendent | Saturn | Polosextil | Vážnější rozhovor nebo závazek má cenu vzít poctivě, protože pevný krok z těchto dnů se později ukáže jako dobrý základ.
-Progrese denní | Ascendent | Saturn | Polokvadrát | Pocit, že všechno musí unést a zvládnout {1:sám|sama}, se na chvíli vtírá do styku s lidmi, a právě tehdy je důležité o pomoc požádat a nezavírat se.
+Progrese denní | Ascendent | Saturn | Polokvadrát | Pocit, že všechno musí unést a zvládnout {1:sám|sama}, se teď promítá do jednání s lidmi, a právě tehdy je důležité požádat o pomoc a neuzavírat se.
 Progrese denní | Ascendent | Saturn | Seskvikvadrát | Kritika nebo chladné přijetí zasáhne v tyto dny hluboko a {1} se stáhne za přísnou sebekontrolu, ačkoli by situaci prospěl věcný rozhovor.
 Progrese denní | Ascendent | Uran | Kvinkunx | Náhlá změna programu v okolí si žádá improvizaci a {1} pár dnů hledá, kolik volnosti si vezme a kolik ohledu nechá druhým.
 Progrese denní | Ascendent | Uran | Polosextil | Nezvyklý nápad nebo neobvyklý známý může krátce osvěžit všední dny, pokud {1} překoná první nedůvěru k novému.
@@ -33,10 +33,10 @@ Progrese denní | Ascendent | Uran | Polokvadrát | Neklid a chuť vymanit se z 
 Progrese denní | Ascendent | Uran | Seskvikvadrát | Domluva se teď může zvrtnout na poslední chvíli a {1} na překvapení reaguje prudčeji, než je zdrávo, takže rezerva v plánech se vyplatí.
 Progrese denní | Ascendent | Neptun | Kvinkunx | Lidé kolem na chvíli působí jinak, než se později ukáže, a {1} musí svůj první dojem z nich několikrát opravit.
 Progrese denní | Ascendent | Neptun | Polosextil | Citlivost k náladám druhých se v tomto krátkém období dá obrátit v ohleduplnost, jen je potřeba vědomě hlídat, aby nepřešla v únavu.
-Progrese denní | Ascendent | Neptun | Polokvadrát | Únava a roztěkanost na pár dní ubírají jistoty v jednání s lidmi a {1} lépe obstojí, když o důležitých věcech rozhoduje za jasné hlavy.
+Progrese denní | Ascendent | Neptun | Polokvadrát | Únava a roztěkanost {1d} na pár dní berou jistotu v jednání s lidmi, a proto je lepší rozhodovat o důležitých věcech s čistou hlavou.
 Progrese denní | Ascendent | Neptun | Seskvikvadrát | Zklamání z někoho, komu {1} {1:věřil|věřila}, teď zasáhne silněji, než odpovídá věci, a pomáhá podívat se, jestli očekávání nebyla od začátku přehnaná.
 Progrese denní | Ascendent | Pluto | Kvinkunx | Silná přání a nároky okolí se nyní těžko slaďují a {1} hledá, kde trvat na svém a kde vliv na druhé raději pustit z ruky.
-Progrese denní | Ascendent | Pluto | Polosextil | Odhodlání změnit něco ve vzhledu nebo v tom, jak se {1} k lidem staví, tu je, a k proměně vede vytrvalost, ne jediný rázný krok.
+Progrese denní | Ascendent | Pluto | Polosextil | {1} má teď chuť změnit něco ve vzhledu nebo v tom, jak se k lidem staví, a k proměně vede vytrvalost, ne jediný rázný krok.
 Progrese denní | Ascendent | Pluto | Polokvadrát | Mocenská přetahovaná s někým z okolí se rozhoří ze zdánlivé maličkosti a {1} ji ukončí nejsnáz tím, že nebude chtít mít poslední slovo.
 Progrese denní | Ascendent | Pluto | Seskvikvadrát | Nutkání přesvědčit druhé za každou cenu se u {1g} nakrátko vystupňuje a s ním i podezíravost, a otevřená otázka zbaví napětí rychleji než tlak.
 Progrese denní | Ascendent | Chiron | Kvinkunx | Situace, ve kterých se {1} necítí jistě, teď přicházejí nečekaně a {1:on|ona} zkouší, kolik ze své zranitelnosti může před lidmi ukázat.
@@ -47,21 +47,21 @@ Progrese denní | Ascendent | Severní uzel | Kvinkunx | Lidé, se kterými se {
 Progrese denní | Ascendent | Severní uzel | Polosextil | Do nové společnosti nebo skupiny se {1} v příštích dnech dostane, když vynaloží úsilí a ozve se {1:sám|sama}.
 Progrese denní | Ascendent | Severní uzel | Polokvadrát | Ochota přizpůsobit se lidem kolem se krátce střetává s tím, kam {1} opravdu míří, a nutí {1:ho|ji} rozhodnout, čí přání má přednost.
 Progrese denní | Ascendent | Severní uzel | Seskvikvadrát | Setkání nebo společná akce se teď mohou nečekaně zkomplikovat a {1} se na poslední chvíli rozhoduje, jestli jít se skupinou, nebo vlastní cestou.
-Progrese denní | Ascendent | Ascendent | Kvinkunx | Způsob, jakým {1} obvykle vystupuje, na pár dní nesedí k nárokům práce a každodenních povinností, a je lepší ho přizpůsobit, než tlačit na sílu.
-Progrese denní | Ascendent | Ascendent | Polosextil | Dojem, jaký {1} dělá, a to, čeho si cení, se krátce dotýkají, a tyto dny se hodí k otázce, jestli vystupování odpovídá vlastním hodnotám.
+Progrese denní | Ascendent | Ascendent | Kvinkunx | Způsob, jakým {1} obvykle vystupuje, se na pár dní nehodí k nárokům práce a každodenních povinností, a je lepší ho přizpůsobit, než tlačit na sílu.
+Progrese denní | Ascendent | Ascendent | Polosextil | Tyto dny se hodí k otázce, jestli to, jak {1} na lidi působí, odpovídá tomu, čeho si {1:sám|sama} cení.
 Progrese denní | Ascendent | Ascendent | Polokvadrát | Nespokojenost se sebou se na několik dní ozývá naléhavěji a žene {1a} změnit něco v tom, jak působí, třeba v účesu nebo v programu dne.
 Progrese denní | Ascendent | Ascendent | Seskvikvadrát | Vlastní styl jednání krátce naráží na nároky druhých a {1} je náchylnější reagovat podrážděně tam, kde by stačilo klidně vysvětlit svůj postoj.
 Progrese denní | Ascendent | Medium coeli | Kvinkunx | Osobní záležitosti a pracovní role se několik dní nedají dobře spojit a {1} průběžně volí, které dá přednost, aniž by jednu {1:obětoval|obětovala} druhé.
 Progrese denní | Ascendent | Medium coeli | Polosextil | Krátká příležitost ukázat v práci něco ze sebe vyžaduje odvahu vystoupit z obvyklé role.
 Progrese denní | Ascendent | Medium coeli | Polokvadrát | Pocit, že pracovní role {1a} svazuje, se na pár dní zostří a pobízí k rychlé změně, kterou je dobré si nejdřív promyslet.
 Progrese denní | Ascendent | Medium coeli | Seskvikvadrát | Nároky vedení nebo veřejnosti se teď třou s tím, jak se {1} chce ukázat, a z nejasností o tom, kdo za co odpovídá, vzniká napětí.
-Progrese denní | Medium coeli | Slunce | Kvinkunx | Úkoly v práci a to, co {1} chce prosadit za sebe, jdou několik dní jinými směry, a tak se mezi nimi stále rozhoduje a upravuje plán.
-Progrese denní | Medium coeli | Slunce | Polosextil | Šance ukázat v práci, co {1} umí, se nabízí, ale uznání přinese, až když na ní {1:sám|sama} zapracuje a nečeká na vyzvání.
+Progrese denní | Medium coeli | Slunce | Kvinkunx | Úkoly v práci a to, co {1} chce prosadit za sebe, jdou několik dní jinými směry, takže se pořád rozhoduje mezi nimi a upravuje plán.
+Progrese denní | Medium coeli | Slunce | Polosextil | V práci je šance ukázat, co {1} umí, ale uznání přijde, jen když se do toho {1:sám|sama} pustí a nebude čekat na vyzvání.
 Progrese denní | Medium coeli | Slunce | Polokvadrát | Pocit, že práce nestojí za vynaložené úsilí, se vynoří s nečekanou silou a žene {1a} udělat něco, co bude konečně vidět.
 Progrese denní | Medium coeli | Slunce | Seskvikvadrát | Uznání se v těchto dnech nedostavuje tam, kde ho {1} čeká, a ukvapená reakce by uškodila víc než trpělivé dokončení práce.
 Progrese denní | Medium coeli | Měsíc | Kvinkunx | Povinnosti v práci a potřeby domova se teď nedají dobře naplánovat vedle sebe a {1} je dolaďuje den po dni.
-Progrese denní | Medium coeli | Měsíc | Polosextil | Vlídný přístup k lidem v práci může otevřít cestu, ale vyžaduje, aby {1} o svých potřebách {1:dokázal|dokázala} mluvit nahlas.
-Progrese denní | Medium coeli | Měsíc | Polokvadrát | Poznámka matky nebo ženy s autoritou se na pár dní dotkne víc než obvykle a {1} si i pracovní hodnocení bere osobněji, takže odpověď počká na odstup.
+Progrese denní | Medium coeli | Měsíc | Polosextil | Vlídným přístupem si {1} teď může v práci otevřít dveře, jen musí své potřeby také říct nahlas.
+Progrese denní | Medium coeli | Měsíc | Polokvadrát | Poznámka matky nebo ženy s autoritou se teď dotkne víc než obvykle a {1} bere osobněji i pracovní hodnocení, takže s odpovědí je lepší počkat, až to vychladne.
 Progrese denní | Medium coeli | Měsíc | Seskvikvadrát | Rodina a práce se teď o čas přetahují tak, že {1} cítí neklid na obou stranách, a uleví {1:mu|jí}, když vybere jednu věc a tu dotáhne.
 Progrese denní | Medium coeli | Merkur | Kvinkunx | Informace k práci přicházejí z nečekaných stran a {1} musí plány během pár dnů několikrát přepisovat, než do sebe zapadnou.
 Progrese denní | Medium coeli | Merkur | Polosextil | Dobrý nápad k práci se během těchto dnů dá prosadit, jen ho {1} musí pečlivě připravit a předložit včas.
@@ -69,26 +69,26 @@ Progrese denní | Medium coeli | Merkur | Polokvadrát | Rychlé rozhodnutí v p
 Progrese denní | Medium coeli | Merkur | Seskvikvadrát | Spor o to, kdo co řekl nebo slíbil, se v práci snadno vyhrotí a {1} ho uklidní spíš písemným shrnutím než dalším dohadováním.
 Progrese denní | Medium coeli | Venuše | Kvinkunx | Soukromé radosti a pracovní program se dva tři dny nedají skloubit a {1} je přeskupuje tak, aby nepřišlo zkrátka ani jedno.
 Progrese denní | Medium coeli | Venuše | Polosextil | Ochota spolupracovat a vlídné slovo mohou teď v práci získat přízeň, ale jen když {1} nabídne pomoc {1:sám|sama}.
-Progrese denní | Medium coeli | Venuše | Polokvadrát | Výdaje na reprezentaci nebo dárky v práci rychle přerostou rozpočet a {1} si hlídá, co je gesto a co už zbytečnost.
+Progrese denní | Medium coeli | Venuše | Polokvadrát | Výdaje na reprezentaci nebo dárky v práci teď snadno přerostou rozpočet a {1} si hlídá, co je gesto a co už zbytečnost.
 Progrese denní | Medium coeli | Venuše | Seskvikvadrát | Osobní sympatie nebo nechuť k někomu v práci se teď pletou do rozhodování víc, než by měly, a s důležitým verdiktem je dobré počkat.
 Progrese denní | Medium coeli | Mars | Kvinkunx | Elán do práce a to, co role zrovna vyžaduje, jdou proti sobě, takže {1} musí vlastní plán několikrát odložit a znovu rozjet.
 Progrese denní | Medium coeli | Mars | Polosextil | Rázný návrh nebo samostatná práce mohou v těchto dnech posunout věci dopředu, pokud {1} vydrží i po prvním nadšení.
 Progrese denní | Medium coeli | Mars | Polokvadrát | Tlak a soupeření v práci se krátce vyostří a {1} snadno jedná v afektu, ačkoli s chladnou hlavou by {1:dosáhl|dosáhla} víc.
 Progrese denní | Medium coeli | Mars | Seskvikvadrát | Rozčilení z pracovního tempa se teď přenáší domů a {1d} se uleví, když ho vybije pohybem dřív, než přijde mezi své.
-Progrese denní | Medium coeli | Jupiter | Kvinkunx | Pomoc nebo doporučení přicházejí odjinud, než {1} čeká, a vyžadují pružnost, aby se daly během těch pár dní využít.
+Progrese denní | Medium coeli | Jupiter | Kvinkunx | Pomoc nebo doporučení přicházejí odjinud, než {1} čeká, a aby jich během těch pár dní {1:využil|využila}, musí pružně měnit plány.
 Progrese denní | Medium coeli | Jupiter | Polosextil | Příležitost rozšířit si v práci obzor, třeba kurzem nebo novým kontaktem, je na dosah a {1} ji získá, když se o ni {1:sám|sama} přihlásí.
 Progrese denní | Medium coeli | Jupiter | Polokvadrát | Sebedůvěra v práci teď předbíhá skutečné možnosti a {1} má sklon převzít víc závazků, než unese.
 Progrese denní | Medium coeli | Jupiter | Seskvikvadrát | Přehnané očekávání od nového projektu nebo od vedení se může rychle rozplynout a zklamání je menší, když {1} počítá i se střízlivou variantou.
 Progrese denní | Medium coeli | Saturn | Kvinkunx | Nároky v práci přicházejí z nečekaných míst a {1} je musí zařadit do programu, aniž by z něj vypadly dřívější sliby.
-Progrese denní | Medium coeli | Saturn | Polosextil | Pečlivě odvedený úkol v práci teď nenápadně zvýší důvěru vedení, i když se ocení až později.
+Progrese denní | Medium coeli | Saturn | Polosextil | Pečlivě odvedený úkol teď může u vedení nenápadně zvýšit důvěru, i když to ocení až později.
 Progrese denní | Medium coeli | Saturn | Polokvadrát | Zpoždění nebo odmítnutí v práci na několik dnů ubírá chuť a {1} se s ním vyrovná lépe, když si úkol rozdělí na menší kroky.
 Progrese denní | Medium coeli | Saturn | Seskvikvadrát | Přísné hodnocení nebo nečekaná překážka mohou teď {1a} rozladit natolik, že má chuť se vzdát, přitom stačí vydržet několik dní, než tlak povolí.
-Progrese denní | Medium coeli | Uran | Kvinkunx | Změna v pracovním programu přijde v těchto dnech bez varování a {1} musí rychle zvážit, co z dosavadních plánů zachrání.
+Progrese denní | Medium coeli | Uran | Kvinkunx | Změna v pracovním programu může v těchto dnech přijít bez varování a {1} pak musí rychle zvážit, co z dosavadních plánů zachrání.
 Progrese denní | Medium coeli | Uran | Polosextil | Nový postup nebo technická novinka mohou v práci pomoci, když se je {1} během pár dnů odhodlá vyzkoušet.
 Progrese denní | Medium coeli | Uran | Polokvadrát | Plán v práci se může několikrát změnit a {1} si zachová nadhled, když nebude každou novinku brát jako útok na své postavení.
-Progrese denní | Medium coeli | Uran | Seskvikvadrát | Projekt, který vypadal hotový, se teď na poslední chvíli rozpadne nebo změní, a klidná improvizace zmůže víc než hledání viníka.
+Progrese denní | Medium coeli | Uran | Seskvikvadrát | Projekt, který vypadal hotový, se teď může na poslední chvíli rozpadnout nebo změnit, a klidná improvizace zmůže víc než hledání viníka.
 Progrese denní | Medium coeli | Neptun | Kvinkunx | Zprávy a sliby z práce se ze dne na den mění pod rukama a {1} se musí znovu ujišťovat, na čem se s ostatními {1:domluvil|domluvila}.
-Progrese denní | Medium coeli | Neptun | Polosextil | Fantazii nebo soucit lze nyní vnést do práce, pokud {1} najde odvahu ukázat něco, co není hned měřitelné.
+Progrese denní | Medium coeli | Neptun | Polosextil | Teď je dobrá chvíle vnést do práce fantazii nebo soucit, pokud {1} najde odvahu ukázat i něco, co se nedá hned změřit.
 Progrese denní | Medium coeli | Neptun | Polokvadrát | Cíle v práci se na chvíli rozmazávají a {1} snadno podepíše nebo slíbí něco, čemu plně nerozumí, proto je u smluv na místě opatrnost.
 Progrese denní | Medium coeli | Neptun | Seskvikvadrát | Zklamání z vedení nebo z vlastního výkonu může teď ubrat chuť do práce, a klid se vrací, když {1} oddělí skutečné chyby od obav.
 Progrese denní | Medium coeli | Pluto | Kvinkunx | Tlak shora a vlastní přesvědčení o tom, jak má práce vypadat, se těžko slaďují a {1} po několik dní volí, za co se postavit a co nechat být.
@@ -96,18 +96,18 @@ Progrese denní | Medium coeli | Pluto | Polosextil | Je tu příležitost změn
 Progrese denní | Medium coeli | Pluto | Polokvadrát | Mocenské hry v práci se krátce přiostří a {1} si zachová sílu, když nepřistoupí na nátlak ani ho {1:sám|sama} nepoužije.
 Progrese denní | Medium coeli | Pluto | Seskvikvadrát | Stará pracovní křivda nebo rodinná očekávání o tom, čím má {1} být, se zrovna vynoří silněji a je dobré je pojmenovat, než začnou řídit jednání.
 Progrese denní | Medium coeli | Chiron | Kvinkunx | Situace v práci nečekaně připomenou staré pocity nedostatečnosti a {1} hledá, jak plnit roli a přitom nepopírat, co {1:ho|ji} bolí.
-Progrese denní | Medium coeli | Chiron | Polosextil | Kolega nebo klient s podobným trápením se v těchto dnech objeví v cestě a {1} mu pomůže, když překoná vlastní ostych.
+Progrese denní | Medium coeli | Chiron | Polosextil | V těchto dnech může {1} potkat kolegu nebo klienta s podobným trápením a pomůže mu, když překoná vlastní ostych.
 Progrese denní | Medium coeli | Chiron | Polokvadrát | Kritika v práci se teď dotkne starého zranění a {1} cítí nutkání to napravit hned, ačkoli víc zmůže chvíle klidu.
-Progrese denní | Medium coeli | Chiron | Seskvikvadrát | Zakopnutí před ostatními v práci se prožívá bolestněji, než odpovídá skutečnosti, a humor ho zmenší rychleji než výčitky.
-Progrese denní | Medium coeli | Severní uzel | Kvinkunx | Každodenní povinnosti a lidé, kteří {1a} posouvají dál, teď stojí na různých místech a {1} se musí rozhodovat, kam dát čas.
-Progrese denní | Medium coeli | Severní uzel | Polosextil | Kontakt, který může v práci pomoci, je na dosah, ale vyžaduje, aby {1} {1:oslovil|oslovila} někoho, koho zatím zná jen zběžně.
+Progrese denní | Medium coeli | Chiron | Seskvikvadrát | Přešlap před kolegy teď {1} prožívá hůř, než si zaslouží, a humor pomůže rychleji než výčitky.
+Progrese denní | Medium coeli | Severní uzel | Kvinkunx | Každodenní povinnosti a lidé, kteří {1a} posouvají dál, teď táhnou každý jinam a je potřeba volit, komu dát čas.
+Progrese denní | Medium coeli | Severní uzel | Polosextil | V práci by teď mohl pomoci kontakt, který je na dosah, jen musí {1} oslovit někoho, koho zatím zná jen zběžně.
 Progrese denní | Medium coeli | Severní uzel | Polokvadrát | Skupina nebo schůzka, ve které by {1} {1:chtěl|chtěla} být, se teď zdá nedostupná, a netrpělivost pobízí k ráznému kroku, který stojí za promyšlení.
 Progrese denní | Medium coeli | Severní uzel | Seskvikvadrát | Spolupráce, na kterou {1} spoléhá, se může v těchto dnech nečekaně zadrhnout a nutí rychle hledat jiné spojence.
 Progrese denní | Medium coeli | Ascendent | Kvinkunx | Role v práci a osobní vystupování se nedají sladit jedním tahem a {1} den po dni ladí, kolik soukromí do práce pustí.
 Progrese denní | Medium coeli | Ascendent | Polosextil | V práci se nabízí příležitost ukázat osobní styl, pokud {1} vystoupí z anonymity a nebude se bát, že {1:ho|ji} lidé uvidí.
 Progrese denní | Medium coeli | Ascendent | Polokvadrát | Nároky práce na pár dní tlačí na vystupování a {1} může působit strojeně nebo ostřeji, než chce.
-Progrese denní | Medium coeli | Ascendent | Seskvikvadrát | Hodnocení zvenčí se dotkne sebevědomí a {1} je pár dnů náchylnější k obranné reakci, kterou pak musí vysvětlovat.
-Progrese denní | Medium coeli | Medium coeli | Kvinkunx | Práce a osobní život se tyto dny míjejí a {1} musí přeskupit program, aby se {1:nepřetížil|nepřetížila} ani v jednom.
-Progrese denní | Medium coeli | Medium coeli | Polosextil | Tyto dny se hodí zapsat si, čeho {1} v práci za poslední rok {1:dosáhl|dosáhla}, a přidat krok, který stojí námahu.
+Progrese denní | Medium coeli | Ascendent | Seskvikvadrát | Hodnocení od druhých se teď snadno dotkne sebevědomí a {1} se začne bránit dřív, než je potřeba, takže pak musí leccos vysvětlovat.
+Progrese denní | Medium coeli | Medium coeli | Kvinkunx | Práce a osobní život se tyto dny špatně skládají dohromady a {1} musí přeskupit program, aby se {1:nepřetížil|nepřetížila} ani v práci, ani doma.
+Progrese denní | Medium coeli | Medium coeli | Polosextil | Tyto dny se hodí sepsat si, co {1} v práci za poslední rok {1:zvládl|zvládla}, a naplánovat další krok, i když bude stát námahu.
 Progrese denní | Medium coeli | Medium coeli | Polokvadrát | Nespokojenost s pracovním tempem se na pár dnů přihlásí o slovo a žene {1a} změnit něco hned, ačkoli by stačilo upravit postup.
 Progrese denní | Medium coeli | Medium coeli | Seskvikvadrát | Domácí a pracovní nároky se teď střetnou tak, že {1} reaguje podrážděně na obě strany, a snížit tempo je dobré dřív, než se napětí přelije do sporu.

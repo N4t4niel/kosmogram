@@ -31,7 +31,7 @@ Progrese denní | Ascendent | Mars | Trigon | Přibývá síly a jistoty v jedn�
 Progrese denní | Ascendent | Mars | Sextil | Hodí se teď vzít věc do vlastních rukou. Na místě je nečekat na svolení.
 Progrese denní | Ascendent | Jupiter | Konjunkce | Krátký čas dobré nálady a velkorysosti. Přeje setkáním a plánům, jen je dobré držet míru v jídle i ve slibech.
 Progrese denní | Ascendent | Jupiter | Opozice | Užitek nebo poučení přicházejí přes partnera a spolupracovníky. Rozumné je nepřeceňovat sliby.
-Progrese denní | Ascendent | Jupiter | Kvadratura | {1} v těchto dnech snadno navazuje kontakty a chce se skrze ně posunout dál. Pozor si dát na přehnaný optimismus a na sliby nad vlastní možnosti. Vyplatí se oplatit pomoc, které se {1:mu|jí} dostane.
+Progrese denní | Ascendent | Jupiter | Kvadratura | {1} v těchto dnech snadno navazuje kontakty a chce se díky nim posunout dál. Pozor si dát na přehnaný optimismus a na sliby nad vlastní možnosti. Vyplatí se oplatit pomoc, které se {1:mu|jí} dostane.
 Progrese denní | Ascendent | Jupiter | Trigon | Přibývá dobré nálady a důvěry. Hodí se to pro cesty, studium a velkorysé plány.
 Progrese denní | Ascendent | Jupiter | Sextil | Je tu krátká příležitost poznat někoho nového nebo si rozšířit obzor. Stačí přijmout pozvání.
 Progrese denní | Ascendent | Saturn | Konjunkce | {1} je pár dní vážnější a cítí víc odpovědnosti i únavy. Prospívá teplo, pravidelný režim a rozumná míra povinností.
@@ -79,7 +79,7 @@ Progrese denní | Ascendent | Medium coeli | Sextil | Vlastní styl se teď dá 
 Progrese denní | Medium coeli | Slunce | Konjunkce | Práce a veřejný život jsou na několik dní ve středu pozornosti a {1} je víc vidět. Hodí se ukázat výsledky, ctižádost je dobré držet v mezích.
 Progrese denní | Medium coeli | Slunce | Opozice | Nejnižší bod horoskopu stojí na Slunci a pozornost se obrací domů a ke kořenům. Může jít i o vztah k otci nebo o rodinnou roli.
 Progrese denní | Medium coeli | Slunce | Kvadratura | Vlastní vůle se v práci krátce střetává s tlakem nadřízených. Lepší je nedělat ukvapené kroky.
-Progrese denní | Medium coeli | Slunce | Trigon | {1} v těchto dnech dělá práci, ve které se {1:sám|sama} pozná, a okolí to oceňuje. Hodí se to pro rozhovor s vedením nebo pro ukázku hotové věci.
+Progrese denní | Medium coeli | Slunce | Trigon | {1} v těchto dnech dělá práci, ve které může být {1:sám sebou|sama sebou}, a okolí to oceňuje. Hodí se to pro rozhovor s vedením nebo pro ukázku hotové věci.
 Progrese denní | Medium coeli | Slunce | Sextil | Je tu krátká příležitost posunout se v práci nebo získat doporučení. Pomůže o sobě dát vědět.
 Progrese denní | Medium coeli | Měsíc | Konjunkce | Veřejnost si {1g} víc všímá a pracovní věci se spojují s péčí o lidi. Větší váhu má i vztah k matce nebo k blízké ženě.
 Progrese denní | Medium coeli | Měsíc | Opozice | Nejnižší bod horoskopu stojí na Měsíci a pozornost patří rodině a domovu. Rozumné je nenechat se přetížit nároky domova i práce.
@@ -88,7 +88,7 @@ Progrese denní | Medium coeli | Měsíc | Trigon | V práci se daří a dobrá 
 Progrese denní | Medium coeli | Měsíc | Sextil | Je tu příležitost lépe sladit práci s rodinou. Vyplatí se otevřeně říct, co {1} potřebuje.
 Progrese denní | Medium coeli | Merkur | Konjunkce | Práce se točí kolem slov, dat a jednání. Dny přejí smlouvám, psaní a vyřizování.
 Progrese denní | Medium coeli | Merkur | Opozice | Myšlenky se vracejí k rodině a přibývá domácích domluv. Vyplatí se mluvit jasně.
-Progrese denní | Medium coeli | Merkur | Kvadratura | Práce teď žádá hodně domluv a rozhodnutí. {1} snadno prosazuje svůj pohled a cizí přeslechne, odtud se rodí třenice ve slovech. Vyplatí se nechat druhé domluvit.
+Progrese denní | Medium coeli | Merkur | Kvadratura | Práce teď žádá hodně domluv a rozhodnutí. {1} {1:rád|ráda} prosazuje svůj pohled a druhé přeslechne, takže snadno dojde na hádku. Vyplatí se nechat ostatní domluvit.
 Progrese denní | Medium coeli | Merkur | Trigon | Rozumné slovo nebo dobrý plán v těchto dnech přinášejí uznání v práci. Hodí se to pro jednání a smlouvy.
 Progrese denní | Medium coeli | Merkur | Sextil | Dobře napsaný návrh nebo krátké jednání mohou pomoci. Na místě je jít s nápadem za tím, kdo rozhoduje.
 Progrese denní | Medium coeli | Venuše | Konjunkce | Práce je na pár dní příjemnější a {1} si snáz získává oblibu. Hodí se to pro společenské a umělecké věci.

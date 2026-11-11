@@ -55,7 +55,7 @@ Merkur | Jupiter | Polokvadrát | Nepozornost k faktům {1a} svádí říct nebo
 Merkur | Jupiter | Seskvikvadrát | Neklidná touha vědět víc a mít pravdu vede k přehnaným úsudkům, které je dobré před rozhodnutím ověřit.
 
 Merkur | Saturn | Konjunkce | Mysl je vážná, metodická a důkladná. {1} se dokáže dlouho soustředit, váží slova a učení {1:mu|jí} může jít zpočátku pomalu, co se však naučí, to drží. Stinnou stránkou je sklon k chmurným myšlenkám, pochybnosti o vlastních schopnostech a tvrdošíjné lpění na svém.
-Merkur | Saturn | Opozice | {1} si za svými názory stojí pevně a na námitky reaguje obranou. Přísnými soudy o druhých si ale snadno vytváří odstup i od lidí, na kterých {1:mu|jí} záleží. Když se cítí {1:zahnaný|zahnaná} do kouta, svádí {1:ho|ji} to podat věci výhodněji, než jsou, úkolem je ale poctivost. Zraje tím, že mluví otevřeně a k vlastním i cizím myšlenkám přistupuje mírněji.
+Merkur | Saturn | Opozice | {1} si za svými názory stojí pevně a na námitky reaguje obranou. Přísnými soudy o druhých si ale snadno vytváří odstup i od lidí, na kterých {1:mu|jí} záleží. Když se cítí {1:zahnaný|zahnaná} do kouta, svádí {1:ho|ji} to podat věci výhodněji, než jsou, ale úkolem je poctivost. Zraje tím, že mluví otevřeně a k vlastním i cizím myšlenkám přistupuje mírněji.
 Merkur | Saturn | Kvadratura | Myšlení je hluboké, ale brzdí ho přísný vnitřní kritik. {1} se možná už jako dítě {1:bál|bála}, že řekne něco špatně, a dodnes váží každé slovo. Snadno se trápí tím, co nejde napoprvé, a chmurné myšlenky je dobré nenosit jen v hlavě. K novým názorům se otevírá pomalu, a když si dovolí omyl, mění se tato kázeň v přesnost a spolehlivost.
 Merkur | Saturn | Trigon | Mysl je vyvážená, přesná a trpělivá. {1} umí plánovat, rozložit problém na části a nepřehlédne podrobnosti, a proto {1:mu|jí} druzí důvěřují v práci, kde záleží na odpovědnosti. Pozor jen na to, aby se praktičnost nestala suchou rutinou.
 Merkur | Saturn | Sextil | {1} přemýšlí střízlivě a dokáže své nápady uvést do pořádku a dotáhnout. Dobře {1:mu|jí} jde organizace, výuka a práce se staršími a zkušenými lidmi.
@@ -101,7 +101,7 @@ Merkur | Chiron | Trigon | {1} přirozeně chápe, jak mluvit s tím, kdo se tr�
 Merkur | Chiron | Sextil | Vlastní zkušenost s nejistotou v učení nebo v řeči může {1} využít k výuce a poradenství. Cesta se otevírá tehdy, když se odhodlá o ní mluvit.
 Merkur | Chiron | Kvinkunx | {1} vnímá v každé situaci několik rovin a stále hledá, jak být druhým {1:užitečný|užitečná}. Přitom se učí, že nemusí mít vždy dokonalou odpověď.
 Merkur | Chiron | Polosextil | Mysl {1g} jde vlastními cestami a nejistota, zda světu dobře rozumí, {1:ho|ji} vede k neobvyklým a často trefným závěrům.
-Merkur | Chiron | Polokvadrát | {1} rychle prohlédne přetvářku a umí ji pojmenovat jediným trefným slovem, které ale občas zraní víc, než {1:chtěl|chtěla}.
+Merkur | Chiron | Polokvadrát | {1} rychle prohlédne přetvářku a umí ji pojmenovat jediným trefným slovem, které ale dokáže zranit víc, než {1:chtěl|chtěla}.
 Merkur | Chiron | Seskvikvadrát | Neklidná mysl se potřebuje stále něčím zaměstnávat a pocit nepochopení vede {1a} k tomu, aby si {1:našel|našla} vlastní způsob vyjádření.
 
 Merkur | Severní uzel | Konjunkce | Myšlení, učení a komunikace tu leží přímo na cestě růstu. {1d} pomáhá psát, vyučovat a sdílet poznání a životem {1:ho|ji} vedou setkání a rozhovory. Slovo je ale prostředek, ne cíl, a stejně důležité je i naslouchání.

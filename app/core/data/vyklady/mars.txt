@@ -34,7 +34,7 @@ Mars | Jupiter | Opozice | Velké plány a chuť do akce narážejí na meze i n
 Mars | Jupiter | Kvadratura | {1} neví, kdy je dost, ať jde o práci, peníze, nebo o nadšení. Hodně riskuje, přeceňuje se a špatně odpočívá. Zároveň má velké schopnosti a širokou představivost. Vyplatí se držet míru ve výdajích a spekulacích a dopřávat si odpočinek. Když svou sílu usměrní a dávkuje, dokáže mimořádné výkony.
 Mars | Jupiter | Trigon | Energie a optimismus se tu dobře doplňují. {1} má odvahu jít do velkých věcí, dobrý instinkt pro příležitost a těší {1:ho|ji} sport, cestování i práce pro ideu. Daří se {1:mu|jí} bez křeče, jen by {1:měl|měla} hlídat přílišnou štědrost.
 Mars | Jupiter | Sextil | {1} dokáže proměnit nadšení v konkrétní čin a chopit se příležitosti, když se naskytne. Pomáhá {1:mu|jí} otevřenost, věrnost věci a chuť získávat pro ni ostatní.
-Mars | Jupiter | Kvinkunx | Chuť do velkých věcí se těžko srovnává se skutečnými silami. {1} se ochotně nabízí s pomocí, i když by si druzí poradili sami, a pak {1:mu|jí} chybí síly na vlastní věci. Učí se určit, co má přednost, a pomáhat hlavně tam, kde je pomoc vítaná.
+Mars | Jupiter | Kvinkunx | {1} snadno rozdá síly na cizí starosti a na vlastní věci pak nestačí, proto se učí třídit, co má přednost, a pomáhat tam, kde o to druzí stojí.
 Mars | Jupiter | Polosextil | Do jednání se nenápadně přidává důvěra a chuť zkusit něco většího, než bylo v plánu.
 Mars | Jupiter | Polokvadrát | Nadšení {1a} občas žene k ukvapeným slibům a výdajům, které by s chladnou hlavou {1:neudělal|neudělala}.
 Mars | Jupiter | Seskvikvadrát | Přemíra energie a sebedůvěry vede k velkým gestům, a proto je lepší před důležitým krokem chvíli počkat.
@@ -44,7 +44,7 @@ Mars | Saturn | Opozice | Chuť jednat naráží na odpor zvenčí, na autority,
 Mars | Saturn | Kvadratura | Energie se zadrhává a {1} střídá horlivé začátky s útlumem. Může v {1:něm|ní} být tvrdost k sobě i k druhým, napětí ve vztahu k otci nebo starším autoritám a sklon přecenit své síly. {1:Neměl|Neměla} by se přepínat a tělu potřebuje dopřát odpočinek. Rozvaha a poctivý odhad možností z této polohy dělají zdroj velké odolnosti.
 Mars | Saturn | Trigon | Odvaha se tu spojuje s rozvahou. {1} ví, kdy jít dopředu a kdy čekat, plánuje dlouhodobě a staví od základů, proto to, co vybuduje, drží. Hodí se pro těžké úkoly, velení a práci, která vyžaduje výdrž.
 Mars | Saturn | Sextil | {1} umí soustředit sílu tam, kde má smysl, a pracovat systematicky. Příležitosti {1:mu|jí} dává schopnost vydržet a dokončit to, co jiní vzdají.
-Mars | Saturn | Kvinkunx | Mezi chutí jednat a pocitem povinnosti je trvalé tření. {1} si těžko vymezí, za co skutečně odpovídá, a ochota vyhovět druhým {1:ho|ji} snadno přetíží. Hledá rytmus, ve kterém nebude práce ani přetížením, ani únikem.
+Mars | Saturn | Kvinkunx | Chuť jednat a pocit povinnosti se stále přetahují a {1} se učí jasně vymezit, za co odpovídá, aby {1:ho|ji} cizí požadavky nepřetížily.
 Mars | Saturn | Polosextil | Jednání tiše provází střídmost a opatrnost, která pomáhá rozložit síly na delší trať.
 Mars | Saturn | Polokvadrát | Překážky {1a} brzdí ve chvíli, kdy se rozjíždí, a rozčilení z toho je pak větší než překážka sama.
 Mars | Saturn | Seskvikvadrát | Dlouho zadržovaná energie se uvolňuje nárazově, proto {1d} prospívá pravidelná práce s pevným řádem.
@@ -54,7 +54,7 @@ Mars | Uran | Opozice | Potřeba jednat a potřeba svobody se střetávají ve v
 Mars | Uran | Kvadratura | {1} je {1:nezávislý, neklidný a netrpělivý|nezávislá, neklidná a netrpělivá} a těžko snáší, když {1:ho|ji} někdo omezuje nebo nutí čekat. Rutina {1:ho|ji} dusí, a když se napětí nahromadí, vybije se náhlým výbuchem, vzdorem nebo ukvapeným krokem. Silou je odvaha, vynalézavost a schopnost rychle reagovat tam, kde jiní zaváhají. Vyplatí se dbát na bezpečí, nespěchat při práci s technikou a dopřát si pohyb, který neklid vybije.
 Mars | Uran | Trigon | {1} je {1:vynalézavý, zručný|vynalézavá, zručná} a má smysl pro techniku, stroje a nová řešení. Jedná rychle, v pravou chvíli, a změny {1:ho|ji} povzbuzují. Dobré je vlastní nadání vědomě brousit, aby nezůstalo jen u nápadů.
 Mars | Uran | Sextil | Originální nápady se {1d} daří převést v čin. Umí jednat rozhodně, když přijde příležitost ke změně, a {1:rád|ráda} zkouší nové postupy.
-Mars | Uran | Kvinkunx | Touha po nezávislosti narušuje běžný rytmus práce. {1} se do úkolů vrhá naplno a v nárazech, často s pocitem, že musí ostatním něco dokázat, a bere na sebe víc, než unese. Učí se říct ne, rozvrhnout síly podle toho, na čem opravdu záleží, a jít vlastní cestou, aniž by se {1:vyčerpal|vyčerpala}.
+Mars | Uran | Kvinkunx | {1} se vrhá do práce v prudkých náporech a nad své síly, a tak se učí rozvrhnout energii a jít vlastní cestou, aniž by se {1:vyčerpal|vyčerpala}.
 Mars | Uran | Polosextil | Do jednání se přidává nenápadná chuť dělat věci jinak, než je zvykem.
 Mars | Uran | Polokvadrát | Krátké výbuchy netrpělivosti {1a} zaskočí ve chvíli, kdy se má držet pravidel.
 Mars | Uran | Seskvikvadrát | Napětí se náhle uvolní v prudkém činu, a proto je dobré vyhýbat se rozhodnutím ve spěchu.

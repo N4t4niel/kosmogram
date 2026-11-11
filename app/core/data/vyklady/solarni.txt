@@ -40,7 +40,7 @@ Solární | Merkur | 10. dům | Slovo se stává pracovním nástrojem, přibýv
 Solární | Merkur | 11. dům | Mysl se zaměřuje na výměnu názorů s přáteli a spolky a na plánování do budoucna. Přibývá rozhovorů a známostí, které přinášejí dobré nápady, pouhé řeči ale ještě nejsou plán.
 Solární | Merkur | 12. dům | {1} v tomto roce víc přemýšlí, než mluví, a nejlépe se {1:mu|jí} přemýšlí o samotě. Prospívá deník, klidné studium a rozhovor s důvěrníkem. Tíživým myšlenkám by {1:neměl|neměla} podléhat a má vážit, co a komu svěří.
 
-Solární | Venuše | 1. dům | {1} působí příjemněji a {1:sám|sama} víc dbá na svůj vzhled i na to, jak se cítí ve své kůži. Druzí se k {1:němu|ní} snáz přibližují. Důležité je zůstat {1:sám|sama} sebou a nehledat potvrzení své hodnoty jen v tom, že se někomu líbí.
+Solární | Venuše | 1. dům | {1} působí vlídně a jemně a víc dbá na to, aby se cítil{1:|a} dobře ve své kůži i ve svém vzhledu. Rok přeje tomu, aby byl{1:|a} {1:laskavý|laskavá} k sobě a dopřál{1:|a} si čas o samotě pro vlastní zájmy. Výhody a příjemnosti si letos vytváří hlavně vlastním přičiněním. Pozor si dát na to, aby kvůli ochotě vyhovět druhým nepouštěl{1:|a} ze zřetele své hranice.
 Solární | Venuše | 2. dům | Peníze přicházejí snáz a bez velkého úsilí, snadněji ale také odtékají. Přibývá radosti z pěkných věcí. Vyplatí se utrácet za to, co má trvalou hodnotu, a ptát se, co {1d} opravdu dodává pocit vlastní ceny.
 Solární | Venuše | 3. dům | Běžné rozhovory jsou vlídnější, vztahy se sourozenci a sousedy se mohou oteplit a radost přinášejí krátké výlety. Slovo teď umí zjemnit spor. Říkat se má i to, co {1} dlouho {1:odkládal|odkládala}, ne jen to, co chtějí druzí slyšet.
 Solární | Venuše | 4. dům | Domov se stává zdrojem radosti, láká zkrášlovat byt, zvát blízké a urovnávat rodinné vztahy. Pohoda doma je skutečným darem tohoto roku. Pod koberec by se ale nemělo zametat, co je potřeba vyslovit.
@@ -53,7 +53,7 @@ Solární | Venuše | 10. dům | V práci a na veřejnosti se daří díky vlíd
 Solární | Venuše | 11. dům | Okruh přátel se rozšiřuje a {1a} víc těší společnost mnoha lidí než jeden hluboký vztah. Přes známosti může přijít i výdělek. Učí se rozlišit upřímné vztahy od pohodlných a nepřeceňovat společenské radosti.
 Solární | Venuše | 12. dům | Láska a péče se v tomto roce obracejí do ticha, ke skryté náklonnosti, samotě nebo nezištné pomoci. {1} má pečovat také o sebe, pojmenovat staré citové vzorce a dobře zvážit vztahy, které by se musely skrývat.
 
-Solární | Mars | 1. dům | Síly je hodně a {1} má chuť jednat, prosadit se a začít po svém. Energii je dobré směřovat do pohybu a konkrétního cíle, protože vznětlivost a spěch zvyšují riziko ukvapených kroků i drobných nehod.
+Solární | Mars | 1. dům | Síly je hodně a {1} má chuť jednat, prosadit se a začít po svém. Energii je dobré směřovat do pohybu a konkrétního cíle. Vznětlivost a spěch ale vedou k ukvapeným krokům, a tak se vyplatí občas zpomalit a dbát i na vlastní bezpečí.
 Solární | Mars | 2. dům | Energie jde do vydělávání a {1} je {1:ochoten|ochotna} za své peníze bojovat. Příjem může vzrůst, výdaje ale také. Velké nákupy je dobré si rozmyslet a nenechat se unést okamžitým nápadem.
 Solární | Mars | 3. dům | Mysl je ostrá a řeč přímá, rok je nabitý rozhovory, pohybem a krátkými cestami. Dobře se tak obhajují názory. Rozepře se sousedy nebo sourozenci se ale snadno rozhoří a za volantem je na místě klid.
 Solární | Mars | 4. dům | Doma se toho hodně děje, od stěhování a rekonstrukce po napětí v rodině. Energii je dobré dát do práce na bydlení, spory s blízkými řešit včas a dbát na bezpečnost v domácnosti.
@@ -83,14 +83,14 @@ Solární | Saturn | 1. dům | Rok žádá zralost, {1} cítí tíhu vlastní od
 Solární | Saturn | 2. dům | V penězích je třeba opatrnosti, příjmy mohou růst pomalu a výdaje dolehnout. Rok učí hospodařit, tvořit rezervu a poznat, že vlastní hodnota nezávisí na stavu účtu.
 Solární | Saturn | 3. dům | Myšlení se zpomaluje a zpřesňuje a učení, psaní i jednání vyžadují trpělivost. Daří se soustředěnému studiu a přesné práci. Starosti by ale neměly {1a} příliš zatížit a péči potřebují i vztahy se sourozenci a sousedy.
 Solární | Saturn | 4. dům | Na {1a} doléhají povinnosti kolem domova, rodiny, stárnoucích rodičů nebo bydlení. Je čas domov zpevnit, opravit, co dlouho čeká, a vyrovnat se s rodinnými vzorci, i když to stojí hodně sil.
-Solární | Saturn | 5. dům | Radost a láska žádají v tomto roce vážnost, je v nich méně lehkosti a víc závazku, také vůči dětem. Tvorbě se daří tam, kde je za ní pravidelná práce, a potěšení si {1} nemá zakazovat.
+Solární | Saturn | 5. dům | Projevit se naplno je v tomto roce těžší, {1} si je méně {1:jistý|jistá} a obává se kritiky. Láska a radost mají víc vážnosti a závazku, také vůči dětem. Tvorbě se daří tam, kde je za ní pravidelná práce, a potěšení si {1} nemá zakazovat.
 Solární | Saturn | 6. dům | Práce je náročná a plná povinností a tělo si žádá řád. Vyplatí se dbát na odpočinek a pravidelné prohlídky, nepřetěžovat se a zlepšovat své dovednosti krok za krokem.
 Solární | Saturn | 7. dům | Vztahy procházejí zkouškou pravdivosti, partnerství vyžaduje závazek, realistická očekávání a poctivě vyřešené spory. Co stojí na pevném základě, může tento rok zesílit, a o tom, co pevné není, je potřeba otevřeně mluvit.
 Solární | Saturn | 8. dům | Tlak se objevuje kolem dluhů, společných peněz, daní nebo dědictví a výdaje je třeba krotit. Také blízkost si žádá důvěru a trpělivost. Finance potřebují pořádek a {1} se má poctivě podívat na to, co ve vztahu kontroluje.
 Solární | Saturn | 9. dům | Přesvědčení procházejí zkouškou a {1} zjišťuje, čemu doopravdy věří. Studiu se daří, pokud je důkladné a dlouhodobé, a cesty nebo jednání s cizinou je třeba pečlivě připravit.
 Solární | Saturn | 10. dům | Práce je plná odpovědnosti a jedna pracovní etapa se může uzavřít, aby jiná začala od základů. {1} má přijmout povinnost, pracovat poctivě a nespěchat za rychlým úspěchem.
 Solární | Saturn | 11. dům | Okruh přátel se zužuje na ty skutečné a {1} střízlivě přehodnocuje své plány. Závazky ve skupinách je dobré vybírat a dlouhodobé cíle nastavit tak, aby byly uskutečnitelné.
-Solární | Saturn | 12. dům | Rok vede do ústraní a {1} může cítit samotu nebo tíhu starých věcí. Prospívá klidná vnitřní práce, pravidelný odpočinek a ochota dokončit staré záležitosti. Všechno nést {1:sám|sama} není nutné.
+Solární | Saturn | 12. dům | Rok vynáší na světlo skryté obavy a pocity viny, které {1a} dosud nenápadně brzdily. Prospívá klidná vnitřní práce, pravidelný odpočinek a ochota podívat se strachu do tváře. Všechno nést {1:sám|sama} není nutné a rozhovor s někým důvěryhodným uleví.
 
 Solární | Uran | 1. dům | {1} cítí silnou potřebu změny a svobody a chce se ukázat jinak než dosud. Nové začátky jsou možné. Pozor si dát na rozhodování pod náhlým popudem a ve spěchu.
 Solární | Uran | 2. dům | Příjmy se mohou nečekaně změnit oběma směry a {1} přehodnocuje, co opravdu potřebuje. Vyplatí se mít rezervu, nekupovat z rozmaru a stavět jistotu spíš na přizpůsobivosti než na stálosti.
@@ -99,7 +99,7 @@ Solární | Uran | 4. dům | Domácí situace se může rychle změnit, možné 
 Solární | Uran | 5. dům | Láska a tvorba se rozjíždějí nečekanými směry, přicházejí náhlá okouzlení, neobvyklé nápady a záliby. Přináší to svěžest i vzruch, závazky se ale nemají vzdávat kvůli chvilkovému nadšení.
 Solární | Uran | 6. dům | Zaběhnutý řád v práci se rozvolňuje a může se změnit pracovní prostředí nebo způsob práce. Hodí se zavést volnější a chytřejší režim a všímat si, jak tělo reaguje na neklid a stres.
 Solární | Uran | 7. dům | Vztahy dostávají nový náboj, do života mohou vstoupit neobvyklí lidé a v partnerství sílí touha po svobodě. {1} má upřímně říct, co potřebuje, a hledat rovnováhu mezi blízkostí a samostatností, místo aby unáhleně {1:přetrhl|přetrhla} vazby.
-Solární | Uran | 8. dům | Nečekaně se mohou změnit společné peníze, dědictví nebo závazky a v blízkých vztazích se ukazují skryté obrany. Vyplatí se být ve financích {1:obezřetný|obezřetná} a k citlivým tématům přistupovat šetrně, protože náhlá otevřenost může věci uvolnit.
+Solární | Uran | 8. dům | Nečekaně se mohou změnit společné peníze, dluhy nebo dědictví a sílí potřeba finanční nezávislosti. Vyplatí se mít rezervu, nebrat nové půjčky a jasně oddělit, co komu patří. V blízkých vztazích {1} náhle prohlédá skryté pohnutky, svoje i cizí, a mění se i pohled na intimitu.
 Solární | Uran | 9. dům | Dosavadní přesvědčení se otřásají a {1a} lákají neobvyklé myšlenky, cesty a nové obory. Hledá vlastní odpovědi a má počítat s tím, že náhle nalezená pravda nemusí být konečná.
 Solární | Uran | 10. dům | Pracovní dráha může dostat nečekaný obrat, přichází změna postavení, zaměstnání nebo touha pracovat na vlastní pěst. Změnu se vyplatí promyslet a nepálit za sebou mosty ve sporu s nadřízenými.
 Solární | Uran | 11. dům | Do života vstupují noví a neobvyklí přátelé a mění se skupiny, ke kterým {1} patří, i plány do budoucna. Stojí za to ujasnit si, s kým opravdu sdílí hodnoty, a počítat s tím, že některé vztahy odejdou.
@@ -116,7 +116,7 @@ Solární | Neptun | 8. dům | Společné finance a závazky mohou být nejasné
 Solární | Neptun | 9. dům | {1a} přitahují duchovní cesty, vzdálené kraje a ideály. Inspirace je silná, ověřuje ji ale až zkušenost a autority se nemají následovat jen proto, že slibují smysl.
 Solární | Neptun | 10. dům | Pracovní směr se mlží a {1} se ptá, zda {1:jeho|její} práce odpovídá tomu, kým se stává. Prospívají tvůrčí nebo pomáhající úkoly. Jasnost a důslednost přitom chrání dobrou pověst.
 Solární | Neptun | 11. dům | Přátelství a skupiny stojí na ideálech a {1} {1:rád|ráda} pomáhá, ne vždy ale vidí, kdo je kdo. Stojí za to zachovat realistický pohled na společné plány a hlídat, aby vlastní potřeby nezmizely.
-Solární | Neptun | 12. dům | Vnitřní život, rozjímání, umění a soucit se prohlubují a ticho má velkou cenu. Samota prospívá, {1} se ale musí držet všedního dne, aby se z ní nestal únik.
+Solární | Neptun | 12. dům | Vnímání se zjemňuje a {1} cítí víc, než se říká nahlas. To, co tvrdí okolí, se nemusí shodovat s tím, co {1:sám|sama} tuší, a vyplatí se nechat obojí uzrát a neukvapovat se. Prospívá ticho a rozjímání, jen by se z nich neměl stát únik před všedním dnem.
 
 Solární | Pluto | 1. dům | Rok může proměnit to, jak {1} vidí {1:sám|sama} sebe, a staré role nechává odejít. Síla vůle je velká a úkolem je obrátit ji na vlastní změnu, ne na ovládání druhých.
 Solární | Pluto | 2. dům | Peníze a majetek procházejí hlubokou změnou a s nimi i pocit vlastní ceny. {1} se učí nelpět, zbavit se toho, co už neslouží, a nepoužívat peníze jako nástroj moci.
@@ -163,7 +163,7 @@ Solární | Ascendent | Blíženci | Rok je pestrý, plný pohybu, rozhovorů, n
 Solární | Ascendent | Rak | Rok je citlivý a obrací {1a} k domovu, rodině a vnitřnímu bezpečí. Víc záleží na náladách a blízkých lidech. Stahovat se do ulity při každé nejistotě ale není řešení.
 Solární | Ascendent | Lev | {1} v tomto roce vystupuje sebejistěji, chce být vidět a tvořit. Vřelost a schopnost vést otevírají dveře, rok ale svádí k závislosti na obdivu a k dramatizování.
 Solární | Ascendent | Panna | Rok je věcný a patří práci, zdokonalování, službě a životosprávě. Pečlivým úkolům se daří, {1} by ale {1:neměl být příliš kritický|neměla být příliš kritická} k sobě ani k druhým. Kvůli podrobnostem by {1:neměl|neměla} ztrácet ze zřetele celek.
-Solární | Ascendent | Váhy | Rok se odvíjí ve znamení vztahů, dohod a hledání rovnováhy. {1} víc vychází vstříc a působí příjemně, úkolem je však rozhodovat se a nevyhýbat se potřebnému střetu za každou cenu.
+Solární | Ascendent | Váhy | Rok se odvíjí ve znamení vztahů, dohod a spolupráce a {1} nejvíc získává tam, kde jde s druhými za společným cílem. Ochota naslouchat a zvážit obě strany otevírá dveře. Pozor si dát na dvě krajnosti: na nekonečné přetahování o to, kdo má pravdu, i na ustupování jen kvůli klidu.
 Solární | Ascendent | Štír | Rok je intenzivní a sahá pod povrch, k pravdivosti, proměně a k tomu, co bylo skryté. {1} vnímá ostře a má velkou sílu. Stinnou stránkou bývá podezírání, snaha ovládat a sklon dělat z každého setkání zápas.
 Solární | Ascendent | Střelec | Rok rozšiřuje obzory a láká k cestám, studiu, velkým plánům a hledání smyslu. Optimismus nese {1a} vpřed, {1:neměl|neměla} by ale nechávat věci rozdělané ani poučovat druhé.
 Solární | Ascendent | Kozoroh | Rok je vážný, pracovní a míří k dlouhodobým cílům a pevnému řádu. Hodně se toho dá postavit. Úspěch se ale neměří jen vnějším výkonem a na odpočinek se nemá zapomínat.
@@ -177,7 +177,7 @@ Solární | Měsíc | Rak | Měsíc je ve svém znamení a citová potřeba rodi
 Solární | Měsíc | Lev | Nálada roku je vřelá, hravá a sebejistá a {1} touží po radosti a uznání. Daří se tvorbě i lásce, dobrá nálada ale nemá záviset na tom, jak reagují ostatní.
 Solární | Měsíc | Panna | Citově se rok nese v potřebě být {1:užitečný|užitečná}, mít pořádek a věci pod kontrolou. Jistotu dává dobře odvedená práce a zdravé návyky, rok ale svádí k úzkostlivosti a hledání chyb.
 Solární | Měsíc | Váhy | Citová pohoda v tomto roce závisí na vztazích, souladu a dobré společnosti. {1} působí přitažlivěji a víc spolupracuje, spory se ale mají řešit, ne jen uhlazovat.
-Solární | Měsíc | Štír | Prožívání je silné a sahá pod povrch, i když navenek zůstává ovládané. Vnímavost k lidem roste, rok ale svádí k lpění, žárlivosti a dlouhému nošení křivd v sobě.
+Solární | Měsíc | Štír | Prožívání je silné a sahá pod povrch, i když navenek zůstává ovládané. Rok často přináší citovou očistu, něco, co dlouho tížilo, odchází a uvolňuje místo novému. Stinnou stránkou bývá lpění, žárlivost a dlouhé nošení křivd v sobě.
 Solární | Měsíc | Střelec | Nálada roku je optimistická a neklidná, {1} touží po dobrodružství, volnosti a smyslu. Pomáhá cestovat nebo se učit, {1:neměl|neměla} by ale přeskakovat od jednoho nadšení k druhému.
 Solární | Měsíc | Kozoroh | Citově je rok střízlivý a přednost dostávají povinnosti a dlouhodobé cíle. Dává to vytrvalost a sebekázeň. Blízcí ale mohou citově strádat, a tak má {1} zůstat {1:dostupný|dostupná} a dát najevo, co cítí.
 Solární | Měsíc | Vodnář | {1} v tomto roce potřebuje citový prostor, volnost a blízkost lidí, kteří {1:ho|ji} zajímají. Dává to nadhled a neobvyklé reakce, vlastní city by ale neměly zůstat zakryté rozumem a odstupem.
@@ -197,7 +197,7 @@ Solární | Medium coeli | Vodnář | Pracovní cesta roku žádá nezávislost,
 Solární | Medium coeli | Ryby | Pracovní cíle roku jsou méně ostré a lákají k pomáhajícím nebo tvůrčím úkolům. {1} hledá ve své práci smysl a vyplatí se jasně pojmenovat, co od ní očekává, a dohody mít na papíře.
 
 Solární | Slunce | Měsíc | Konjunkce | Rok začíná jako nové kolo a vůle i city jdou stejným směrem. Na významu nabývají kořeny a rodina a novým začátkům se daří.
-Solární | Slunce | Měsíc | Opozice | Rok je rušný a pamětihodný, vnější cíle se přetahují s citovými potřebami a vztahy, a tak je potřeba hledat vědomou rovnováhu.
+Solární | Slunce | Měsíc | Opozice | Rok je rušný a vnější cíle se přetahují s citovými potřebami, s domovem a se vztahy. Co {1} chce dokázat, se nemusí krýt s tím, co doopravdy potřebuje, a rozpor se často ukáže přes někoho z okolí. Vyplatí se nejdřív pojmenovat obě strany a teprve potom rozhodovat.
 Solární | Slunce | Měsíc | Kvadratura | Je to rok důležitých obratů. Tření mezi tím, co {1} chce, a tím, co potřebuje, může narušit klid domova, a tak péči potřebuje rodina i vlastní pohoda.
 Solární | Slunce | Měsíc | Trigon | Vůle a city se snadno domluví, síly přibývá, stres polevuje a oporu dávají rodina a přátelé.
 Solární | Slunce | Měsíc | Sextil | Vztahy doma a mezi přáteli nabízejí klidnou podporu, kterou se vyplatí využít k uskutečnění vlastních plánů.
@@ -228,7 +228,7 @@ Solární | Slunce | Neptun | Opozice | Druzí mohou být nejasní a jejich slib
 Solární | Slunce | Neptun | Kvadratura | Nejasné cíle, obavy a únava rozmazávají směr, a tak {1} potřebuje chránit své síly, být {1:obezřetný|obezřetná} v penězích a nestavět na domněnkách.
 Solární | Slunce | Neptun | Trigon | Inspirace, soucit a intuice plynou snadno a rok přeje umění, rozjímání a pomoci druhým.
 Solární | Slunce | Neptun | Sextil | Hudba, umění, duchovní zájmy nebo dobročinnost nabízejí přístup k hlubšímu smyslu, stačí jim věnovat čas.
-Solární | Slunce | Pluto | Konjunkce | Rok má velkou sílu proměny a na povrch vystupuje, co bylo pohřbené. Do mocenských zápasů by se {1} {1:neměl|neměla} pouštět.
+Solární | Slunce | Pluto | Konjunkce | Rok má velkou sílu proměny a na povrch vystupuje, co bylo dlouho skryté. {1} si víc uvědomuje vlastní sílu i to, jak s mocí zacházejí druzí, a může udělat zásadní obrat v práci i v osobním životě. Úkolem je vzít rozhodnutí do svých rukou a nevyčerpávat se mocenskými zápasy.
 Solární | Slunce | Pluto | Opozice | Silní nebo ovládaví lidé zkoušejí vůli {1g} a důležité je držet si své hranice s klidem a nezatvrzovat se.
 Solární | Slunce | Pluto | Kvadratura | Zakořeněné návyky a vnitřní tlak volají po změně a možné jsou i střety s autoritami, snaha vyhrát ale nesmí {1a} ovládnout.
 Solární | Slunce | Pluto | Trigon | {1} má sílu měnit věci od základu a rok se hodí k sebepoznání, obnově a rozhodnému, ale klidnému jednání.
@@ -238,7 +238,7 @@ Solární | Slunce | Chiron | Opozice | Citlivá místa odhalují hlavně vztahy
 Solární | Slunce | Chiron | Kvadratura | Pocit, že {1} nestačí, může brzdit {1:jeho|její} záměry, proto je dobré být k sobě {1:laskavý|laskavá} a nepřetěžovat se snahou něco dokazovat.
 Solární | Slunce | Chiron | Trigon | Staré zkušenosti se snadno mění v moudrost a {1} umí pomoci druhým i sobě.
 Solární | Slunce | Chiron | Sextil | Nabízí se setkání nebo úkol, při kterém může {1} využít to, co se {1:naučil|naučila} ze svých těžších zkušeností.
-Solární | Slunce | Severní uzel | Konjunkce | Rok je důležitým krokem na životní cestě a osobní rozhodnutí mají dopad na dlouhé období.
+Solární | Slunce | Severní uzel | Konjunkce | Rok přináší pocit, že věci zapadají do sebe, a {1} se snáz dostává do popředí. Pomáhají vlivní lidé, často i otec nebo jiná mužská postava, a osobní rozhodnutí mají dlouhý dosah. Uznání je dobré nést skromně, aby nepřerostlo v pýchu.
 Solární | Slunce | Severní uzel | Opozice | Slunce stojí na Jižním uzlu, takže se rok vrací ke starým vzorcům a lidem a úkolem je uzavřít je, ne se v nich zabydlet.
 Solární | Slunce | Severní uzel | Kvadratura | Životní směr se dostává na křižovatku, kde vlastní vůle nejde snadno s tím, co žádá další růst, a východiskem bývá třetí cesta.
 Solární | Slunce | Severní uzel | Trigon | Vlastní vůle a dlouhodobý růst se podporují a kroky vpřed se dělají s lehkostí.
@@ -254,17 +254,17 @@ Solární | Slunce | Medium coeli | Kvadratura | Pracovní cíle narážejí na 
 Solární | Slunce | Medium coeli | Trigon | Přichází pracovní úspěch, respekt a jasné cíle a rok je vhodný k postupu.
 Solární | Slunce | Medium coeli | Sextil | Přes spolupracovníky a kontakty se otevírá pracovní příležitost, o kterou je třeba se jasně přihlásit.
 
-Solární | Měsíc | Merkur | Konjunkce | Mysl i city jsou čilé, hodně se mluví, cestuje a řeší a je dobré hlídat nervozitu a rozvrh dne.
+Solární | Měsíc | Merkur | Konjunkce | Cit a rozum spolu dobře spolupracují, takže {1} snáz pojmenuje, co prožívá, a rozhoduje se s ohledem na obojí. Pomáhá rozhovor nebo psaní, jen je dobré hlídat neklid a přemíru podnětů.
 Solární | Měsíc | Merkur | Opozice | Pocity a rozum se rozcházejí, rozhovory s blízkými vyžadují trpělivost a věci je lepší nejdřív v klidu promyslet.
-Solární | Měsíc | Merkur | Kvadratura | Mysl je přetížená starostmi a nervozitou, a tak pomáhá mít pořádek v plánech a vyslovit, co {1a} trápí.
+Solární | Měsíc | Merkur | Kvadratura | Cit táhne jinam než rozum a z rozporu snadno vzniká neklid a nejistota v rozhodování. Pomáhá dát si čas, vyslovit, co {1a} trápí, a nejednat v prvním návalu.
 Solární | Měsíc | Merkur | Trigon | Cit a rozum si rozumějí, rozhovory uklidňují a daří se psaní, učení a vyjednávání.
 Solární | Měsíc | Merkur | Sextil | Dobře vedený rozhovor nebo nová zpráva může uvolnit citové napětí a otevřít praktickou možnost.
-Solární | Měsíc | Venuše | Konjunkce | Sílí touha po radosti, pohodlí a společnosti, hlásí se ke slovu láska i přání založit rodinu a nálady jsou vlídné, i když proměnlivé.
+Solární | Měsíc | Venuše | Konjunkce | Citové potřeby a vztahy jsou v souladu a rok přináší vlídné chvíle doma i s blízkými. Také peníze bývají v rovnováze s tím, co {1} potřebuje, jen pohodlí by nemělo svádět k rozhazování.
 Solární | Měsíc | Venuše | Opozice | Mezi vlastními potřebami a přáním druhých je třeba najít rovnováhu a útěchu nehledat v utrácení ani v přehnaných požitcích.
 Solární | Měsíc | Venuše | Kvadratura | Citová přání se rozcházejí s tím, co dovolují peníze nebo vztah, a {1} hledá rozumný kompromis. Pozor si dát na to, aby se láska neměnila v pouhé přizpůsobování.
 Solární | Měsíc | Venuše | Trigon | Partner a přátelé poskytují oporu, domov je příjemný a {1} se cítí {1:přijímaný|přijímaná}.
 Solární | Měsíc | Venuše | Sextil | Domov, vztahy i peníze se v tomto roce snadno podporují a {1} se cítí jistěji. Laskavé gesto nebo společenská příležitost přináší radost, pokud ji {1:sám|sama} přijme. Rozhodnutí podle srdce se vyplatí sladit s tím, co rozpočet unese.
-Solární | Měsíc | Mars | Konjunkce | Emoce jsou prudké a rychle se rozhoří, {1} je {1:netrpělivý a činorodý|netrpělivá a činorodá} a vyplatí se směřovat hněv do práce nebo pohybu.
+Solární | Měsíc | Mars | Konjunkce | Citové potřeby a chuť jednat se tento rok často rozcházejí, takže {1} prožívá smíšené pocity a radost se mísí s napětím. Vyplatí se nepřehlížet vlastní potřebu bezpečí a podráždění směřovat do práce nebo pohybu.
 Solární | Měsíc | Mars | Opozice | Střety s blízkými se rozhoří z maličkostí a lepší je nejdřív vychladnout a teprve potom odpovědět.
 Solární | Měsíc | Mars | Kvadratura | Vlastní záměry se střetávají s očekáváním rodiny nebo blízkých a z toho roste podrážděnost. Pomáhá hodně se hýbat a o sporných věcech se otevřeně dohodnout, místo aby se hněv dusil uvnitř.
 Solární | Měsíc | Mars | Trigon | City mají vitalitu, {1} jedná pohotově a bez zbytečných obav a domácí věci rychle odsýpají.
@@ -280,7 +280,7 @@ Solární | Měsíc | Saturn | Kvadratura | Starosti a pocit osamění ztěžuj�
 Solární | Měsíc | Saturn | Trigon | Citová rovnováha je stálá, {1} zvládá povinnosti a umí se spolehnout {1:sám|sama} na sebe.
 Solární | Měsíc | Saturn | Sextil | Pomáhá rozumný režim a rada někoho zkušeného, které dávají citům pevnější oporu.
 Solární | Měsíc | Uran | Konjunkce | Domov a každodenní řád se mění, ať jde o stěhování, přestavbu, nebo nové lidi pod jednou střechou. Nálady kolísají spolu se změnami a neklid se nemá řešit útěkem.
-Solární | Měsíc | Uran | Opozice | Blízcí mohou náhle změnit své postoje a vztahy potřebují víc prostoru a nadhledu, než se {1} rozhodne.
+Solární | Měsíc | Uran | Opozice | Domov i vztahy procházejí změnou, kterou často spouští někdo blízký, a zavedený řád se narušuje. Vyplatí se dát prostor sobě i druhým a s velkými rozhodnutími počkat, až se situace usadí.
 Solární | Měsíc | Uran | Kvadratura | Změny v domácnosti nebo ve vztazích přicházejí nečekaně a stojí víc sil, než se zdálo. Prudká rozhodnutí z neklidu se nevyplácejí, lepší je počkat, až se vzruch uklidní.
 Solární | Měsíc | Uran | Trigon | Svěží změny, noví lidé a rychlé reakce vnášejí do citového života lehkost.
 Solární | Měsíc | Uran | Sextil | Neobvyklé setkání nebo nápad uvolní všední stereotyp, pokud mu {1} dá šanci.
@@ -288,10 +288,10 @@ Solární | Měsíc | Neptun | Konjunkce | Citlivost a vnímavost jsou velké, n
 Solární | Měsíc | Neptun | Opozice | V blízkých vztazích může vznikat nejasnost nebo pocit zklamání, proto se vyplatí věci ověřovat a pojmenovávat.
 Solární | Měsíc | Neptun | Kvadratura | Nejasné nálady, sebelítost nebo zmatek v domácnosti si žádají pevný řád a klidné ověřování skutečnosti.
 Solární | Měsíc | Neptun | Trigon | Soucit, fantazie a intuice jsou silné a prospívají umění i péči o druhé.
-Solární | Měsíc | Neptun | Sextil | Hudba, příroda nebo chvíle ticha nabízejí klid, který je dobré si dopřát.
-Solární | Měsíc | Pluto | Konjunkce | City jsou mimořádně silné a vůle pevná, zaběhnuté zvyky se mění a držet se jich silou nemá smysl.
+Solární | Měsíc | Neptun | Sextil | Citlivost k nevysloveným potřebám druhých roste a soucit i intuice dobře vedou, jen je dobré dávat s rozmyslem a dopřát si i chvíle ticha.
+Solární | Měsíc | Pluto | Konjunkce | City jsou silné a sahají hluboko, staré zážitky se vracejí a {1} dostává šanci odpovědět na ně tentokrát jinak. Úkolem je nenechat se vtáhnout do boje o moc a hledat sílu v porozumění sobě.
 Solární | Měsíc | Pluto | Opozice | Ve vztazích s blízkými může vzniknout pocit nátlaku nebo ovládání a je lepší pojmenovat ho a držet si hranice.
-Solární | Měsíc | Pluto | Kvadratura | Ozývají se hluboké emoce, staré křivdy a pocit izolace, které potřebují bezpečný prostor a případně odbornou oporu.
+Solární | Měsíc | Pluto | Kvadratura | Ozývají se hluboké emoce a stará zranění, často vyvolaná někým blízkým nebo vnější situací, a snadno vzniká přetahování o moc. Pomáhá nejdřív porozumět, pak reagovat, a když je toho moc, říct si o odbornou oporu.
 Solární | Měsíc | Pluto | Trigon | Citová hloubka dává sílu k proměně a {1} se snáz vyrovnává s tím, co je třeba opustit.
 Solární | Měsíc | Pluto | Sextil | Upřímný rozhovor nebo hlubší sebepoznání může uvolnit to, co dlouho svazovalo.
 Solární | Měsíc | Chiron | Konjunkce | Citová zranitelnost je zřetelná, staré rány se připomínají a {1} se k nim má chovat laskavě.
@@ -310,7 +310,7 @@ Solární | Měsíc | Ascendent | Kvadratura | Citové potřeby a osobní vystup
 Solární | Měsíc | Ascendent | Trigon | Přirozený soulad citů a chování přináší vlídné přijetí od okolí.
 Solární | Měsíc | Ascendent | Sextil | Vnímavost k druhým otevírá přátelské kontakty, které {1d} v tomto roce prospějí.
 Solární | Měsíc | Medium coeli | Konjunkce | Citová účast v práci i veřejném životě je velká a pozornost okolí kolísá, proto pomáhá nadhled.
-Solární | Měsíc | Medium coeli | Opozice | Citové těžiště roku leží doma a v soukromí, což může ubírat pozornost práci a žádá rovnováhu.
+Solární | Měsíc | Medium coeli | Opozice | Citové těžiště roku leží doma a v soukromí, odkud {1} čerpá síly. Pracovní cíle tím snadno ustupují do pozadí, a tak je dobré vyhradit jim pevný čas.
 Solární | Měsíc | Medium coeli | Kvadratura | Domov a práce si konkurují a kolísání nálad se dotýká postavení, a tak pomáhá jasný rozvrh.
 Solární | Měsíc | Medium coeli | Trigon | City a práce se doplňují a zázemí domova pomáhá v pracovních cílech.
 Solární | Měsíc | Medium coeli | Sextil | Dobré vztahy v okolí otevírají pracovní příležitost, kterou stačí s citem využít.

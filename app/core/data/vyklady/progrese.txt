@@ -76,7 +76,7 @@ Progrese | Slunce | Medium coeli | Trigon | Povolání jde dobře, přichází u
 Progrese | Slunce | Medium coeli | Sextil | Pracovní postup, nový kontakt nebo uznání jsou teď na dosah. Je potřeba o sobě dát vědět a využít to, že lidé ve vlivném postavení teď naslouchají.
 
 # Progresivní Měsíc: asi dva až tři měsíce, nálady, domov a každodenní život.
-Progrese | Měsíc | Slunce | Konjunkce | V těchto měsících začíná nový citový cyklus, který se opakuje jednou za necelých třicet let. {1} cítí, že se něco uzavřelo a něco nového klíčí, proto je lepší zpomalit a dát pozor na únavu.
+Progrese | Měsíc | Slunce | Konjunkce | Asi jednou za sedmadvacet let se city sejdou s vůlí v jednom bodě a začíná nový úsek. {1} lépe ví, co chce, a plány, které teď vzniknou, mají pevný základ. Když {1:ho|ji} vyčerpávají jiné starosti, je lepší začínat pozvolna a šetřit síly.
 Progrese | Měsíc | Slunce | Opozice | Citové vyvrcholení, kdy se ukazuje, co za poslední roky dozrálo. Nálady jsou silnější, v rodině nebo s otcem se mohou vynořit nevyřešené věci a vyplatí se dbát na odpočinek.
 Progrese | Měsíc | Slunce | Kvadratura | Pár měsíců, kdy to, co {1} cítí, nejde dohromady s tím, co chce. Přibývá podrážděnosti a únavy, a proto je třeba nerozhodovat o důležitých věcech pod tlakem nálady.
 Progrese | Měsíc | Slunce | Trigon | Lehké měsíce, kdy jsou vůle a city v souladu a {1} se cítí dobře ve své kůži. Přeje to jednání s nadřízenými, rodinným věcem i veřejnému vystupování.
@@ -102,7 +102,7 @@ Progrese | Měsíc | Mars | Kvadratura | Podrážděné měsíce, kdy {1} jedná
 Progrese | Měsíc | Mars | Trigon | {1} má odvahu, chuť do práce a jedná s citem i razancí zároveň. Přeje to novým podnikům, sportu, cestám a úpravám domova.
 Progrese | Měsíc | Mars | Sextil | Je čas pustit se do něčeho, co dlouho čekalo. Stačí malý rozhodný krok a práce doma nebo v zaměstnání se rozběhne.
 Progrese | Měsíc | Jupiter | Konjunkce | Měsíce důvěry, velkorysosti a dobré nálady, které otevírají dveře. Daří se rodině, financím i cestám, jen je dobré hlídat, aby optimismus nevedl k přejídání a utrácení.
-Progrese | Měsíc | Jupiter | Opozice | {1} je možná až příliš {1:štědrý a důvěřivý|štědrá a důvěřivá} a snadno {1:sám|sama} sebe přecení. Stojí za to dávat pozor na půjčky, přísliby a přehnaná očekávání od druhých a dbát na střídmost.
+Progrese | Měsíc | Jupiter | Opozice | City jsou vřelé a {1} je k blízkým {1:štědrý a důvěřivý|štědrá a důvěřivá}, vztahy teď přinášejí hodně dobrého. Stinnou stránkou bývá přehánění, ať v jídle, v utrácení, nebo ve slibech. Stojí za to zachovat střídmost a nečekat od druhých víc, než mohou dát.
 Progrese | Měsíc | Jupiter | Kvadratura | City jsou silné a {1} se ochotně stará o lidi kolem sebe. Nálady ale táhnou i k přehánění: víc utrácet, víc slibovat, víc jíst. Touha po volnosti může {1a} odvádět od blízkých, lepším ventilem je výlet nebo nový koníček. Pomáhá držet rozpočet, nespoléhat se na štěstí a projevit štědrost hlavně pozorností, která nic nestojí.
 Progrese | Měsíc | Jupiter | Trigon | Velmi příznivé měsíce pro rodinu, finance, cesty a dobré vztahy. {1} je {1:veselý a laskavý|veselá a laskavá}, dobré věci se {1:mu|jí} vracejí, a proto se vyplatí pustit se do toho, co chce začít.
 Progrese | Měsíc | Jupiter | Sextil | Je tu příležitost k malému výdělku, dobré radě nebo milému setkání. Přichází snadno, ale trvá jen krátce, a proto je vhodné ji chytit hned.
@@ -169,17 +169,17 @@ Progrese | Merkur | Venuše | Trigon | Čas příjemných rozhovorů, milých do
 Progrese | Merkur | Venuše | Sextil | {1} si může získat lidi dobrým slovem nebo se pustit do kurzu umění, jazyka či hudby. Přináší to radost i nové známé.
 Progrese | Merkur | Mars | Konjunkce | Myšlení je rychlé, řeč ostrá a {1} chce rozhodovat hned. Čas je příznivý pro zkoušky, obhajoby a rychlou práci, je však třeba vážit slova a neposílat vzkazy v hněvu.
 Progrese | Merkur | Mars | Opozice | Spory s lidmi kolem se snadno rozhoří kvůli slovům, smlouvám nebo příbuzným. Stojí za to nenechat se vyprovokovat, hlídat svůj tón a v dopravě dávat pozor, když je hlava jinde.
-Progrese | Merkur | Mars | Kvadratura | Hlava je přetížená a slova padají rychleji, než by měla. Chce to zpomalit, dávat pozor při práci s nářadím a v provozu, nepouštět se do právních sporů z popudu a nepodléhat klepům a podezíravosti.
+Progrese | Merkur | Mars | Kvadratura | Hlava je přetížená a slova padají rychleji, než by měla. {1} snadno bere každou poznámku jako útok. Pomůže zpomalit, pojmenovat, co {1:ho|ji} doopravdy zlobí, a nehádat se kvůli maličkostem. Opatrnost se vyplatí i v provozu a při práci s nářadím.
 Progrese | Merkur | Mars | Trigon | Rozum a energie pracují společně a {1} zvládne hodně práce, kterou si předem dobře promyslí. Daří se technickým oborům, obchodu a všemu, co vyžaduje rychlost a přesnost.
 Progrese | Merkur | Mars | Sextil | {1} se může jasně ozvat a pustit se do konkrétního úkolu. Menší projekt nebo jednání se dobře rozběhne, když přijde s připraveným plánem.
 Progrese | Merkur | Jupiter | Konjunkce | Myšlení se rozšiřuje, {1} chce víc vědět a víc vidět. Výborná léta pro studium, publikování, cesty a pro dobrý úsudek v obchodu, jen je třeba nezapomínat na detaily.
-Progrese | Merkur | Jupiter | Opozice | Plány jsou příliš velké a {1} snadno slíbí, co pak nemůže splnit. Vyplatí se pozorně číst smlouvy, ověřovat si, komu věří, a nevnucovat druhým svůj názor.
-Progrese | Merkur | Jupiter | Kvadratura | Úsudek bývá v těchto letech nejistý a {1} přehlíží maličkosti, na kterých záleží. Rozumné je přepočítat si finance, dávat pozor na půjčky a smlouvy a držet se faktů.
+Progrese | Merkur | Jupiter | Opozice | Rozhovory a jednání nesou dobrou náladu a {1} snadno nadchne druhé pro své plány. Ty ale bývají větší než možnosti a slibuje se víc, než se dá splnit. Rozumné je pozorně číst smlouvy, ověřovat si podrobnosti a nevnucovat druhým svůj názor.
+Progrese | Merkur | Jupiter | Kvadratura | Hlava je plná velkých plánů a {1} vidí věci v širokých souvislostech, takže se dobře plánuje dopředu. Slabinou bývá přehlížení podrobností a příliš sebejistý tón, který druhé snadno odradí. Vyplatí se nápady ověřit na faktech a smlouvy i nákupy si pečlivě přepočítat.
 Progrese | Merkur | Jupiter | Trigon | Rozum je jasný, přicházejí dobré nápady i dobré rady. Daří se studiu, vydávání textů, cestám a jednání s úřady i s obchodními partnery.
 Progrese | Merkur | Jupiter | Sextil | {1} se může dozvědět něco užitečného, vystoupit nebo získat doporučení. Stojí za to ozvat se a přihlásit se tam, kde se něco nového začíná.
 Progrese | Merkur | Saturn | Konjunkce | Myšlení zvážní a {1} se učí soustředit, plánovat a mluvit méně, ale přesněji. Období je přínosné pro náročnou práci a odborné vzdělání, jen je třeba neutápět se v obavách a pesimismu.
 Progrese | Merkur | Saturn | Opozice | Slova narážejí na kritiku a {1} se může cítit {1:nepochopený|nepochopená} autoritami nebo staršími lidmi. Na místě je neuzavírat se do hořkosti, psát věcně a dokumenty si dobře uschovat.
-Progrese | Merkur | Saturn | Kvadratura | Starosti se usazují v hlavě a věci se zdržují kvůli papírům, úřadům nebo pronájmu. Je dobré trpělivě dotahovat jednu věc po druhé, dbát na odpočinek a nesoudit se příliš přísně.
+Progrese | Merkur | Saturn | Kvadratura | Starosti se usazují v hlavě a věci se zdržují kvůli papírům, úřadům nebo nedorozuměním v jednání. Je dobré trpělivě dotahovat jednu věc po druhé, dbát na odpočinek a nesoudit se příliš přísně.
 Progrese | Merkur | Saturn | Trigon | {1} přemýšlí systematicky, je {1:trpělivý|trpělivá} a umí věci dotáhnout do konce. Je to dobrá doba pro odborné studium, účty, dokumenty a práci s nemovitostmi.
 Progrese | Merkur | Saturn | Sextil | {1} může dát věcem řád, například sepsat plán, doplnit vzdělání nebo se poradit s někým zkušeným. Poctivá příprava teď přináší výsledek.
 Progrese | Merkur | Uran | Konjunkce | Hlavou prolétají nečekané nápady a {1} vidí věci z úplně nového úhlu. Období je skvělé pro objevy, technologii a nové obory, je však třeba chránit nervy a neopouštět vše staré kvůli každé nové myšlence.
@@ -391,7 +391,7 @@ Progrese | Ascendent | Jupiter | Sextil | Je tu příležitost získat nové př
 Progrese | Ascendent | Saturn | Konjunkce | {1} vystupuje vážněji, cítí víc odpovědnosti a méně energie. Vyplatí se dbát na teplo, pohyb a pravidelný režim a nenakládat si příliš.
 Progrese | Ascendent | Saturn | Opozice | Descendent stojí na Saturnu a vztahy se prověřují nebo vstupuje do života někdo starší či přísný. Vyplatí se nečekat hned vřelost a brát závazek vážně.
 Progrese | Ascendent | Saturn | Kvadratura | Těžší doba, kdy překážky dopadají na náladu a na tělo. Prospívá chránit se před prochladnutím a přetížením a nepřebírat cizí břemena.
-Progrese | Ascendent | Saturn | Trigon | {1} je {1:klidný, důstojný a spolehlivý|klidná, důstojná a spolehlivá} a lidé {1:mu|jí} důvěřují. Roky jsou příznivé pro koupi majetku, dědictví, trvalé závazky a spolupráci se staršími.
+Progrese | Ascendent | Saturn | Trigon | {1} je {1:klidný, důstojný a spolehlivý|klidná, důstojná a spolehlivá} a lidé {1:mu|jí} důvěřují. Roky jsou příznivé pro trvalé závazky, dlouhodobé plány a spolupráci se staršími.
 Progrese | Ascendent | Saturn | Sextil | Rozumný krok teď upevní postavení {1g} mezi lidmi, kteří od {1:něj|ní} čekají spolehlivost. Pomůže přijít včas a splnit, co {1:slíbil|slíbila}.
 Progrese | Ascendent | Uran | Konjunkce | Přichází náhlá změna ve vystupování, vzhledu nebo životním stylu. {1} překvapuje i {1:sám|sama} sebe a touží po volnosti, je však dobré nepálit za sebou mosty.
 Progrese | Ascendent | Uran | Opozice | Descendent stojí na Uranu a partnerství se může náhle změnit nebo do života vstoupí někdo neobvyklý. Rozumné je dát vztahu víc prostoru a nedělat rozhodnutí v afektu.
@@ -460,7 +460,7 @@ Progrese | Medium coeli | Jupiter | Kvadratura | Přehnané plány a vyšší v�
 Progrese | Medium coeli | Jupiter | Trigon | Pracovní věci jdou dobře, {1} má přízeň vlivných lidí a stoupá v prestiži. Roky jsou vhodné pro nové začátky, obchod i cesty.
 Progrese | Medium coeli | Jupiter | Sextil | Pracovní nabídka může rozšířit obzor nebo zlepšit příjem, ať už jde o nové místo, nebo o cestu za prací. Pomůže po ní sáhnout.
 Progrese | Medium coeli | Saturn | Konjunkce | Povolání přináší zkoušku a odpovědnost. Poctivá práce vede k uznání, ale nedostatky se ukážou, a proto je dobré dbát na pověst a nespoléhat na štěstí.
-Progrese | Medium coeli | Saturn | Opozice | Nejnižší bod horoskopu stojí na Saturnu a doma přibývá povinností, často kvůli rodičům. Lepší je chránit si síly a hledat pomoc, nenést všechno na vlastních bedrech.
+Progrese | Medium coeli | Saturn | Opozice | Nejnižší bod horoskopu stojí na Saturnu a doma přibývá povinností, často kvůli rodičům, zvlášť kvůli otci. Lepší je chránit si síly a hledat pomoc, nenést všechno na vlastních bedrech.
 Progrese | Medium coeli | Saturn | Kvadratura | Věci v práci se zpomalují a udržet si postavení stojí víc sil. Často se tím ukazuje, že {1} ze starého místa {1:vyrostl|vyrostla} a tlak {1:ho|ji} posouvá dál. Prospěje trpělivě plnit závazky a postupovat krok za krokem, nic tu nepřijde zadarmo.
 Progrese | Medium coeli | Saturn | Trigon | {1} je {1:vážený a důvěryhodný|vážená a důvěryhodná}, přichází pevnější postavení a zodpovědnost. Čas je příznivý pro dlouhodobou kariéru, pomoc starších a majetek.
 Progrese | Medium coeli | Saturn | Sextil | Trpělivost v práci se teď může proměnit v jistější místo a v důvěru vedení. Nejlepší je být {1:spolehlivý|spolehlivá} a nabídnout se na dlouhodobější úkol.
@@ -480,7 +480,7 @@ Progrese | Medium coeli | Pluto | Kvadratura | {1} může čelit mocenskému tla
 Progrese | Medium coeli | Pluto | Trigon | {1} získává vliv a umí proměnit, co v práci nefunguje, bez zbytečných otřesů. Čas je příznivý pro velké úkoly s dlouhým dopadem a pro práci, která jde k jádru věci.
 Progrese | Medium coeli | Pluto | Sextil | V práci se dá udělat hlubší změna, která dlouho čekala. Pomůže jasně říct, co už nefunguje, a nabídnout, jak to opravit.
 Progrese | Medium coeli | Chiron | Konjunkce | Veřejně se ukazuje, co bylo dlouho bolestné, a {1} může najít pracovní cestu, která vyrůstá z vlastní zkušenosti. Otvírá se nová oblast života a mění se pohled na to, co může nabídnout.
-Progrese | Medium coeli | Chiron | Opozice | Nejnižší bod horoskopu stojí na Chironu a staré rodinné zranění se znovu ozývá, někdy v souvislosti s rodiči. Rozumné je mluvit o něm a dopřát si podporu.
+Progrese | Medium coeli | Chiron | Opozice | Nejnižší bod horoskopu stojí na Chironu a staré rodinné zranění se znovu ozývá, často ve vztahu k otci nebo k rodiči, který stál víc v pozadí. Rozumné je mluvit o něm a dopřát si podporu.
 Progrese | Medium coeli | Chiron | Kvadratura | Kritika v práci se dotýká pocitů nedostatečnosti a {1} může pochybovat o svých schopnostech. Je dobré nepřetěžovat se dokazováním a oddělit pracovní hodnocení od vlastní ceny.
 Progrese | Medium coeli | Chiron | Trigon | {1} může vlastní těžkou zkušenost uplatnit v práci a být tím druhým {1:užitečný|užitečná}. Hodí se pro pomáhající, poradenské a učitelské role.
 Progrese | Medium coeli | Chiron | Sextil | {1} může začít v práci něco, co dává někdejší bolesti smysl, třeba pomáhající činnost nebo kurz. Stačí se přihlásit.

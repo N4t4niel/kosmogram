@@ -8,21 +8,21 @@
 
 # Slunce a Měsíc
 Obloha | Slunce | Měsíc | Konjunkce | Vůle a cit táhnou na pár hodin za jeden provaz a lidé snáz vědí, co chtějí. Hodí se rozhodnutí, za kterým stojí hlava i srdce.
-Obloha | Slunce | Měsíc | Opozice | Rozum říká jedno a cit druhé, proto se nálada dne snadno přelévá mezi povinností a přáním. Krok stranou a pohled s odstupem uleví, než přijde reakce.
+Obloha | Slunce | Měsíc | Opozice | Úplněk vynáší na povrch, co lidé potřebují, a staví to proti tomu, co od nich chce svět. Nálady kolísají a reakce bývají silnější než obvykle, proto je dobré s důležitým slovem chvíli počkat.
 Obloha | Slunce | Měsíc | Kvadratura | Hodiny, kdy se to, co je třeba udělat, přetahuje s tím, co lidem chybí uvnitř. Drobné podráždění často vychází ze staré nespokojenosti, ne z dnešní věci.
-Obloha | Slunce | Měsíc | Trigon | Lidé působí vstřícně a přirozeně, s ženami i s veřejností se jedná snadno. Je to příjemná chvíle pro malé setkání s přáteli nebo klidné hodiny s rodinou.
-Obloha | Slunce | Měsíc | Sextil | Nálada je přátelská a vstřícné slovo snadno najde odezvu. Kdo pracuje s lidmi, může čekat ochotu i uznání, stačí podat ruku jako první.
+Obloha | Slunce | Měsíc | Trigon | Chvíle vnitřní rovnováhy, kdy rozum a cit nemusí nic vyjednávat. Je to vlídný čas pro upřímný rozhovor, usmíření nebo pohodu v kruhu rodiny.
+Obloha | Slunce | Měsíc | Sextil | Klidné hodiny, kdy pocit a vůle táhnou stejným směrem. Přátelské slovo snadno najde odezvu a hodí se domluvit drobnosti se sousedy, kolegy nebo přáteli.
 
 # Měsíc
 Obloha | Měsíc | Merkur | Konjunkce | Myšlenky se na pár hodin řídí citem a hovory plynou rychle. Dobré je zavolat, napsat a vyřídit drobnosti, které čekají na odpověď.
 Obloha | Měsíc | Merkur | Opozice | Srdce vede hlavu a co se dnes zdá jasné, může zítra vypadat jinak. Důležité rozhovory a rozhodnutí snesou odklad, dokud se nálada neusadí.
-Obloha | Měsíc | Merkur | Kvadratura | Řeči se snadno stočí k drbům nebo k unáhleným závěrům, protože pocity předbíhají fakta. Pro připravené vystoupení, které stojí na číslech, je to ale použitelná chvíle.
+Obloha | Měsíc | Merkur | Kvadratura | Řeči se snadno stočí k drbům nebo k unáhleným závěrům, protože pocity předbíhají fakta. Kdo cítí křivdu, ať ji řekne klidně a bez výčitek, větší jednání a rozhodnutí počkají na střízlivější chvíli.
 Obloha | Měsíc | Merkur | Trigon | Hovory se daří a lidé si snadno porozumí, i když se dlouho neviděli. Ženy bývají v těchto hodinách ochotné poradit a podělit se o užitečnou informaci.
 Obloha | Měsíc | Merkur | Sextil | Zpráva, telefonát nebo příspěvek najdou adresáta bez potíží. Kdo potřebuje něco vyjasnit nebo se na něco zeptat, má teď otevřené dveře.
 Obloha | Měsíc | Venuše | Konjunkce | Pár hodin laskavé, smířlivé nálady, kdy se lidem chce být spolu. Vhodná je schůzka, společná večeře nebo drobná úprava domova.
 Obloha | Měsíc | Venuše | Opozice | Chuť si dopřát roste a s ní sklon k přehánění v jídle i v nákupech. Někdo blízký se může cítit opomenutý, malá pozornost předejde zbytečné výčitce.
 Obloha | Měsíc | Venuše | Kvadratura | Na prohlížení výloh dobré, na utrácení méně. Drobné nedorozumění s blízkými se brzy urovná, když jde víc o dávání než o braní.
-Obloha | Měsíc | Venuše | Trigon | Doma i ve společnosti panuje vlídná pohoda a lidé si naladí stejnou notu. Příjemná chvíle pro romantickou večeři, práci na zahradě nebo pozvání hostů.
+Obloha | Měsíc | Venuše | Trigon | Nálada je měkká a laskavá, lidé k sobě mají blízko a drobné potěšení přijde vhod. Hodí se zkrášlit domov, uvařit něco dobrého nebo strávit večer s blízkými.
 Obloha | Měsíc | Venuše | Sextil | Vlídné slovo a malá pozornost mají teď velkou ozvěnu. Stojí za to zařídit něco hezkého pro domov nebo naplánovat setkání s přáteli.
 Obloha | Měsíc | Mars | Konjunkce | Cit se rychle mění v čin a lidé reagují prudčeji než obvykle. Energie se hodí do pohybu a práce, do sporů o maličkosti méně.
 Obloha | Měsíc | Mars | Opozice | Drobné mrzutosti se v těchto hodinách rychle nafouknou do hádky. Pomáhá zhluboka se nadechnout, nebrat si každou poznámku osobně a dávat pozor při práci s nářadím i za volantem.
@@ -56,38 +56,38 @@ Obloha | Měsíc | Pluto | Trigon | Hloubka citu tentokrát posiluje a pomáhá 
 Obloha | Měsíc | Pluto | Sextil | Chuť udělat pořádek je silná a pustit staré věci jde nečekaně snadno. Hodí se vyklidit šuplík, dokončit domácí opravu nebo upřímně promluvit.
 
 # Slunce s planetami
-Obloha | Slunce | Merkur | Konjunkce | Pozornost se v těchto dnech upírá k myšlenkám, zprávám a vyřizování. Mysl pracuje naplno, ale vlastní nápad se snadno zdá jediný správný, proto stojí za to vyslechnout i jiný pohled.
-Obloha | Slunce | Venuše | Konjunkce | Dny nesou vlídnou, společenskou náladu a chuť obklopit se krásou. Vztahům prospívá ochota ke kompromisu, jen u nákupů láká drahý rozmar.
-Obloha | Slunce | Mars | Konjunkce | Energie a odvaha rostou a nové začátky se daří, pokud jim předchází plán. Spěch ale svádí k neuváženým krokům, opatrnost na cestě i v práci je namístě.
-Obloha | Slunce | Mars | Opozice | Vůle narazí na vůli a spory se rozhoří rychleji než jindy. Kdo ustoupí při prvním náznaku konfliktu a sílu vloží do práce, ušetří si zbytečné šrámy.
-Obloha | Slunce | Mars | Kvadratura | Netrpělivost a chuť prosadit se zvyšují napětí mezi lidmi. Síla se dá vložit do užitečné práce, jen se nevrhat do ničeho bez rozmyslu.
-Obloha | Slunce | Mars | Trigon | Všechno nové láká a práce jde od ruky díky elánu a sebedůvěře. Pohyb a sport osvěží, jen je dobré nezačínat pět věcí najednou.
+Obloha | Slunce | Merkur | Konjunkce | Na řadu přicházejí rozhovory, zprávy, papíry a vyřizování a hlava je plná nápadů. Každý chce prosadit svůj názor, a tak trpělivé naslouchání ušetří zbytečné dohady.
+Obloha | Slunce | Venuše | Konjunkce | Vlídná, společenská nálada probouzí chuť potěšit druhé i sebe. Dny svědčí lásce, umění a setkáním, jen rozmazlování a drahé radosti je dobré držet v mezích.
+Obloha | Slunce | Mars | Konjunkce | Síly přibývá a lidé se chtějí hýbat, začínat a prosazovat. Vyplatí se sílu vybít v pohybu nebo v samostatné práci a zpomalit všude, kde spěch nadělá víc škody než užitku.
+Obloha | Slunce | Mars | Opozice | Vůle narazí na vůli a malicherný spor se rychle rozhoří. Kdo se nenechá vyprovokovat a energii vybije v práci nebo v pohybu, projde dny bez šrámů.
+Obloha | Slunce | Mars | Kvadratura | Ostré slovo padá snadno a každý chce mít pravdu. Zkouškou těchto dní je unést nesouhlas a nestavět vlastní hrdost nad věc.
+Obloha | Slunce | Mars | Trigon | Elán a sebedůvěra dávají práci spád a nové úkoly jdou rychle od ruky. Pohyb přijde vhod, jen je dobré dotáhnout jednu věc, než se začne další.
 Obloha | Slunce | Mars | Sextil | Příležitost k činu přichází a stačí se jí chopit. Na řadu může přijít rázné rozhodnutí, práce, která chce sílu, nebo sport.
-Obloha | Slunce | Jupiter | Konjunkce | Dny optimismu a velkorysosti, kdy se lidem chce věřit v dobrý konec. Štěstí přeje těm, kdo slibují jen to, co opravdu stihnou.
-Obloha | Slunce | Jupiter | Opozice | Chuť stihnout všechno najednou vede k přecenění sil i rozpočtu. Rozvaha a poctivá práce teď dokážou víc než spoléhání na štěstí.
-Obloha | Slunce | Jupiter | Kvadratura | Optimismus snadno přeroste v přehánění a velká očekávání se nemusí naplnit. Solidní úsilí a praktický přístup tvoří štěstí lépe než velká gesta.
-Obloha | Slunce | Jupiter | Trigon | Lidé jsou nakloněni důvěře a velkorysosti a často se ocitnou na správném místě ve správnou chvíli. Cestám, studiu a zprávám zdaleka se v těchto dnech daří.
-Obloha | Slunce | Jupiter | Sextil | Dobrá vůle a víra v budoucnost otevírají dveře, stačí jimi projít s promyšleným plánem. Vhodný čas pro učení, cestování a jednání s úřady.
-Obloha | Slunce | Saturn | Konjunkce | Chuť do života je střídmější a věci se hýbou pomaleji. Dny ale přejí soustředěné práci, plánování a dotažení toho, co vyžaduje vytrvalost.
+Obloha | Slunce | Jupiter | Konjunkce | Dny dobré nálady, kdy se lidem chce věřit v úspěch a být štědří. Velké plány je dobré měřit silami, jinak nadšení předběhne skutečné možnosti.
+Obloha | Slunce | Jupiter | Opozice | Optimismus přerůstá v bezstarostnost a hranice mezi velkorysostí a přehnaností se snadno ztratí, u peněz i u slibů. Střídmost a ohled na druhé udrží dny příjemné.
+Obloha | Slunce | Jupiter | Kvadratura | Nadšení roste rychleji než síly a lidé snadno slíbí nebo utratí víc, než unesou. Kdo si nastaví rozumnou míru, z rozletu těchto dní vytěží nejvíc.
+Obloha | Slunce | Jupiter | Trigon | Pohoda a důvěra mezi lidmi usnadňují skoro každou domluvu. Rozlet těchto dní se nejlépe zúročí na cestě, při studiu nebo ve velkorysém gestu vůči druhým.
+Obloha | Slunce | Jupiter | Sextil | Lidé jsou otevření a vstřícní a společná práce jde hladce. Hodí se porady, studium, cesty i jednání s úřady, nejlépe s jasným plánem v ruce.
+Obloha | Slunce | Saturn | Konjunkce | Střízlivá nálada a tíha povinností zpomalují tempo a nic nejde zadarmo. Hodí se k poctivé, soustředěné práci a k úvaze, které závazky opravdu stojí za nesení.
 Obloha | Slunce | Saturn | Opozice | Překážky a odklady zkoušejí trpělivost a s nadřízenými se lze snadno střetnout. Lépe se daří samostatné práci a klidnému tempu než velkým plánům.
 Obloha | Slunce | Saturn | Kvadratura | Únava a pocit, že se věci zasekly, mohou ubrat sil. Vytrvalost a pečlivé plánování přesto nesou ovoce, jen ne hned.
-Obloha | Slunce | Saturn | Trigon | Pracovní morálka je pevná a pečlivé úsilí přináší viditelný výsledek. Jednání o práci, bydlení a nemovitostech má pevnou půdu a trpělivá péče o starší přichází vhod.
+Obloha | Slunce | Saturn | Trigon | Kázeň a trpělivost jsou teď snadné a poctivá práce nese viditelné ovoce. Dny přejí dlouhodobým plánům a uspořádání věcí, které mají vydržet roky.
 Obloha | Slunce | Saturn | Sextil | Dobrý čas pro žádost o místo, postup nebo dohodu, která má vydržet. Trpělivost a smysl pro řád se teď mění v konkrétní výsledek.
-Obloha | Slunce | Uran | Konjunkce | Touha po volnosti a změně je silná a rutina snadno omrzí. Nečekané zvraty vyžadují pružnost, ale přinášejí i čerstvé nápady.
-Obloha | Slunce | Uran | Opozice | Neklid a chuť setřást všechna omezení se mohou srazit s povinnostmi. Krátká přestávka nebo procházka pomůže víc než prudký odchod od rozdělané práce.
-Obloha | Slunce | Uran | Kvadratura | Nečekané změny a vzdorovitost vnášejí do dnů neklid, s přáteli nebo ve skupině může zajiskřit. Pružnost se teď cení víc než pevný plán.
-Obloha | Slunce | Uran | Trigon | Lidé se cítí svobodní být sami sebou a baví je společnost neobvyklých lidí. Dny přejí skupinovým akcím, novinkám a nákupu techniky, s ohledem na rozpočet.
+Obloha | Slunce | Uran | Konjunkce | Všední pořádek nikoho nebaví a lidé hledají vzruch a volnost. Plány se snadno mění, zato přicházejí neotřelé nápady a nečekaná setkání.
+Obloha | Slunce | Uran | Opozice | Vztahy a domluvy s druhými přinášejí překvapení a někdo z okolí touží po větší volnosti. Prudká rozhodnutí je lepší odložit, neklid těchto dní rychle přejde.
+Obloha | Slunce | Uran | Kvadratura | Den rozhodí nečekaná změna nebo něčí vzdorovitost a zavedený pořádek se snadno rozpadne. Rezerva v čase a ochota improvizovat ušetří spoustu nervů.
+Obloha | Slunce | Uran | Trigon | Zvědavost a chuť objevovat jsou silné a lidé snáz vidí věci z jiného úhlu. Hodí se vyzkoušet neobvyklý postup, poznat nové lidi nebo udělat změnu, která dlouho čekala.
 Obloha | Slunce | Uran | Sextil | Změna přichází jako vítaný podnět, ne jako vyrušení. Je to dobrý čas zkusit nový postup, sejít se s přáteli a dát šanci originálnímu nápadu.
-Obloha | Slunce | Neptun | Konjunkce | Snění a touha uniknout ze všedních starostí sílí, zato roste i vnímavost a tvořivost. Vlídné slovo má teď velkou moc, jen je dobré rozlišit kouzlo od skutečnosti.
-Obloha | Slunce | Neptun | Opozice | Hranice mezi přáním a skutečností se rozmazávají a lidé snadno uvěří tomu, čemu věřit chtějí. Opatrnost s alkoholem, se vším, co otupuje úsudek, i s líbivými sliby je namístě.
+Obloha | Slunce | Neptun | Konjunkce | Citlivost a fantazie jsou silnější než obvykle a lidé víc vnímají nálady kolem sebe. Dny svědčí umění, soucitu a odpočinku, méně už střízlivým rozhodnutím.
+Obloha | Slunce | Neptun | Opozice | Hranice mezi přáním a skutečností se rozmazávají a lidé snadno uvěří tomu, čemu věřit chtějí. Líbivé sliby je lepší ověřit a s ničím, co zatemňuje úsudek, to nepřehánět.
 Obloha | Slunce | Neptun | Kvadratura | Únava a nejasnost mohou zastřít úsudek, motivace se ztrácí v mlze. Tvořivá práce, hudba nebo meditace jsou teď lepší volbou než důležité podpisy.
-Obloha | Slunce | Neptun | Trigon | Intuice napoví, co si druzí myslí a co cítí, a ochota pomoci je velká. Romantika, hudba a tvorba mají zelenou, jen se nemá všechno vidět růžově.
+Obloha | Slunce | Neptun | Trigon | Jemná vnímavost pomáhá vytušit, co druhé trápí, a lidé rádi pomohou. Hudbě, tvorbě i tichému rozjímání se daří, střízlivý pohled ale stojí za to si ponechat.
 Obloha | Slunce | Neptun | Sextil | Soucit a fantazie se rády mění v pomoc nebo v tvůrčí dílo. Vhodný čas pro umění, dobročinnost a klidné rozjímání.
-Obloha | Slunce | Pluto | Konjunkce | Vůle je silná a otázky moci a vlivu se dostávají do popředí. Tato síla poslouží zásadní změně nebo úklidu, ne přetlačování s druhými.
-Obloha | Slunce | Pluto | Opozice | Mocenské spory vyplouvají na povrch, i když se těžko říká, kde začaly. Dobré je prověřit vlastní pohnutky, vyhnout se lidem, kteří chtějí ovládat, a nevstupovat do riskantních situací.
+Obloha | Slunce | Pluto | Konjunkce | Silné soustředění žene lidi ke kořenům věcí a polovičatost nikoho neuspokojí. Síla se nejlépe uplatní v zásadní změně nebo velkém úklidu, hůř v boji o vliv.
+Obloha | Slunce | Pluto | Opozice | Střety s těmi, kdo mají moc, se vyostřují a vychází najevo, co se dlouho přehlíželo. Vyplatí se hájit své postoje klidně a nedat se zatáhnout do přetahované, ve které jde jen o vítězství.
 Obloha | Slunce | Pluto | Kvadratura | Ješitnost a touha mít navrch snadno přerostou v tvrdý střet. Užitečné je zkoumat, odkud se napětí bere, a nepovolit nátlaku.
 Obloha | Slunce | Pluto | Trigon | Vůle je teď nejsilnějším pomocníkem a dokáže přinést trvalou změnu k lepšímu. Kdo jde příkladem, snadno získá podporu vlivných lidí.
-Obloha | Slunce | Pluto | Sextil | Odhodlání a soustředění pomáhají uskutečnit, co se dlouho odkládalo. Dobrý čas vytřídit nepotřebné a postavit věci na nový základ.
+Obloha | Slunce | Pluto | Sextil | Pevná vůle a soustředění dávají sílu změnit to, co už dlouho překáží. Dny se hodí k reformám v malém, od domácnosti po pracovní postupy.
 
 # Merkur s planetami
 Obloha | Merkur | Venuše | Konjunkce | Myšlenky se točí kolem krásy, umění a lásky a slova se volí s citem. Psaní, jednání i smíření jdou lehce, jen lehkomyslné utrácení je dobré hlídat.
@@ -105,7 +105,7 @@ Obloha | Merkur | Jupiter | Sextil | Otevřená mysl rozšiřuje obzor a jiný �
 Obloha | Merkur | Saturn | Konjunkce | Myšlení je soustředěné, důkladné a trochu těžkopádné. Pečlivá práce, plánování a vážné rozhovory jdou dobře, lehké tlachání méně.
 Obloha | Merkur | Saturn | Opozice | Pochybnosti a nedůvěra brzdí dorozumění a odpověď na sebe nechá čekat. Trpělivost a věcný tón pomohou víc než naléhání.
 Obloha | Merkur | Saturn | Kvadratura | Myšlenky se točí kolem starostí a slova váznou, rozhovor může skončit nedorozuměním. Pomáhá vzít si čas, vše si sepsat a postupovat krok za krokem.
-Obloha | Merkur | Saturn | Trigon | Silnou stránkou těchto dnů je plánování, organizace a schopnost se soustředit. Vážný rozhovor může překvapivě zahřát a uvážené rozhodnutí má trvalou hodnotu.
+Obloha | Merkur | Saturn | Trigon | Silnou stránkou těchto dnů je plánování, organizace a schopnost se soustředit. Práce se dělá důkladně napoprvé a uvážené rozhodnutí má trvalou hodnotu.
 Obloha | Merkur | Saturn | Sextil | Pečlivá příprava teď přináší uznání a pevné základy pro další postup. Hodí se sepsat plán, uzavřít dohodu nebo se poradit se zkušeným.
 Obloha | Merkur | Uran | Konjunkce | Nápady přicházejí jako blesk a mysl touží po novém. Spolu s vynalézavostí ale roste i sklon k ukvapeným slovům a rozhodnutím.
 Obloha | Merkur | Uran | Opozice | Nečekané zprávy a změny plánů vyžadují pružnost. Dobré je promyslet, co se napíše a řekne, a zálohovat důležité soubory.
@@ -124,33 +124,33 @@ Obloha | Merkur | Pluto | Trigon | Pohled proniká pod povrch a řešení obtí�
 Obloha | Merkur | Pluto | Sextil | Bystrý postřeh a vytrvalost pomáhají dobrat se jádra věci. Vhodný čas pro výzkum, učení a rozhovor, který má něco změnit.
 
 # Venuše s planetami
-Obloha | Venuše | Mars | Konjunkce | Přitažlivost a vášeň sílí a láska, tanec i společnost mají své dny. Unáhlené rozhodnutí ve vztahu nebo impulzivní nákup je ale lepší si rozmyslet.
-Obloha | Venuše | Mars | Opozice | Láska a hádka mají k sobě blízko a spor v páru se může točit i kolem peněz. Lepší je nerozhodovat o vztahu narychlo a nákupy odložit.
+Obloha | Venuše | Mars | Konjunkce | Láska, tanec i společnost mají své dny a přitažlivost je cítit ve vzduchu. Prudké city ale nejsou nejlepší rádce pro velká rozhodnutí.
+Obloha | Venuše | Mars | Opozice | Touha a hrdost se střetávají a z přitažlivosti se snadno stane hádka. Pomůže otevřeně říct, co kdo potřebuje, a nehnat nic do krajnosti.
 Obloha | Venuše | Mars | Kvadratura | Touha a netrpělivost se srážejí, city mohou vzplanout a zase rychle vychladnout. Ohleduplnost a takt teď předejdou zbytečnému zranění.
-Obloha | Venuše | Mars | Trigon | Z jiskry přitažlivosti bývá radostné setkání. Je to dobrý čas někoho pozvat, požádat o laskavost a užít si společnost.
+Obloha | Venuše | Mars | Trigon | Přitažlivost a vstřícnost jdou ruku v ruce a lidé se k sobě mají. Dny svědčí schůzkám, společné zábavě a tvorbě, kde se dá spojit cit s odvahou.
 Obloha | Venuše | Mars | Sextil | Odvaha v lásce i v tvorbě se vyplácí a lidé jsou vstřícní. Malé pozvání nebo společný výlet mohou mít příjemné pokračování.
 Obloha | Venuše | Jupiter | Konjunkce | Dny pohody, štědrosti a radosti ze života, kdy láska i peníze mají štěstí. Velkorysost se ale snadno změní v přejídání a utrácení nad poměry.
-Obloha | Venuše | Jupiter | Opozice | Nálada je dobrá, ale láká přehánět v jídle, výdajích i slibech. U nabídek rychlého zisku je na místě zdravá nedůvěra.
+Obloha | Venuše | Jupiter | Opozice | Nálada je dobrá, ale láká přehánět v jídle, výdajích i slibech. Výhodné nabídky a lákavé obchody stojí za to prověřit dvakrát.
 Obloha | Venuše | Jupiter | Kvadratura | Sklon dopřávat si všeho moc vede k utrácení a k přeceňování možností. Umírněnost chrání radost i rozpočet.
-Obloha | Venuše | Jupiter | Trigon | Štěstí přeje lásce i penězům a společenské akce mají vlídnou atmosféru. Přání se často plní, zdravý rozum ale nechybí ani teď.
+Obloha | Venuše | Jupiter | Trigon | Lehké, příjemné dny, kdy lidé snadno najdou společnou řeč a láska i peníze mají příznivý vítr. Svědčí oslavám a setkáním, s mírou u stolu i u pokladny.
 Obloha | Venuše | Jupiter | Sextil | Lidé jsou laskaví a ochotní a drobná pozornost potěší dvojnásob. Dobrý čas pro oslavu, setkání nebo nákup, který udělá radost na dlouho.
 Obloha | Venuše | Saturn | Konjunkce | City jsou střídmější a vztahy procházejí zkouškou opravdovosti. Věrnost, závazky a uvážená péče o peníze mají přednost před bezstarostnou zábavou.
-Obloha | Venuše | Saturn | Opozice | Sblížit se s lidmi jde ztuha a může přijít pocit osamění. Je to čas zamyslet se, co vztahy skutečně dávají, a nebrat chladné slovo osobně.
+Obloha | Venuše | Saturn | Opozice | City se střetávají s povinnostmi a lidé bývají odměřenější, než by chtěli. Chladné slovo nemusí znamenat konec náklonnosti, spíš únavu nebo starosti.
 Obloha | Venuše | Saturn | Kvadratura | Vztahy chladnou, přichází pocit odstupu nebo lítost nad minulostí. Upřímnost k vlastním citům pomůže víc než ukvapené rozhodnutí.
-Obloha | Venuše | Saturn | Trigon | Pevné vztahy se teď ještě upevní a setkání se starým známým potěší. Dny přejí rozvážným investicím, koupi nebo pronájmu bydlení i zvelebení domova.
-Obloha | Venuše | Saturn | Sextil | Spolehlivost a věrnost nacházejí uznání. Na řadu mohou přijít dlouhodobá finanční rozhodnutí, domácí práce a péče o vztahy, které mají budoucnost.
-Obloha | Venuše | Uran | Konjunkce | Vztahy se rozvlní a láska na první pohled je stejně možná jako náhlý konec. Chuť po vzruchu a volnosti je silná, ale často rychle přejde.
-Obloha | Venuše | Uran | Opozice | Citová nestálost a touha po nezávislosti mohou rozkolísat vztahy. Ukvapený odchod ani nákup z rozmaru není dobrý nápad, pocit brzy pomine.
+Obloha | Venuše | Saturn | Trigon | Stálé vztahy dostávají pevnější půdu a věrnost se cení víc než pozlátko. Dny svědčí rozvážným výdajům a péči o domov, která přetrvá.
+Obloha | Venuše | Saturn | Sextil | Spolehlivost a věrnost nacházejí uznání a lidé rádi plní, co slíbili. Dny se hodí k uvážlivým rozhodnutím o penězích a k péči o vztahy, které mají budoucnost.
+Obloha | Venuše | Uran | Konjunkce | V lásce i ve společnosti láká všechno neobvyklé a dny přinášejí překvapení. Nové okouzlení bývá prudké, ale málokdy vydrží dlouho, a tak se nevyplatí kvůli němu bourat, co funguje.
+Obloha | Venuše | Uran | Opozice | Ve vztazích se ozývá touha po volnosti a dosavadní soužití náhle někoho omrzí. Rozumné je nejdřív si o tom promluvit, prudké kroky i nákupy z rozmaru se brzy ukážou jako zbytečné.
 Obloha | Venuše | Uran | Kvadratura | Náhlé změny nálad a nečekané zvraty ve vztazích ztěžují klid. Pružnost a trocha humoru pomohou přečkat, co se jinak zdá jako drama.
-Obloha | Venuše | Uran | Trigon | Láska může přijít nečekanou cestou a nová přátelství se rychle ujmou. Dny přinášejí příjemná překvapení, šťastný nález i radost ze společné práce.
+Obloha | Venuše | Uran | Trigon | Svěží dny plné příjemných překvapení, kdy lidé rádi zkoušejí něco jiného a nečekaná známost potěší. Daří se společným nápadům, umění a všemu, co oživí zaběhnutý pořádek.
 Obloha | Venuše | Uran | Sextil | Svěží nápad oživí vztah i společnost a lidé jsou otevření neobvyklému. Dobrý čas pro nové seznámení, umění a hudbu.
-Obloha | Venuše | Neptun | Konjunkce | Romantika, hudba a snění mají v těchto dnech velkou sílu. Idealizovat lásku je v pořádku, dokud je jasné, že dokonalost je jen sen.
-Obloha | Venuše | Neptun | Opozice | Láska snadno oslní a pak zklame, protože lidé vidí, co vidět chtějí. S penězi, půjčkami a velkými rozhodnutími je lepší počkat, až se mlha zvedne.
-Obloha | Venuše | Neptun | Kvadratura | Iluze ve vztazích i v penězích se mohou rozplynout a přinést rozčarování. Střízlivý pohled a odklad důležitých kroků jsou teď na místě.
-Obloha | Venuše | Neptun | Trigon | Něha, hudba a fantazie vytvářejí kouzelnou atmosféru. Laskavé slovo nebo objetí teď dokáže udělat velkou radost mnoha lidem.
+Obloha | Venuše | Neptun | Konjunkce | Romantika, hudba a snění mají v těchto dnech velkou sílu a láska se snadno obléká do pohádkových barev. Krása okamžiku je skutečná, jen od druhých nečekat dokonalost.
+Obloha | Venuše | Neptun | Opozice | Láska snadno oslní a pak zklame, protože lidé vidí, co vidět chtějí. Dobré je brát druhé takové, jací jsou, a nepodepisovat nic, čemu není dobře rozumět.
+Obloha | Venuše | Neptun | Kvadratura | Ve vztazích i v penězích se snadno něco přikrášlí a romantické představy se vzdalují skutečnosti. Před velkým slibem nebo výdajem se vyplatí chvíli počkat a podívat se na věc střízlivě.
+Obloha | Venuše | Neptun | Trigon | Něha, hudba a fantazie vytvářejí kouzelnou atmosféru. Lidé jsou laskavější a vnímavější ke kráse, takže dny svědčí umění, romantice a drobným dobrým skutkům.
 Obloha | Venuše | Neptun | Sextil | Soucit a cit pro krásu vedou k pomoci druhým nebo k umění. Vhodný čas pro koncert, tvoření a vlídnost k těm, kdo ji potřebují.
 Obloha | Venuše | Pluto | Konjunkce | City jsou hluboké a vášnivé a přitažlivost má velkou sílu. Pozor na to, aby se láska neproměnila ve vlastnění.
-Obloha | Venuše | Pluto | Opozice | Žárlivost, majetnickost a snaha ovládat mohou zastínit lásku. Kdo vidí věci střízlivě a nenechá se manipulovat, zachová si klid.
+Obloha | Venuše | Pluto | Opozice | Žárlivost, majetnickost a snaha ovládat mohou zastínit lásku. Silné city potřebují důvěru, ne kontrolu, a kdo to má na paměti, projde dny bez zbytečných dramat.
 Obloha | Venuše | Pluto | Kvadratura | Ve vztazích roste napětí a city se snadno stanou zbraní v boji o moc. Je to zkouška, zda láska unese svobodu druhého.
 Obloha | Venuše | Pluto | Trigon | Tichá přitažlivost a hloubka citu dávají vztahům nový rozměr. Příznivá doba je i pro finanční záležitosti, pokud se do nich nevstupuje naslepo.
 Obloha | Venuše | Pluto | Sextil | Upřímný cit a vytrvalost pomáhají obnovit vztah nebo začít něco trvalého. Dobrý čas také uspořádat společné finance.
@@ -204,18 +204,18 @@ Obloha | Jupiter | Pluto | Kvadratura | Touha po moci a růstu za každou cenu z
 Obloha | Jupiter | Pluto | Trigon | Doba přeje velkým projektům, obnově a schopnému vedení. Soustředěné úsilí může přinést výrazný pokrok, pokud se nespoléhá jen na štěstí.
 Obloha | Jupiter | Pluto | Sextil | Větší věci se v těchto měsících dobře organizují a změna snadno získá podporu. Odhodlání a schopnost vést nacházejí ohlas.
 Obloha | Saturn | Uran | Konjunkce | Staré a nové se potkávají tváří v tvář a pravidla se přestavují, často náhle a pod tlakem okolností. Zaběhnuté struktury se mohou nečekaně otřást a vedle touhy po svobodě sílí snaha udržet vše pod kontrolou. Začíná dlouhý cyklus, kdy je třeba zachovat, co funguje, a odvážně měnit, co už neslouží.
-Obloha | Saturn | Uran | Opozice | Napětí mezi touhou po svobodě a potřebou jistoty prostupuje společnost, hospodářství i práci. Rozumné je měnit věci uvnitř stávajícího rámce, ne všechno najednou bourat.
+Obloha | Saturn | Uran | Opozice | Starý řád a touha po změně stojí proti sobě ve společnosti, hospodářství i v práci a obě strany se tvrdě vymezují. Nejvíc vydrží úpravy, které staví na tom, co už funguje.
 Obloha | Saturn | Uran | Kvadratura | Tradice a pokrok se přetahují a nespokojenost s omezeními roste. Schůdná cesta vede přes postupné úpravy, ne přes vzdor.
 Obloha | Saturn | Uran | Trigon | Promyšlené změny s pevným základem mají teď dobré podmínky. Nové nápady se spojují se zkušeností a lze vybudovat něco trvalého a moderního.
-Obloha | Saturn | Uran | Sextil | Pokrok se dá uskutečnit krok po kroku. Měsíce přejí zavádění nových postupů do zaběhnutých struktur a pečlivému plánování.
+Obloha | Saturn | Uran | Sextil | Novinky se dají zavést klidně a s rozmyslem, bez otřesů. Měsíce svědčí reformám, které se plánují dopředu a opírají se o zkušenost.
 Obloha | Saturn | Neptun | Konjunkce | Sny se zkoušejí skutečností a jistoty se zdají méně pevné. Je to příležitost dát ideálům tvar a rozlišit, co je opravdu důležité.
-Obloha | Saturn | Neptun | Opozice | Pochybnosti a zmatek oslabují pocit jistoty ve společnosti i v práci. Střízlivost, trpělivost a duchovní nebo tvůrčí opora pomáhají ustát nejistotu.
+Obloha | Saturn | Neptun | Opozice | Měsíce rozčarování, kdy se pevné jistoty zdají vratké a v práci ani ve veřejném životě není jasné, čemu věřit. Pomáhá trpělivě ověřovat fakta a dopřát si čas na ztišení.
 Obloha | Saturn | Neptun | Kvadratura | Pevné struktury se zdají rozpouštět a není jasné, čemu věřit. Moudré je nedělat ukvapené kroky a hledat oporu v tom, co vydrželo.
 Obloha | Saturn | Neptun | Trigon | Ideály se v této době dobře spojují s praktickou prací. Dobré úmysly lze převést do trvalé podoby a soucit dostává konkrétní tvar.
 Obloha | Saturn | Neptun | Sextil | Měsíce vhodné pro rozjímání, ujasnění směru a pomoc druhým. Vize se dá klidně a vytrvale proměnit v plán.
 Obloha | Saturn | Pluto | Konjunkce | Začíná nová kapitola, kdy se staré struktury rozpadají a vznikají nové, ve společnosti i v hospodářství. Doba je vážná a náročná, odměňuje vytrvalost a ochotu pustit, co dosloužilo.
-Obloha | Saturn | Pluto | Opozice | Tlak, omezení a boj o moc doléhají na mnoho lidí současně, často kvůli poměrům ve světě. Pomáhá důvěra ve vlastní síly, přijetí toho, co změnit nelze, a pohled dopředu.
-Obloha | Saturn | Pluto | Kvadratura | Měsíce zkoušek, kdy se konce a velké změny ohlašují v práci i ve společnosti. Kdo se méně drží minulosti, snáz najde nový začátek.
+Obloha | Saturn | Pluto | Opozice | Tlak mocných a tvrdé poměry ve světě doléhají na mnoho lidí zároveň a pocit vlastní bezmoci bývá silný. Vyplatí se šetřit silami, nevstupovat do mocenských her a zaměřit se na to, co ovlivnit jde.
+Obloha | Saturn | Pluto | Kvadratura | Měsíce tvrdých zkoušek, kdy se v práci i ve společnosti něco uzavírá a přichází nutná přestavba. Obstojí, co je postavené poctivě, zatímco lpění na dosavadním stavu jen ubírá síly.
 Obloha | Saturn | Pluto | Trigon | Vytrvalá, hluboká práce a pevné odhodlání mají teď podporu. Úsilí a šetrnost položí základ, na kterém lze stavět dlouho.
 Obloha | Saturn | Pluto | Sextil | Doba je vhodná k dlouhodobému a vytrvalému budování. Odhodlání a disciplína přinášejí výsledky, které vydrží.
 
@@ -225,13 +225,13 @@ Obloha | Uran | Neptun | Opozice | Dlouhé období, kdy se mění pohled celé s
 Obloha | Uran | Neptun | Kvadratura | Léta, kdy se pod tlakem změn přetváří pohled na víru, umění a ideály a společnost hledá nové hodnoty. Inspirace i zmatek sílí a zkouška spočívá v tom, rozlišit pravdu od přání.
 Obloha | Uran | Neptun | Trigon | Pokrok a soucit jdou v těchto letech ruku v ruce a nové myšlenky se šíří s idealistickým zápalem. Generace narozená v této době nese cit pro lidské a duchovní hodnoty.
 Obloha | Uran | Neptun | Sextil | Vynalézavost slouží po léta ideálům a dobrým věcem. Společnosti se otevírá zájem o hlubší smysl a o pomoc druhým.
-Obloha | Uran | Pluto | Konjunkce | Začíná dlouhá epocha převratů, kdy se staré pořádky hroutí a mění se celý pohled na svět. Noví průkopníci přicházejí s vlastní vizí a nespokojenost propuká v náhlých, samovolných vzpourách.
+Obloha | Uran | Pluto | Konjunkce | Začátek dlouhé epochy, kdy se společnost hluboce mění a dosavadní jistoty přestávají platit. Ozývají se nové hlasy a nové směry v umění, vědě i politice a změna často přichází bouřlivě a bez varování.
 Obloha | Uran | Pluto | Opozice | Dlouhé období převratů a velkých hnutí za svobodu, kdy se staré pořádky bourají a společnost se mění rychle a často bouřlivě. Napětí mezi tím, co se bourá, a tím, co vzniká, se léta projevuje v politice, technice, umění i v každodenním životě.
-Obloha | Uran | Pluto | Kvadratura | Léta neklidu, kdy se staví a bourá zároveň a společnost hledá nové základy. Velké změny jsou mimo moc jednotlivce, proto pomáhá pružnost a hledání nové cesty.
+Obloha | Uran | Pluto | Kvadratura | Léta neklidu, kdy se staví a bourá zároveň a společnost hledá nové základy. Vlna změn je větší než síla jednotlivce a nejlépe obstojí, kdo se na ní naučí plout.
 Obloha | Uran | Pluto | Trigon | Touha po svobodě a obnově je v tomto dlouhém období silná, ale změny se dají uskutečnit tvořivě a s menšími otřesy než při napjatých úhlech. Nové myšlenky a noví lidé přinášejí obnovu, která sahá do hloubky.
 Obloha | Uran | Pluto | Sextil | Hledání nových cest přináší po léta pokrok ve vědě, technice i v pohledu na svět. Reformy mají naději, když se opírají o úsilí mnoha lidí.
 Obloha | Neptun | Pluto | Konjunkce | Setkání, které se opakuje jen jednou za necelých pět set let a stojí na rozhraní velkých epoch. Jeden svět končí a v hloubce se rodí nový pohled na skutečnost, na smysl a víru i na vztah ducha a přírody. Mnohé z toho, co se tehdy zaseje, vyjde na povrch až v dalších desetiletích.
 Obloha | Neptun | Pluto | Opozice | Úhel, který přichází jen jednou za necelých pět set let, zhruba v polovině cesty mezi dvěma konjunkcemi. Bývá vrcholem dlouhé epochy, kdy proměna pohledu na svět, která začala v hloubce, dozrává a vychází naplno na povrch. Pro celé generace je to doba hledání, kde končí iluze a začíná skutečnost.
 Obloha | Neptun | Pluto | Kvadratura | Dlouhé napětí v hlubokých vrstvách společnosti, kdy víra a moc ztrácejí dosavadní podobu. Doba vyžaduje bdělost vůči svodům a hledání pevného duchovního základu.
-Obloha | Neptun | Pluto | Trigon | Úhel, který trvá desítky let, někdy téměř celé století, a v hloubce společnosti dodává stálou oporu. Vědomí se proměňuje pozvolna a souladně, i když na povrchu přicházejí otřesy a krize, a duch a příroda k sobě nacházejí bližší vztah. Generace z tohoto času mají přirozený cit pro vnitřní proměnu.
-Obloha | Neptun | Pluto | Sextil | Úhel, který trvá desítky let, někdy téměř celé století, a tiše podporuje duchovní hledání celých generací. Pod povrchem krizí a změn dodává společnosti stálou oporu, svět se mění v hloubce a otevírá se zájem o smysl, vnitřní život a obnovu hodnot.
+Obloha | Neptun | Pluto | Trigon | Dlouhý úhel, který se táhne desítky let a dává čas pro hluboké a klidné zrání. Pohled na přírodu a na duchovní život se sbližuje, nové ideály se ujímají bez prudkých zlomů a generace z této doby snáz přijímá změnu zevnitř.
+Obloha | Neptun | Pluto | Sextil | Tento úhel trvá desítky let, jednou za cyklus skoro celé století, a proto ho prožijí celé generace. V jeho čase sílí zájem o smysl, duchovní život a obnovu hodnot a tenhle proud pokračuje, i když se nad ním střídají neklidná léta.

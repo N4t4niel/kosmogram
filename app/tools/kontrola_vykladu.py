@@ -2,6 +2,10 @@
 import re
 import sys
 
+# Windows console defaults to cp1250; texts are UTF-8.
+sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+
 BODIES = "Slunce Měsíc Merkur Venuše Mars Jupiter Saturn Uran Neptun Pluto Chiron".split() + ["Severní uzel", "Ascendent", "Medium coeli"]
 SIGNS = "Beran Býk Blíženci Rak Lev Panna Váhy Štír Střelec Kozoroh Vodnář Ryby".split()
 ASPECTS = "Konjunkce Opozice Kvadratura Trigon Sextil Kvinkunx Polosextil Polokvadrát Seskvikvadrát".split()

@@ -121,7 +121,7 @@ Solární | Neptun | 12. dům | Vnitřní život, rozjímání, umění a soucit
 Solární | Pluto | 1. dům | Rok může proměnit to, jak {1} vidí {1:sám|sama} sebe, a staré role nechává odejít. Síla vůle je velká a úkolem je obrátit ji na vlastní změnu, ne na ovládání druhých.
 Solární | Pluto | 2. dům | Peníze a majetek procházejí hlubokou změnou a s nimi i pocit vlastní ceny. {1} se učí nelpět, zbavit se toho, co už neslouží, a nepoužívat peníze jako nástroj moci.
 Solární | Pluto | 3. dům | Řeč i myšlení jsou pronikavé, {1} se ptá do hloubky a nesnese povrchnost. Slova mají velkou váhu, a tak s nimi má zacházet citlivě a nepřemílat stále dokola tytéž myšlenky.
-Solární | Pluto | 4. dům | Domov a rodina se hluboce proměňují. {1} se může stěhovat, pustit se do velké přestavby nebo zažít změnu v tom, kdo s {1:ním|ní} bydlí. Vyplavat mohou staré rodinné příběhy i otázka, kdo doma rozhoduje. Vyplatí se k nim přistupovat pravdivě, nic neuspěchat a stavět pocit bezpečí znovu a pevněji.
+Solární | Pluto | 4. dům | Domov a rodina se hluboce proměňují. {1} se může stěhovat nebo se pustit do velké přestavby či opravy bydlení. Vyplavat mohou staré rodinné příběhy i otázka, kdo doma rozhoduje. Vyplatí se k nim přistupovat pravdivě, nic neuspěchat a stavět pocit bezpečí znovu a pevněji.
 Solární | Pluto | 5. dům | Láska a tvorba mají velkou intenzitu a {1} chce prožívat naplno. Silný vztah, třeba s partnerem nebo s dítětem, může tlačit na to, jak se má projevovat, a úkolem je zůstat {1:sám|sama} sebou. Takový žár může obohatit umění i vztahy, pozor si ale dát na lpění a na potěšení, které se mění v posedlost.
 Solární | Pluto | 6. dům | Každodenní zvyky a pracovní řád se mění od základu a co ztuhlo, musí ustoupit. Vyplatí se pečovat o tělo, všímat si jeho signálů a nenechat se vtáhnout do mocenských her na pracovišti.
 Solární | Pluto | 7. dům | V blízkých vztazích vychází najevo, kdo má jakou moc, a někdy se přehodnocuje celá podoba partnerství. Cílem je poctivější a rovnější vztah, a tak se nemají přehlížet pokusy o ovládání, vlastní ani cizí.
@@ -270,7 +270,7 @@ Solární | Měsíc | Mars | Kvadratura | Vlastní záměry se střetávají s o
 Solární | Měsíc | Mars | Trigon | City mají vitalitu, {1} jedná pohotově a bez zbytečných obav a domácí věci rychle odsýpají.
 Solární | Měsíc | Mars | Sextil | Citové podněty se dají snadno obrátit v činy, které posunou domácí i osobní záležitosti vpřed.
 Solární | Měsíc | Jupiter | Konjunkce | Nálada je povznesená a {1} chce rozšířit svůj okruh. Dary, odměny nebo rodinné radosti přicházejí snáz, stačí jen držet míru.
-Solární | Měsíc | Jupiter | Opozice | City jsou velké a sílí chuť rozšířit svůj okruh, očekávání od druhých ale bývají větší než skutečnost, a tak je na místě míra ve slibech.
+Solární | Měsíc | Jupiter | Opozice | City jsou velké a sílí chuť rozšířit svůj okruh. Ve vztazích ale není snadné vyjádřit, co {1} skutečně cítí, a očekávání od druhých bývají větší než skutečnost. Pomáhá otevřený rozhovor a míra ve slibech.
 Solární | Měsíc | Jupiter | Kvadratura | City jsou velké, vyjádřit je tak, aby jim druzí rozuměli, ale jde ztuha. Vyplatí se svěřit se někomu, kdo umí naslouchat, a nebrat na sebe víc, než lze unést.
 Solární | Měsíc | Jupiter | Trigon | Rok přináší pohodu, spokojenost a důvěru a blízcí přispívají ke štěstí {1g}.
 Solární | Měsíc | Jupiter | Sextil | Dobrá nálada a ochota dávat otevírají možnost rozšířit domov, přátelství nebo příjem.

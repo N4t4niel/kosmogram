@@ -67,7 +67,7 @@ Progrese | Jupiter | Severní uzel | Trigon | Rozhled, studium a důvěra v del�
 Progrese | Jupiter | Severní uzel | Sextil | Vzdělání a cesty dávají v těchto letech příležitost posunout se vpřed. Přijde jako nabídka, kterou je třeba přijmout.
 Progrese | Jupiter | Ascendent | Konjunkce | Jupiter u Ascendentu řadu let dodává vystupování otevřenost a vřelost. Lidé {1d} snáz důvěřují, jen je dobré neslibovat víc, než je možné.
 Progrese | Jupiter | Ascendent | Opozice | Jupiter stojí na Descendentu a řadu let přivádí do života štědré partnery a spolupracovníky. Osvědčuje se nespoléhat na ně úplně a nenafukovat očekávání od vztahu.
-Progrese | Jupiter | Ascendent | Kvadratura | Chuť růst se řadu let pojí s lidmi kolem a {1} hledá postup přes známé a spolupracovníky. Příležitosti přicházejí, pozor si ale dát na sklon brát od druhých víc, než {1:sám|sama} vrací, a povyšovat se nad ty, kdo {1:mu|jí} pomohli.
+Progrese | Jupiter | Ascendent | Kvadratura | Řadu let {1} roste hlavně díky lidem kolem sebe, známostem a spolupráci a nabídek přibývá. Úkolem je udržet rovnováhu mezi tím, co od druhých dostává a co jim vrací, a s úspěchem nezapomenout, komu za něj vděčí.
 Progrese | Jupiter | Ascendent | Trigon | Sebedůvěra a přívětivý dojem sílí postupně a {1} se mezi lidmi cítí svobodněji. Roky přinášejí snadné kontakty a chuť cestovat.
 Progrese | Jupiter | Ascendent | Sextil | Přátelská povaha a chuť poznávat přinášejí během těchto let nová seznámení. Užitek přijde, když {1} tyto kontakty nenechá vyhasnout.
 Progrese | Jupiter | Medium coeli | Konjunkce | Jupiter blízko vrcholu horoskopu postupně posiluje dobré jméno a chuť přijímat velké úkoly. Postavení roste pomalu a je dobré nestavět ho na slibech.
@@ -284,7 +284,7 @@ Progrese | Neptun | Severní uzel | Sextil | Umění nebo služba druhým dávaj
 Progrese | Neptun | Ascendent | Konjunkce | Neptun u Ascendentu dává {1d} po velkou část života jemné, těžko uchopitelné vystupování. Lidé do {1:něj|ní} snadno promítají své představy, proto je dobré jasně říkat, co chce.
 Progrese | Neptun | Ascendent | Opozice | Neptun stojí na Descendentu a partneři bývají dlouhodobě idealizovaní nebo nejasní. Vhodné je vidět partnera střízlivě a ověřovat dohody.
 Progrese | Neptun | Ascendent | Kvadratura | Vnitřní svět a to, jak {1} působí, spolu dlouho nesouhlasí. Jistotu dodává tvůrčí práce a jasné hranice.
-Progrese | Neptun | Ascendent | Trigon | Jemné kouzlo a vcítění se nenápadně stávají přirozenou výhodou. Lidé se s {1i} cítí klidně.
+Progrese | Neptun | Ascendent | Trigon | Jemné kouzlo a vcítění se nenápadně stávají přirozenou výhodou a lidé se s {1i} cítí klidně. Jen je dobré vidět druhé takové, jací jsou, a nepřipisovat jim víc, než unesou.
 Progrese | Neptun | Ascendent | Sextil | Citlivé vystupování postupně pomáhá navazovat tiché a hluboké kontakty. Stačí té citlivosti důvěřovat.
 Progrese | Neptun | Medium coeli | Konjunkce | Neptun blízko vrcholu horoskopu činí veřejnou roli po velkou část života nejasnou i inspirovanou. Přeje to umění a pomoci, v práci je ale nutné hlídat pověst a jasná zadání.
 Progrese | Neptun | Medium coeli | Opozice | Neptun stojí u nejnižšího bodu horoskopu a domov i rodinné kořeny mají léta tichý, nejasný ráz. Stojí za to hledat, kde {1} opravdu patří, a rodinné sliby ověřovat.

@@ -309,7 +309,7 @@ Progrese | Mars | Venuše | Opozice | Přitažlivost i spory se v těchto letech
 Progrese | Mars | Venuše | Kvadratura | Touha a netrpělivost komplikují vztahy a výdaje, {1} chce víc a hned. Pomáhá dát vztahům čas a odolat rozhodnutím, která vznikají z okamžité vášně.
 Progrese | Mars | Venuše | Trigon | Činorodost a něha se doplňují a {1} je {1:přitažlivý a přirozený|přitažlivá a přirozená}. Čas je příznivý pro lásku, tvorbu i pro výdělek ze záliby.
 Progrese | Mars | Venuše | Sextil | {1} může udělat první krok ve vztahu nebo věnovat energii něčemu krásnému. Na místě je být {1:odvážný a laskavý|odvážná a laskavá} zároveň.
-Progrese | Mars | Mars | Konjunkce | Mars je ještě na svém místě z narození nebo se na něj vrací po zpětném pohybu, a to trvá mnoho let. Činnost je soustředěná, někdy zpomalená, a {1} se učí jednat vědomě.
+Progrese | Mars | Mars | Konjunkce | V prvních letech života stojí Mars ještě blízko svého místa z narození, a pokud se pohybuje pomalu, trvá to i mnoho let. Později se k němu může vrátit po zpětném pohybu. Pak přichází dlouhé období, kdy {1} znovu zkoumá, jak a proč jedná, a učí se používat sílu vědomě.
 Progrese | Mars | Mars | Sextil | Vzácná poloha, která nastává až ve vyšším věku a u rychlého Marsu. {1} získává novou chuť do činnosti a umí energii dobře rozložit.
 Progrese | Mars | Jupiter | Konjunkce | Energie a optimismus se spojují, {1} se pouští do velkých věcí a věří, že je zvládne. Je to dobrá doba pro expanzi a sport, jen je rozumné nepřecenit se a nespěchat.
 Progrese | Mars | Jupiter | Opozice | Touha mít pravdu a jít dál než ostatní může vést ke sporům, právním potížím nebo příliš velkým výdajům. Rozumné je nepřehánět a ověřit si, zda cesta stojí za to.
@@ -347,7 +347,7 @@ Progrese | Mars | Severní uzel | Kvadratura | Činy jdou proti tomu, kam {1a} �
 Progrese | Mars | Severní uzel | Trigon | Činy a růst táhnou jedním směrem a {1} jde kupředu s přirozenou silou. Roky jsou vhodné pro nové podniky a aktivitu v novém prostředí.
 Progrese | Mars | Severní uzel | Sextil | Aktivní krok směrem, kam {1a} život táhne, teď padne na úrodnou půdu. Stačí se přihlásit do nového kruhu lidí nebo se ozvat.
 Progrese | Mars | Ascendent | Konjunkce | {1} je činorodější, otevřenější a prudší a okolí to vnímá. Přibývá odvahy i nárazů, proto je lepší dbát na bezpečnost a neřešit vše tvrdě.
-Progrese | Mars | Ascendent | Opozice | Mars stojí na Descendentu a spory s partnerem, kolegy nebo veřejností se dostávají do popředí. Prospívá neprovokovat a hledat dohodu, ne vítězství.
+Progrese | Mars | Ascendent | Opozice | Mars stojí na Descendentu a energie {1g} se obrací k partnerovi a k lidem kolem. Může začít vášnivý vztah nebo společný podnik, stejně snadno se ale rozhoří spory s partnerem či kolegy. Prospívá hledat dohodu, ne vítězství.
 Progrese | Mars | Ascendent | Kvadratura | {1} je {1:netrpělivý a impulzivní|netrpělivá a impulzivní} a napětí v práci a doma se snadno promítne do těla. Lepší je zvolnit tempo, dávat pozor na úrazy a nechat hněv vychladnout, než něco řekne.
 Progrese | Mars | Ascendent | Trigon | Vitalita je dobrá a {1} jedná sebejistě, přibývá chuti do sportu i na nové úkoly. Je to dobrá doba převzít odpovědnost a ukázat činem, co umí.
 Progrese | Mars | Ascendent | Sextil | Tělo žádá pohyb a okolí uvítá, když se {1} ujme iniciativy. Prospěje být vidět a nečekat, až o to někdo požádá.
@@ -379,7 +379,7 @@ Progrese | Ascendent | Venuše | Kvadratura | Sklon k pohodlí a přehnaným vý
 Progrese | Ascendent | Venuše | Trigon | Radost, přátelství a příjemné vystupování jdou ruku v ruce. Roky jsou vhodné pro lásku, umění, finance a společenské události.
 Progrese | Ascendent | Venuše | Sextil | Drobná změna vzhledu, nový přítel nebo příležitost k přivýdělku se teď nabízejí téměř samy. Stačí přijmout, co přichází.
 Progrese | Ascendent | Mars | Konjunkce | {1} je odvážnější, ráznější a chce něco podnikat. Přeje to sportu a akci, je však dobré dávat si pozor na neopatrnost, horkokrevnost a úrazy.
-Progrese | Ascendent | Mars | Opozice | Descendent stojí na Marsu, spory s druhými jsou ostré a partner nebo soupeř může {1a} provokovat. Chce to vyhýbat se zbytečným střetům a jednat opatrně.
+Progrese | Ascendent | Mars | Opozice | Descendent stojí na Marsu a do popředí se dostávají vztahy plné vášně i napětí. Často začíná silné partnerství, jindy se objeví soupeř nebo ostrý spor. Vyplatí se jednat přímo, ale nedělat ze vztahu bojiště.
 Progrese | Ascendent | Mars | Kvadratura | {1} se snadno rozčílí a chce víc, než tělo snese. Důležité je dbát na bezpečnost, nepřehánět to a vybít se pohybem místo sporem.
 Progrese | Ascendent | Mars | Trigon | Přichází velká chuť do života, síla a jistota vystupování. Roky jsou dobré pro sport, nové závazky a rozhodné kroky.
 Progrese | Ascendent | Mars | Sextil | Roky vhodné k tomu, aby {1} {1:vzal|vzala} věci do vlastních rukou nebo {1:začal|začala} s pravidelným pohybem. Na místě je nečekat na svolení.

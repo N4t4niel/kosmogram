@@ -83,7 +83,7 @@ Solární | Saturn | 1. dům | Rok žádá zralost, {1} cítí tíhu vlastní od
 Solární | Saturn | 2. dům | V penězích je třeba opatrnosti, příjmy mohou růst pomalu a výdaje dolehnout. Rok učí hospodařit, tvořit rezervu a poznat, že vlastní hodnota nezávisí na stavu účtu.
 Solární | Saturn | 3. dům | Myšlení se zpomaluje a zpřesňuje a učení, psaní i jednání vyžadují trpělivost. Daří se soustředěnému studiu a přesné práci. Starosti by ale neměly {1a} příliš zatížit a péči potřebují i vztahy se sourozenci a sousedy.
 Solární | Saturn | 4. dům | Na {1a} doléhají povinnosti kolem domova, rodiny, stárnoucích rodičů nebo bydlení. Je čas domov zpevnit, opravit, co dlouho čeká, a vyrovnat se s rodinnými vzorci, i když to stojí hodně sil.
-Solární | Saturn | 5. dům | Projevit se naplno je v tomto roce těžší, {1} si je méně {1:jistý|jistá} a obává se kritiky. Láska a radost mají víc vážnosti a závazku, také vůči dětem. Tvorbě se daří tam, kde je za ní pravidelná práce, a potěšení si {1} nemá zakazovat.
+Solární | Saturn | 5. dům | Vlastní projev jde tento rok ztuha, {1} o sobě víc pochybuje a hlídá si, co na to řeknou druzí. Láska a radost dostávají víc vážnosti a závazku a děti mohou potřebovat víc času a dohledu. Tvorbě se daří tam, kde je za ní pravidelná práce, a potěšení si {1} nemá zakazovat.
 Solární | Saturn | 6. dům | Práce je náročná a plná povinností a tělo si žádá řád. Vyplatí se dbát na odpočinek a pravidelné prohlídky, nepřetěžovat se a zlepšovat své dovednosti krok za krokem.
 Solární | Saturn | 7. dům | Vztahy procházejí zkouškou pravdivosti, partnerství vyžaduje závazek, realistická očekávání a poctivě vyřešené spory. Co stojí na pevném základě, může tento rok zesílit, a o tom, co pevné není, je potřeba otevřeně mluvit.
 Solární | Saturn | 8. dům | Tlak se objevuje kolem dluhů, společných peněz, daní nebo dědictví a výdaje je třeba krotit. Také blízkost si žádá důvěru a trpělivost. Finance potřebují pořádek a {1} se má poctivě podívat na to, co ve vztahu kontroluje.
@@ -288,7 +288,7 @@ Solární | Měsíc | Neptun | Konjunkce | Citlivost a vnímavost jsou velké, n
 Solární | Měsíc | Neptun | Opozice | V blízkých vztazích může vznikat nejasnost nebo pocit zklamání, proto se vyplatí věci ověřovat a pojmenovávat.
 Solární | Měsíc | Neptun | Kvadratura | Nejasné nálady, sebelítost nebo zmatek v domácnosti si žádají pevný řád a klidné ověřování skutečnosti.
 Solární | Měsíc | Neptun | Trigon | Soucit, fantazie a intuice jsou silné a prospívají umění i péči o druhé.
-Solární | Měsíc | Neptun | Sextil | Citlivost k nevysloveným potřebám druhých roste a soucit i intuice dobře vedou, jen je dobré dávat s rozmyslem a dopřát si i chvíle ticha.
+Solární | Měsíc | Neptun | Sextil | Roste citlivost k tomu, co druzí nevysloví, a soucit i intuice {1a} tento rok spolehlivě vedou. Pomáhat se vyplatí s rozmyslem a bez přehnaných očekávání a je dobré dopřát si i chvíle ticha.
 Solární | Měsíc | Pluto | Konjunkce | City jsou silné a sahají hluboko, staré zážitky se vracejí a {1} dostává šanci odpovědět na ně tentokrát jinak. Úkolem je nenechat se vtáhnout do boje o moc a hledat sílu v porozumění sobě.
 Solární | Měsíc | Pluto | Opozice | Ve vztazích s blízkými může vzniknout pocit nátlaku nebo ovládání a je lepší pojmenovat ho a držet si hranice.
 Solární | Měsíc | Pluto | Kvadratura | Ozývají se hluboké emoce a stará zranění, často vyvolaná někým blízkým nebo vnější situací, a snadno vzniká přetahování o moc. Pomáhá nejdřív porozumět, pak reagovat, a když je toho moc, říct si o odbornou oporu.

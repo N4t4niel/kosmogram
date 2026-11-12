@@ -4,7 +4,7 @@ Složený | Slunce | Měsíc | Polosextil | Vůle a cit vztahu jsou sousedé, kt
 Složený | Slunce | Měsíc | Polokvadrát | Mezi tím, co chce vztah dokázat, a tím, co potřebuje ke klidu, se pod povrchem hromadí podráždění, které pár nutí vyslovit rozdílné potřeby dřív, než se z nich stanou výčitky.
 Složený | Slunce | Měsíc | Seskvikvadrát | Rozpor mezi cíli páru a jeho citovými potřebami vyvolává prudší reakce, než si situace zaslouží, a klid s trpělivostí tu pomohou víc než snaha mít hned pravdu.
 Složený | Slunce | Merkur | Polosextil | Smysl vztahu a způsob, jak spolu pár mluví, jdou vedle sebe, ne vždy však stejným směrem, a dvojice se s úsilím učí vyslovit, o co jí ve vztahu skutečně jde.
-Složený | Slunce | Venuše | Polosextil | Náklonnost a cíle vztahu se potkávají až s vynaloženou snahou a pár musí do projevů něhy vložit vlastní péči, aby z příjemné nálady vyrostlo pevné pouto.
+Složený | Slunce | Venuše | Polosextil | Náklonnost dobře slouží společným cílům vztahu, a když si ji pár projevuje vědomě a pravidelně, vyroste z příjemné nálady pevné pouto.
 Složený | Slunce | Venuše | Polokvadrát | Touha po klidu a souladu se tu tře s tím, co vztah opravdu chce, a vnitřní podráždění pár nutí přestat obcházet nepříjemné věci kvůli dobré atmosféře.
 Složený | Slunce | Mars | Kvinkunx | Mezi tím, kam vztah směřuje, a tím, jak a kdy jedná, chybí přirozený most, proto pár průběžně upravuje tempo a rozděluje si úkoly tak, aby se energie netříštila.
 Složený | Slunce | Mars | Polosextil | Chuť do činu a společné cíle se sbližují krok za krokem a pár může táhnout za jeden provaz, o tento souhlas však musí usilovat.
@@ -16,12 +16,12 @@ Složený | Slunce | Jupiter | Polokvadrát | Neklid a touha po něčem větší
 Složený | Slunce | Jupiter | Seskvikvadrát | Nadšení se tu snadno vymkne a pár vsadí na velký plán dřív, než si ho promyslí, takže se vyplatí střídmost a ochota přiznat, co je jen přání.
 Složený | Slunce | Saturn | Kvinkunx | Povinnosti a radost ze společného cíle jako by patřily do různých světů a pár neustále vyvažuje vážnost s volností, aniž by bylo jisté, kdo má komu ustoupit.
 Složený | Slunce | Saturn | Polosextil | Odpovědnost do vztahu vstupuje pozvolna a pár zjišťuje, že pravidla mohou podpořit to, co chce, pokud je společně vytváří a nejen hlídá.
-Složený | Slunce | Saturn | Polokvadrát | Pocit, že radost smí přijít až po splnění povinností, vztah skrytě svírá a dráždí, a pár potřebuje vědomě povolit kritiku i přísnost.
+Složený | Slunce | Saturn | Polokvadrát | Pocit, že radost smí přijít až po splnění povinností, vztah skrytě svírá a dráždí, a pár potřebuje vědomě ubrat na kritice i přísnosti.
 Složený | Slunce | Saturn | Seskvikvadrát | Tíha povinností se tu nahromadí a pak se vybije prudkou výčitkou, která tlumí radost na obou stranách, proto dvojici prospívá mluvit o omezeních včas a věcně.
 Složený | Slunce | Uran | Kvinkunx | Potřeba nezávislosti nesedí k tomu, kam vztah míří, takže změny přicházejí ve chvílích, kdy se nehodí, a pár musí plán přestavět, místo aby ho zahodil.
-Složený | Slunce | Uran | Polosextil | Nové nápady vztahu prospívají, ale pár jim musí sám otevřít dveře, protože zvenku přicházejí jen zřídka.
+Složený | Slunce | Uran | Polosextil | Nové nápady otevírají vztah lidem a zkušenostem, které by jinak minul, a nejvíc mu prospějí, když se jich pár sám chopí.
 Složený | Slunce | Uran | Polokvadrát | Neklid a touha vymanit se z běžného řádu vztah neustále popohánějí a podráždění pár nutí hledat vlastní pravidla místo vzdoru vůči všem.
-Složený | Slunce | Uran | Seskvikvadrát | Náhlé zvraty a touha po nezávislosti přicházejí nečekaně, často na poslední chvíli, a pár potřebuje rozlišit skutečnou potřebu prostoru od útěku před napětím.
+Složený | Slunce | Uran | Seskvikvadrát | Touha po nezávislosti se ozve nečekaně, často na poslední chvíli, a pár potřebuje rozlišit skutečnou potřebu prostoru od útěku před napětím.
 Složený | Slunce | Neptun | Kvinkunx | Sen o vztahu a jeho skutečné cíle mluví každý jinou řečí a pár se opakovaně vrací k otázce, co je ještě reálné, a přelaďuje svá očekávání.
 Složený | Slunce | Neptun | Polosextil | Vnímavost a soucit do vztahu vstupují pozvolna a pár se učí převádět společné sny do všedního života, když o ně vědomě pečuje.
 Složený | Slunce | Neptun | Polokvadrát | Neurčité cíle a nevyslovená očekávání vztah skrytě znejišťují a nutí pár přestat spoléhat na dojem a říkat věci jasně.
@@ -30,14 +30,14 @@ Složený | Slunce | Pluto | Kvinkunx | Hloubka, kterou vztah probouzí, se neho
 Složený | Slunce | Pluto | Polosextil | Proměna přichází krok za krokem a pár díky vztahu objevuje nové síly, pokud se nebojí podívat i na to, co by raději nechal skryté.
 Složený | Slunce | Pluto | Polokvadrát | Pod povrchem roste tlak na proměnu a otázka, kdo vztah vede, a pár musí mluvit o moci otevřeně dřív, než z ní vznikne tichý zápas.
 Složený | Slunce | Pluto | Seskvikvadrát | Snaha jedné strany předělat tu druhou vyvolává prudký odpor a přetahování o kontrolu, proto je na místě přijmout se navzájem bez výhrad.
-Složený | Slunce | Chiron | Kvinkunx | Staré zranění zasahuje do toho, co chce pár společně dokázat, z nečekané strany, a dvojice se musí znovu přizpůsobovat, aby citlivé místo nestálo cílům v cestě.
+Složený | Slunce | Chiron | Kvinkunx | Staré zranění zasahuje z nečekané strany do toho, co chce pár společně dokázat, a dvojice se musí znovu přizpůsobovat, aby citlivé místo nestálo jejím cílům v cestě.
 Složený | Slunce | Chiron | Polosextil | Z citlivého místa může vztahu vyrůst pochopení, ne však samo od sebe, a pár k němu dojde, když o bolesti mluví a nespoléhá jen na čas.
 Složený | Slunce | Chiron | Polokvadrát | Staré zranění skrytě nahlodává sebedůvěru vztahu a pár mívá pocit stálé zkoušky, takže je lepší pojmenovat, co bolí, než se bránit.
 Složený | Slunce | Chiron | Seskvikvadrát | Dotek na bolavé místo vyvolává prudší reakci, než by odpovídalo, a páru pomáhá brát vlastní zranitelnost klidně, ne jako útok na sebevědomí.
 Složený | Slunce | Severní uzel | Kvinkunx | Směr, kterým má vztah růst, leží jinde, než kam míří jeho vědomé cíle, a pár průběžně opravuje kurz, protože úsilí a vývoj se úplně nepotkávají.
 Složený | Slunce | Severní uzel | Polosextil | Další krok ve vývoji vztahu se ukazuje postupně a pár se k němu musí odhodlat sám, příležitost se mu nevnucuje.
 Složený | Slunce | Severní uzel | Polokvadrát | Vnitřní neklid, že vztah stojí na místě, pár dráždí a nutí ho měnit obraz o sobě a vykročit dál, i když by raději zůstal u známého.
-Složený | Slunce | Severní uzel | Seskvikvadrát | Rozpor mezi tím, co pár už umí, a tím, kam ho vztah vede, se vyhrocuje v situacích, kdy se zdá, že každá volba je špatná, a jasno přinese až klidné zvážení.
+Složený | Slunce | Severní uzel | Seskvikvadrát | Rozpor mezi tím, co pár umí, a tím, kam ho vztah vede, se vyhrotí, když se zdá každá volba špatná, a jasno přinese klidné zvážení.
 Složený | Slunce | Ascendent | Kvinkunx | Podstata vztahu a dojem, který vyvolává, jako by patřily dvěma různým párům, a dvojice stále ladí své vystupování, aby odpovídalo tomu, čím skutečně je.
 Složený | Slunce | Ascendent | Polosextil | To, čím vztah je, se navenek neprojevuje samo a pár se učí ukázat svou podstatu i tam, kde by bylo snazší zůstat u zdvořilého dojmu.
 Složený | Slunce | Ascendent | Polokvadrát | Napětí mezi vlastním směrem vztahu a tím, jak ho vidí okolí, pár znejišťuje a nutí ho sladit vystupování s tím, co opravdu chce.
@@ -45,22 +45,22 @@ Složený | Slunce | Ascendent | Seskvikvadrát | Kritika zvenčí nebo pocit, �
 Složený | Slunce | Medium coeli | Kvinkunx | Veřejná role a vlastní cíle vztahu jdou každý svou cestou, a pár se proto opakovaně přizpůsobuje nárokům práce či okolí, aniž by se chtěl vzdát toho podstatného.
 Složený | Slunce | Medium coeli | Polosextil | Společné poslání se rodí postupně a pár musí vynaložit úsilí, aby to, čím vztah je, našlo své místo i ve světě a v práci.
 Složený | Slunce | Medium coeli | Polokvadrát | Touha uspět navenek pár stále pobízí a dráždí ho pocit, že jeho pověst nestačí, proto je dobré vyjasnit si, o jaký úspěch společně stojí.
-Složený | Slunce | Medium coeli | Seskvikvadrát | Veřejné nároky a osobní cíle vztahu se srážejí ve chvíli, kdy se to nejméně hodí, často těsně před rozhodnutím, a pár potřebuje trpělivost a jasnou dohodu o tom, co má přednost.
+Složený | Slunce | Medium coeli | Seskvikvadrát | Veřejné nároky a osobní cíle vztahu se srážejí v nevhodnou chvíli a pár pak potřebuje trpělivost a jasnou dohodu o tom, co má přednost.
 Složený | Měsíc | Merkur | Kvinkunx | City a slova tu nejdou snadno přeložit jedno do druhého, a tak pár hledá stále nový způsob, jak o pocitech mluvit věcně a přitom s porozuměním.
 Složený | Měsíc | Merkur | Polosextil | O citech se tu pár učí mluvit časem a objevuje, že rozhovor přináší úlevu, když se mu věnuje vědomě a pravidelně.
 Složený | Měsíc | Merkur | Polokvadrát | Nálady prosakují do rozhovorů a skrytě živí podráždění z toho, co bylo řečeno, takže pár se musí naučit oddělit pocit od faktu.
 Složený | Měsíc | Merkur | Seskvikvadrát | Slova se tu snadno berou osobně a obyčejná výměna názorů vyvolá prudkou citovou reakci, proto dvojici prospívá vrátit se k věci až po uklidnění.
 Složený | Měsíc | Venuše | Kvinkunx | Potřeba bezpečí a projevy náklonnosti se míjejí a pár znovu zjišťuje, jakou péči a jakou něhu od sebe vlastně čeká, a stále to upravuje.
-Složený | Měsíc | Venuše | Polosextil | Něha a citová pohoda se sbližují krok za krokem a pár se učí dávat najevo, že si na sobě záleží, když na to myslí i v obyčejných dnech.
+Složený | Měsíc | Venuše | Polosextil | Něha a citová pohoda se tu sbližují krok za krokem a pár se učí dávat si najevo náklonnost i ve všedních dnech.
 Složený | Měsíc | Venuše | Polokvadrát | Silná přitažlivost s sebou nese i neodbytnou otázku, zda si pár opravdu rozumí v tom, co od lásky čeká, a nutí ho hledat na ni poctivou odpověď.
-Složený | Měsíc | Venuše | Seskvikvadrát | Citová vazba je silná, ale když se nedostává pozornosti, vzplanou prudší pocity, než by odpovídalo, a vyplatí se vyslovit potřebu dřív, než se nahromadí.
-Složený | Měsíc | Mars | Kvinkunx | Citové potřeby a chuť jednat mají jiný rytmus, a co jeden pól vztahu chce hned, druhý potřebuje nejdřív prožít, proto pár neustále upravuje tempo.
+Složený | Měsíc | Venuše | Seskvikvadrát | Citová vazba je silná, a když jí chybí pozornost, vzplanou prudké pocity, proto se vyplatí říct si o pozornost včas.
+Složený | Měsíc | Mars | Kvinkunx | Citové potřeby a chuť jednat tu mají jiný rytmus, co jedna strana chce hned, druhá potřebuje nejdřív prožít, a pár proto pořád dolaďuje tempo.
 Složený | Měsíc | Mars | Polosextil | Mezi pocitem a činem tu leží krok, který musí pár vědomě udělat, totiž dát podráždění najevo včas a přímo, místo aby se dusilo uvnitř.
 Složený | Měsíc | Mars | Polokvadrát | Ve vztahu se hromadí podráždění, které se snadno vybije kvůli maličkosti, a pár potřebuje pohyb nebo společnou činnost, kam tuto energii pustí.
 Složený | Měsíc | Mars | Seskvikvadrát | Hněv se tu rozhoří rychleji, než situace žádá, a slova padnou dřív, než se zváží, proto je dobré naučit se chvíli počkat a mluvit až potom.
 Složený | Měsíc | Jupiter | Kvinkunx | Potřeba citového bezpečí a touha po rozletu táhnou každá jinam a pár musí vyvažovat velkorysost s tím, co mu skutečně dělá dobře.
 Složený | Měsíc | Jupiter | Polosextil | Dobrá nálada a citová důvěra rostou, když je pár živí, a nejvíc je posiluje sdílení nadějí a plánů, které opravdu uskuteční.
-Složený | Měsíc | Jupiter | Polokvadrát | Sklon si dopřávat a nebrzdit se se ve dvou stupňuje a nespokojenost z přehánění nutí pár naučit se míře, aniž by ztratil svou veselost.
+Složený | Měsíc | Jupiter | Polokvadrát | Sklon si dopřávat a nebrzdit se ve dvou ještě sílí a nespokojenost, kterou přehánění přináší, učí pár míře, aniž by ztratil svou veselost.
 Složený | Měsíc | Jupiter | Seskvikvadrát | City se tu snadno zveličují a běžný výkyv nálady se nafoukne do velkého dramatu, takže páru prospívá vracet věci do jejich skutečné velikosti.
 Složený | Měsíc | Saturn | Kvinkunx | Něha a pocit povinnosti se tu těžko domlouvají, a tak pár neustále odměřuje, kolik citu si dovolí ukázat a kolik nechá pod kontrolou.
 Složený | Měsíc | Saturn | Polosextil | Citová stálost roste pozvolna a pár časem pozná, že se o ni může opřít, pokud o pocitech mluví i tam, kde by raději mlčel.
@@ -72,37 +72,37 @@ Složený | Měsíc | Uran | Polokvadrát | Citový neklid vztah neustále popic
 Složený | Měsíc | Uran | Seskvikvadrát | Nálady se mění prudce a nečekaně a blízkost se přeruší v nejméně vhodnou chvíli, proto se vyplatí otevřeně mluvit o potřebě změny dřív, než přijde.
 Složený | Měsíc | Neptun | Kvinkunx | To, co pár cítí, a to, co si přeje, se snadno smíchá, a proto musí opakovaně zjišťovat, co od sebe opravdu čeká, a přelaďovat očekávání.
 Složený | Měsíc | Neptun | Polosextil | Vcítění se tu rozvíjí cvikem a pár zjišťuje, jak vnímat cizí náladu, aniž by v ní ztratil vlastní pocity.
-Složený | Měsíc | Neptun | Polokvadrát | Nejasné pocity a sklon přehlížet nepříjemné vztah znejišťují a pár je nutí odhodlat se k jasným slovům.
-Složený | Měsíc | Neptun | Seskvikvadrát | Rozčarování, když blízký neodpovídá představě, přichází náhle a bolí víc, než by odpovídalo, a pár musí vidět vztah takový, jaký skutečně je.
+Složený | Měsíc | Neptun | Polokvadrát | Nejasné pocity a sklon přehlížet nepříjemné věci vztah znejišťují, dokud se pár neodhodlá k jasným slovům.
+Složený | Měsíc | Neptun | Seskvikvadrát | Rozčarování, když se představa o tom druhém nesplní, přichází náhle a bolí víc, než je nutné, a pár se učí vidět vztah takový, jaký je.
 Složený | Měsíc | Pluto | Kvinkunx | Citová hloubka a potřeba bezpečí nemají mnoho společného a pár se musí přizpůsobovat silným pocitům, které vynášejí na povrch věci, s nimiž nepočítal.
-Složený | Měsíc | Pluto | Polosextil | Hloubka citů se otevírá krok za krokem a pár se učí mluvit o tom, co ho tíží, a měnit to, co mu už neslouží.
+Složený | Měsíc | Pluto | Polosextil | Hloubka citů se otevírá krok za krokem a pár se učí mluvit o tom, co ho tíží, a opouštět to, co mu už nedělá dobře.
 Složený | Měsíc | Pluto | Polokvadrát | Žárlivost a potřeba mít city pod kontrolou se hromadí pod povrchem a nutí pár mluvit přímo, místo aby se ovlivňoval skrytě.
 Složený | Měsíc | Pluto | Seskvikvadrát | Citová intenzita se snadno vyhrotí v boj o kontrolu a pár potřebuje dát si navzájem volnost a důvěřovat, i když strach ze ztráty tlačí opačně.
 Složený | Měsíc | Chiron | Kvinkunx | Útěcha a staré citové zranění si tu nerozumějí, takže pár opakovaně hledá takovou podobu péče, která nebude vyznívat jako přehlížení.
-Složený | Měsíc | Chiron | Polosextil | Ochota mluvit o tom, co bolí, roste s každým upřímným rozhovorem a pár přestává brát zranitelnost jako poplach, když se o to vědomě snaží.
+Složený | Měsíc | Chiron | Polosextil | Ochota mluvit o tom, co bolí, roste s každým upřímným rozhovorem a pár se tak postupně učí přijímat zranitelnost bez obav.
 Složený | Měsíc | Chiron | Polokvadrát | Stará citová bolest dráždí a pár reaguje na maličkosti přecitlivěle, dokud nepozná, odkud tato citlivost pochází.
 Složený | Měsíc | Chiron | Seskvikvadrát | Pocit, že péče není vzájemná, se může náhle vyhrotit, a páru prospívá brát citlivost bez výčitek a mluvit o ní včas.
 Složený | Měsíc | Severní uzel | Kvinkunx | Citové jistoty vztahu a směr jeho růstu nejdou stejnou cestou a pár se musí stále přizpůsobovat, protože to, co mu dává bezpečí, ho nevede tam, kam má jít.
 Složený | Měsíc | Severní uzel | Polosextil | Citová vnímavost ukazuje cestu růstu jen postupně a pár ji musí sám sledovat, jinak se snadno vrátí ke známým zvykům.
 Složený | Měsíc | Severní uzel | Polokvadrát | Vnitřní neklid, že citové jistoty už nestačí, nutí pár opustit pohodlné zvyky a hledat bezpečí jinde.
-Složený | Měsíc | Severní uzel | Seskvikvadrát | Lpění na známých citových vzorcích vede do slepé uličky, kde nevyhovuje setrvat ani odejít, a pár potřebuje klidný odstup, aby našel třetí cestu.
+Složený | Měsíc | Severní uzel | Seskvikvadrát | Známé citové zvyky se vztahu pořád připomínají a vytrvalé, nenápadné tření kolem nich ho unavuje, dokud pár v klidu nenajde nový zdroj bezpečí.
 Složený | Měsíc | Ascendent | Kvinkunx | Nálady vztahu a tvář, kterou ukazuje okolí, se k sobě nehodí, a dvojice pokaždé znovu volí, kolik citu dá najevo a kolik si nechá pro sebe.
-Složený | Měsíc | Ascendent | Polosextil | Citová stránka vztahu se navenek ukazuje zvolna a pár se učí sdílet, co cítí, i s lidmi kolem, když o to sám stojí.
-Složený | Měsíc | Ascendent | Polokvadrát | Nálady páru prosakují do kontaktu s lidmi a podráždění ho nutí vědomě oddělit staré citové vzorce od toho, co se děje teď.
+Složený | Měsíc | Ascendent | Polosextil | Citová stránka vztahu se navenek ukazuje zvolna a pár se jen postupně učí dát i lidem kolem najevo, co cítí.
+Složený | Měsíc | Ascendent | Polokvadrát | Nálady páru prosakují do jednání s lidmi a podráždění z toho ho učí odlišit staré citové vzorce od toho, co se děje teď.
 Složený | Měsíc | Ascendent | Seskvikvadrát | Citová reakce na okolí se snadno vyhrotí a pár ztratí nadhled, proto se vyplatí dát si čas, než odpoví na to, co ho zasáhlo.
 Složený | Měsíc | Medium coeli | Kvinkunx | Domov a veřejný život tu mají jiné nároky a pár neustále přerozděluje čas a síly mezi soukromí a práci, aniž by našel trvalé řešení.
 Složený | Měsíc | Medium coeli | Polosextil | Péče o zázemí pomáhá páru i navenek, ale tato souvislost se ukáže teprve tehdy, když domov neodsouvá za pracovní cíle.
 Složený | Měsíc | Medium coeli | Polokvadrát | Mezi tím, jak se páru daří navenek, a tím, jak se cítí doma, roste napětí a tento tlak ho nutí chránit soukromí.
 Složený | Měsíc | Medium coeli | Seskvikvadrát | Neúspěch nebo tlak zvenčí se přehnaně silně přenáší do soukromých nálad a pár potřebuje vědomě oddělovat pracovní starosti od domova.
-Složený | Merkur | Venuše | Polosextil | Slova a náklonnost se sbližují postupně a pár se učí říkat vlídné věci nahlas, protože sama od sebe se taková řeč nezrodí.
+Složený | Merkur | Venuše | Polosextil | Láskyplná slova tu nepřicházejí sama od sebe a pár se postupně učí říkat si nahlas, čeho si na sobě váží.
 Složený | Merkur | Venuše | Polokvadrát | Snaha mluvit jen hezky vztah skrytě zatěžuje, protože nepříjemná témata zůstávají ležet, a nutí pár říct i to, co nezní příjemně.
-Složený | Merkur | Mars | Kvinkunx | Myšlení a jednání vztahu běží každé jiným tempem a pár znovu řeší, kdy věc probrat a kdy ji rovnou udělat, aniž by předem věděl, kdo komu ustoupí.
+Složený | Merkur | Mars | Kvinkunx | Myšlení a jednání tu mají každé jiné tempo a pár znovu a znovu řeší, kdy věc nejdřív probrat a kdy ji rovnou udělat.
 Složený | Merkur | Mars | Polosextil | Bystrost a odhodlání se propojují krok za krokem a pár se učí, že debata mu pomůže k činu, když nestojí jen o vítězství.
 Složený | Merkur | Mars | Polokvadrát | Netrpělivost v řeči vztah neustále dráždí a pár se snadno chytá za slovo, takže se vyplatí počkat, až obě strany domluví.
 Složený | Merkur | Mars | Seskvikvadrát | Debata se z ničeho nic mění v ostrý spor o maličkost a slova zasáhnou víc, než byla myšlena, proto dvojici prospívá uklidnit se, než odpoví.
-Složený | Merkur | Jupiter | Kvinkunx | Smysl pro podrobnosti a velký obraz se tu míjejí a pár pořád vyvažuje, kolik pozornosti dát faktům a kolik plánům a nadějím.
+Složený | Merkur | Jupiter | Kvinkunx | Smysl pro podrobnosti a pro širší souvislosti se tu míjejí a pár pořád vyvažuje, kolik pozornosti dát faktům a kolik plánům a nadějím.
 Složený | Merkur | Jupiter | Polosextil | Zvědavost a chuť se učit rostou s každým společným tématem a pár objevuje nové obzory, když své rozhovory dotahuje ke konkrétním krokům.
-Složený | Merkur | Jupiter | Polokvadrát | Nadšení předbíhá ověření a nespokojenost z nesplněných slibů nutí pár říkat přesně, co tím vlastně myslí.
+Složený | Merkur | Jupiter | Polokvadrát | Nadšení tu bývá rychlejší než ověřování faktů a zklamání z nesplněných slibů vede pár k tomu, aby říkal přesně, co myslí.
 Složený | Merkur | Jupiter | Seskvikvadrát | Velké plány se na poslední chvíli zadrhnou na přehlédnutých podrobnostech a pár potřebuje víc přesnosti a méně slibů.
 Složený | Merkur | Saturn | Kvinkunx | Otevřená řeč a opatrnost se tu těžko potkávají a pár neustále zvažuje, kolik říct nahlas a kolik nejdřív prověřit, aby nevznikl pocit kritiky.
 Složený | Merkur | Saturn | Polosextil | Řád a promyšlenost se do rozhovorů dostávají pozvolna a pár se učí společně plánovat, když na tom vědomě pracuje.
@@ -111,14 +111,14 @@ Složený | Merkur | Saturn | Seskvikvadrát | Mlčení a výtky se hromadí a p
 Složený | Merkur | Uran | Kvinkunx | Na čem se pár domluví, to brzy předběhne nový nápad, a tak plány stále přestavuje, protože souvislé myšlení a náhlé vhledy se tu těžko snášejí.
 Složený | Merkur | Uran | Polosextil | Nové pohledy vstupují do rozhovoru zvolna a pár si zvyká brát odlišný názor jako podnět, ne jako ohrožení.
 Složený | Merkur | Uran | Polokvadrát | Myšlenkový neklid pár popichuje, takže si skáče do řeči, a dobře mu dělá zpomalit a nechat myšlenku dozrát.
-Složený | Merkur | Uran | Seskvikvadrát | Rozhovor bleskově přeskočí do prudké výměny, kdy se nesouhlas změní v rozchod názorů, a pár potřebuje víc trpělivosti s cizí myšlenkou.
+Složený | Merkur | Uran | Seskvikvadrát | Klidný rozhovor se bleskově změní v prudkou výměnu a z obyčejného nesouhlasu je rázem spor, proto pár potřebuje víc trpělivosti s názory, které nečekal.
 Složený | Merkur | Neptun | Kvinkunx | Přesná slova a intuice jdou ve vztahu každé svou cestou, a pár proto opakovaně ověřuje, zda se náznak pochopil stejně na obou stranách.
 Složený | Merkur | Neptun | Polosextil | Pro těžko uchopitelné věci hledá pár slova trpělivě a citlivé vnímání se do řeči dostává teprve s úsilím.
 Složený | Merkur | Neptun | Polokvadrát | Nejasné formulace a domněnky vnášejí do vztahu nejistotu a nutí pár ověřovat si dohody, místo aby spoléhal na dojem.
 Složený | Merkur | Neptun | Seskvikvadrát | Nedorozumění se nečekaně vyhrotí, když se ukáže, že každá strana slyšela něco jiného, a pár potřebuje mít důležité věci řečené jasně, nejlépe i zapsané.
-Složený | Merkur | Pluto | Kvinkunx | Rozhovor a skryté motivy jdou každý jinudy a pár znovu a znovu zvažuje, kdy jít pod povrch a kdy nechat věc tak, jak byla řečena.
+Složený | Merkur | Pluto | Kvinkunx | Za tím, co se řekne, se tu často skrývá ještě něco dalšího a pár pořád zvažuje, kdy jít pod povrch a kdy nechat věc být.
 Složený | Merkur | Pluto | Polosextil | Pronikavý úsudek se rozvíjí krok za krokem a pár se učí mluvit o těžkých věcech, pokud k tomu sebere odvahu.
-Složený | Merkur | Pluto | Polokvadrát | Rozhovor se nenápadně stáčí k otázce, čí výklad platí, a podráždění z toho nutí pár nepoužívat slova jako nátlak.
+Složený | Merkur | Pluto | Polokvadrát | Rozhovor se nenápadně stáčí k tomu, kdo má pravdu, a pár se musí hlídat, aby slova nesloužila k nátlaku.
 Složený | Merkur | Pluto | Seskvikvadrát | Spor o názor se snadno zvrhne v boj o moc a pár potřebuje přestat přesvědčovat a začít naslouchat.
 Složený | Merkur | Chiron | Kvinkunx | Potřeba věci pojmenovat naráží na citlivá místa a pár znovu a znovu zkouší, jak se ptát a co říct, aby otázka nezabolela.
 Složený | Merkur | Chiron | Polosextil | Slova pro citlivé věci se hledají pracně a pár objevuje, že rozhovor dokáže léčit, když se k němu odhodlá.
@@ -127,53 +127,53 @@ Složený | Merkur | Chiron | Seskvikvadrát | Nevinná poznámka nečekaně zas
 Složený | Merkur | Severní uzel | Kvinkunx | Způsob, jak pár přemýšlí a mluví, nesedí ke směru jeho růstu, a dvojice průběžně zjišťuje, co se potřebuje naučit a od kterých názorů odejít.
 Složený | Merkur | Severní uzel | Polosextil | Podněty k učení a nové známosti se objevují postupně a pár se jich musí sám chopit, aby ho posunuly.
 Složený | Merkur | Severní uzel | Polokvadrát | Rozhovor naráží na pocit, že se točí v kruhu, a nespokojenost z toho nutí pár změnit zaběhnutý způsob myšlení.
-Složený | Merkur | Severní uzel | Seskvikvadrát | Zaběhnuté názory vedou do slepé uličky, kde nepomáhá trvat na svém ani ustoupit, a pár potřebuje v klidu promyslet nový způsob uvažování.
+Složený | Merkur | Severní uzel | Seskvikvadrát | Staré názory se do rozhovorů pořád vracejí a vytrvalé tření kolem nich vztah pomalu vyčerpává, dokud pár v klidu nepromyslí nový způsob uvažování.
 Složený | Merkur | Ascendent | Kvinkunx | Myšlenky páru a dojem, který budí navenek, se rozcházejí, a dvojice stále ladí, co a jak sdělit okolí, aby ji druzí pochopili.
 Složený | Merkur | Ascendent | Polosextil | Schopnost vyjádřit se navenek roste s praxí a pár si zvyká mluvit o svých záměrech i s lidmi kolem sebe.
 Složený | Merkur | Ascendent | Polokvadrát | Hodně myšlenek si pár nechává pro sebe a podráždění z nepochopení ho nutí otevřít se i okolí.
 Složený | Merkur | Ascendent | Seskvikvadrát | Kritika zvenčí nebo nedorozumění s okolím vyvolá prudší slovní reakci, než by bylo nutné, a pár víc získá klidným vysvětlením.
 Složený | Merkur | Medium coeli | Kvinkunx | Úvahy vztahu a jeho veřejné cíle nejdou snadno dohromady a pár opakovaně přeformulovává své záměry, aby jim okolí rozumělo.
-Složený | Merkur | Medium coeli | Polosextil | Společné plány dostávají jasnou podobu až s úsilím a pár se učí mluvit o svých cílech, když o to sám stojí.
+Složený | Merkur | Medium coeli | Polosextil | Společné plány se vyjasňují až s úsilím a pár se postupně učí mluvit o svých cílech i před ostatními.
 Složený | Merkur | Medium coeli | Polokvadrát | Rozdíl mezi tím, co pár o svých plánech říká, a tím, co skutečně dělá, mu nedá pokoj a nutí ho dávat slibům pevný obsah.
-Složený | Merkur | Medium coeli | Seskvikvadrát | Veřejné sdělení se rozejde s vnitřní dohodou dřív, než si to pár uvědomí, a proto potřebuje ujasnit si plán, než o něm začne mluvit navenek.
-Složený | Venuše | Mars | Kvinkunx | Náklonnost a touha si tu nejsou podobné a pár průběžně ladí, jak spojit něhu s vášní, aniž by předem věděl, kdo komu v čem ustoupí.
+Složený | Merkur | Medium coeli | Seskvikvadrát | Co pár říká navenek, se snadno rozejde s tím, na čem se dohodl mezi sebou, proto je dobré nejdřív si ujasnit plán.
+Složený | Venuše | Mars | Kvinkunx | Něha a vášeň mají ve vztahu každá jiné tempo a pár je musí průběžně ladit, protože co dnes stačí, zítra může být málo.
 Složený | Venuše | Mars | Polosextil | Přitažlivost a náklonnost se sbližují postupně a pár se učí rytmu dávání a braní, když vědomě pečuje o obě stránky lásky.
 Složený | Venuše | Mars | Polokvadrát | Přitažlivost nese skryté napětí a podrážděnost, které pár nutí najít pro vášeň i pro dotčenost přímou cestu.
 Složený | Venuše | Mars | Seskvikvadrát | Blízkost a hádka se střídají prudce a nečekaně a pár potřebuje nechat důvěru dozrát, aby vášeň nezačala ubližovat.
 Složený | Venuše | Jupiter | Kvinkunx | Touha po požitku a skutečné hodnoty vztahu si nerozumějí a pár stále hledá, kolik si dopřát a kde je míra.
 Složený | Venuše | Jupiter | Polosextil | Velkorysost a radost do vztahu nevstoupí samy a pár se učí sdílet krásné zážitky, když se o ně sám přičiní.
 Složený | Venuše | Jupiter | Polokvadrát | Sklon přehánět v požitcích a očekáváních vede k nespokojenosti, která nutí pár věnovat péči i obyčejným každodenním věcem.
-Složený | Venuše | Jupiter | Seskvikvadrát | Velká očekávání tvrdě narazí na skutečnost a pár potřebuje víc míry v penězích i v nárocích na lásku.
-Složený | Venuše | Saturn | Kvinkunx | Náklonnost a smysl pro povinnost jako by patřily do jiných světů a pár stále znovu hledá, jak spojit lásku s odpovědností, aby se žádná z nich nevytratila.
+Složený | Venuše | Jupiter | Seskvikvadrát | Chuť si dopřávat a velká očekávání svádějí pár k rozhazování, proto mu prospívá míra v penězích i v tom, co od lásky čeká.
+Složený | Venuše | Saturn | Kvinkunx | Náklonnost a povinnosti si ve vztahu často překážejí a pár stále znovu hledá, jak spojit lásku s odpovědností, aby žádná nepřišla zkrátka.
 Složený | Venuše | Saturn | Polosextil | Vážná náklonnost roste pozvolna a pár zjišťuje, že věrnost a spolehlivost jsou také projevem lásky, když je doplní i vřelostí.
-Složený | Venuše | Saturn | Polokvadrát | Ostýchavost a obava z odmítnutí drží city zpátky a vnitřní tlak nutí pár odvážit se ukázat, že na sobě záleží.
+Složený | Venuše | Saturn | Polokvadrát | Ostýchavost a obava z odmítnutí drží city zpátky a vnitřní tlak dvojici nutí, aby si náklonnost dávala najevo odvážněji.
 Složený | Venuše | Saturn | Seskvikvadrát | Pocit nedocenění se nahromadí a pak vybuchne, proto pár potřebuje průběžně říkat, co od sebe čeká.
 Složený | Venuše | Uran | Kvinkunx | Potřeba blízkosti a potřeba svobody se k sobě nehodí a pár stále přizpůsobuje podobu vztahu, protože pevná očekávání v něm dlouho nevydrží.
-Složený | Venuše | Uran | Polosextil | Něha a chuť po volnosti jsou ve vztahu sousedé, kteří se teprve poznávají, a nové podněty obohatí blízkost jen tehdy, když se o to pár vědomě přičiní.
-Složený | Venuše | Uran | Polokvadrát | Jakmile blízkost zevšední, ozve se pod povrchem neklid, který vztahu nedá pokoj a tlačí pár k tomu, aby hledal nové zážitky společně, a ne každá strana na vlastní pěst.
+Složený | Venuše | Uran | Polosextil | Něha a touha po volnosti se ve vztahu teprve sžívají a nové podněty obohatí blízkost tehdy, když se o ně pár vědomě přičiní.
+Složený | Venuše | Uran | Polokvadrát | Jakmile blízkost zevšední, ozve se ve vztahu neklid a pár ho nejlépe uklidní, když bude nové zážitky hledat společně, a ne každý na vlastní pěst.
 Složený | Venuše | Uran | Seskvikvadrát | Potřeba prostoru se tu vynořuje náhle a prudce a citlivá chvíle snadno skončí unáhleným rozhodnutím. S odstupem se ukáže, zda šlo o touhu po svobodě, nebo o rozrušení.
 Složený | Venuše | Neptun | Kvinkunx | Romantická představa o vztahu a jeho všední potřeby si nerozumějí, takže pár stále zkouší, kolik snu a kolik střízlivosti unese, a odpověď se mění podle okolností.
-Složený | Venuše | Neptun | Polosextil | Smysl pro krásu a soucit se do vztahu dostávají pozvolna a rozeznat skutečnou blízkost od příjemné iluze se pár učí jen s trpělivostí a ochotou mluvit i o obyčejných věcech.
+Složený | Venuše | Neptun | Polosextil | Smysl pro krásu a soucit přichází do vztahu pozvolna a pár se učí rozeznat skutečnou blízkost od iluze tím, že mluví i o obyčejných věcech.
 Složený | Venuše | Neptun | Polokvadrát | Tiché zklamání, že skutečnost nedosahuje ideálu, ve vztahu podrážděně doutná, dokud pár nevysloví, co od sebe opravdu čeká.
-Složený | Venuše | Neptun | Seskvikvadrát | Okouzlení a rozčarování se střídají rychleji a prudčeji, než by odpovídalo skutečnosti, a jedno zklamání pak snadno přebarví celý obraz vztahu, proto prospívá klidný a věcný pohled.
-Složený | Venuše | Pluto | Kvinkunx | Kolik intenzity vztah snese a kolik volnosti potřebuje, na to neexistuje stálá odpověď, protože hravá náklonnost a hluboká, strhující vazba spolu nemají mnoho společného.
+Složený | Venuše | Neptun | Seskvikvadrát | Okouzlení a rozčarování se střídají prudčeji, než odpovídá skutečnosti, a jedno zklamání snadno přebarví celý obraz vztahu, proto pomáhá klidný a věcný pohled.
+Složený | Venuše | Pluto | Kvinkunx | Hravá náklonnost a hluboké, strhující pouto spolu mají málo společného, a tak pár stále znovu hledá, kolik vášně vztah snese a kolik volnosti potřebuje.
 Složený | Venuše | Pluto | Polosextil | Hloubka citu teprve hledá cestu k laskavosti. Vztah se může proměňovat bez nátlaku, když se pár odváží mluvit o tom, co ho přitahuje i znepokojuje.
 Složený | Venuše | Pluto | Polokvadrát | Žárlivost nebo obava, že blízkost zmizí, pracuje pod povrchem jako stálé napětí, dokud si pár nepřizná, kde se láska mění v potřebu mít ji pod kontrolou.
 Složený | Venuše | Pluto | Seskvikvadrát | Silné city se tu snadno vyhrotí v postoj všechno nebo nic a jediné gesto může vyvolat bouři. Prudký cit potřebuje čas vychladnout, než se z něj stane požadavek nebo výčitka.
-Složený | Venuše | Chiron | Kvinkunx | Touha po něze a pochybnosti o vlastní hodnotě jdou ve vztahu každá jinou cestou, a tak se pár učí dávat náklonnost tak, aby nezavadila o starou ránu.
+Složený | Venuše | Chiron | Kvinkunx | Touha po něze a pochybnosti o vlastní hodnotě jdou ve vztahu každá jinudy, proto se pár učí projevovat náklonnost citlivě, aby nezavadila o starou ránu.
 Složený | Venuše | Chiron | Polosextil | Pár se teprve učí přijímat ocenění bez nedůvěry, a cestu k tomu mu otevírá laskavost, kterou si vědomě a pravidelně dává.
-Složený | Venuše | Chiron | Polokvadrát | Ve vztahu hlodá nejistota, zda je láska skutečná a zasloužená, a právě ona pobízí pár říkat si uznání nahlas, místo aby čekal, že ho druhá strana uhodne.
+Složený | Venuše | Chiron | Polokvadrát | Ve vztahu hlodá nejistota, zda je láska skutečná a zasloužená, a právě ona dvojici učí vyslovit ocenění nahlas, místo aby čekala, že ho druhý uhodne.
 Složený | Venuše | Chiron | Seskvikvadrát | Nevšímavost v maličkosti může vyvolat bolest daleko větší než samotný podnět. V takové chvíli páru pomáhá zpomalit a zeptat se, která stará rána se právě ozvala.
 Složený | Venuše | Severní uzel | Kvinkunx | Co pár těší a kam má vztah růst, se samo od sebe nepotkává, takže dvojice opakovaně zvažuje, kterou příjemnou jistotu odložit kvůli dalšímu vývoji.
 Složený | Venuše | Severní uzel | Polosextil | Sdílené hodnoty se mohou časem stát oporou cesty vztahu, pokud pár promýšlí, co ho skutečně těší a kam s tím chce dojít.
-Složený | Venuše | Severní uzel | Polokvadrát | Pohodlí vztah nenápadně brzdí právě tehdy, když by měl udělat krok dál, a rostoucí nespokojenost s tímto stavem žádá rozhodnutí mezi pohodou a růstem.
+Složený | Venuše | Severní uzel | Polokvadrát | Pohodlí vztah nenápadně brzdí právě ve chvíli, kdy by měl udělat krok dál, a rostoucí nespokojenost ho nakonec přiměje vybrat si mezi klidem a růstem.
 Složený | Venuše | Severní uzel | Seskvikvadrát | Spor o peníze, vkus nebo hodnoty se tu umí vyhrotit víc, než si zaslouží, a s odstupem ukáže, kde staré zvyky v lásce zdržují vývoj vztahu.
 Složený | Venuše | Ascendent | Kvinkunx | Navenek působí pár přívětivě, uvnitř si však náklonnost žádá něco jiného, a vztah průběžně hledá, jak sladit vlídnou tvář s tím, co skutečně cítí.
 Složený | Venuše | Ascendent | Polosextil | Šarm páru se rozvíjí pozvolna a s úsilím. Vztah se učí ukazovat laskavost i lidem kolem, aniž by se jim kvůli dobrému dojmu podřizoval.
 Složený | Venuše | Ascendent | Polokvadrát | Snaha vypadat harmonicky stojí vztah víc sil, než je vidět, protože obraz pro svět nemusí odpovídat skutečným přáním, a toto napětí pár tlačí k upřímnosti.
 Složený | Venuše | Ascendent | Seskvikvadrát | Poznámka okolí nebo pocit, že vztah nevypadá dost hezky, vyvolá prudší reakci, než je nutné, a pár se učí oddělovat vnější dojem od skutečné blízkosti.
-Složený | Venuše | Medium coeli | Kvinkunx | Náklonnost a cíle ve světě se tu míjejí, a kolik času patří blízkosti a kolik práci či pověsti, se musí rozhodovat stále znovu.
-Složený | Venuše | Medium coeli | Polosextil | Navenek může být vztah známý vkusem a vstřícností, samo se to ale nestane, dvojice je musí vložit do společných plánů.
+Složený | Venuše | Medium coeli | Kvinkunx | Blízkost a cíle, se kterými se pár ukazuje navenek, si konkurují a dvojice musí stále rozhodovat, kolik času věnovat sobě a kolik práci a pověsti.
+Složený | Venuše | Medium coeli | Polosextil | Vztah se může stát známým svým vkusem a vstřícností, samo se to ale nestane, dvojice je musí ukázat i ve společné práci a plánech.
 Složený | Venuše | Medium coeli | Polokvadrát | Přání mít navenek příjemný obraz se tře se skutečnými ambicemi vztahu a vnitřní pnutí pár vede k otázce, zda jeho práce odpovídá tomu, čeho si opravdu cení.
 Složený | Venuše | Medium coeli | Seskvikvadrát | Otázky pověsti, uznání nebo výdělku dokážou vztah prudce rozladit. Klidný rozhovor pomůže, aby vnější cíl nevzal páru vzájemnou vlídnost.
 Složený | Mars | Jupiter | Kvinkunx | Do čeho se pustit a co nechat být, přepočítává pár pořád dokola, protože chuť jednat a velké plány se těžko skládají a síly se tříští.
@@ -185,9 +185,9 @@ Složený | Mars | Saturn | Polosextil | Rozhodnost a výdrž se tu pomalu učí
 Složený | Mars | Saturn | Polokvadrát | Zadržovaná netrpělivost a pocit, že vztah stále něco brzdí, se hromadí pod povrchem, a čím dřív pár frustraci vysloví, tím méně zhořkne ve výčitky.
 Složený | Mars | Saturn | Seskvikvadrát | Nahromaděný vztek se umí vybít ostrou výměnou, která daleko přesahuje původní spor. Rozhodnutí je lepší odložit, dokud hněv neopadne.
 Složený | Mars | Uran | Kvinkunx | Kdy jít vlastní cestou a kdy táhnout spolu, to si pár musí vyjednávat znovu a znovu, protože potřeba nezávislosti a společné jednání se tu přirozeně nesetkávají.
-Složený | Mars | Uran | Polosextil | Odvážné nápady se ve vztahu učí přecházet v čin a spontánnost spojená s rozvahou může dvojici otevřít víc než opatrné čekání.
+Složený | Mars | Uran | Polosextil | Odvážné nápady se ve vztahu dají proměnit v čin, když pár ke spontánnosti přidá rozvahu, a pak mu přinesou víc než opatrné čekání.
 Složený | Mars | Uran | Polokvadrát | Vnitřní neklid a odpor proti omezení vztah neustále popichují k nečekaným krokům, a tuto energii je lepší vložit do pohybu a nových podniků než do vzdoru.
-Složený | Mars | Uran | Seskvikvadrát | Náhlé výbuchy nebo rozhodnutí na poslední chvíli dokážou vztah zaskočit, a proto se hodí mít pro vypjaté chvíle domluvený ventil a k velkým krokům se vracet až po něm.
+Složený | Mars | Uran | Seskvikvadrát | Náhlé výbuchy a rozhodnutí na poslední chvíli dokážou vztah zaskočit, proto se vyplatí vypjatou chvíli přečkat a o velkých krocích rozhodnout až s chladnou hlavou.
 Složený | Mars | Neptun | Kvinkunx | Sny a chuť jednat mluví ve vztahu každý jinou řečí a pár hledá, jak sen uskutečnit, aniž by ho ztratil nebo se v něm rozplynul.
 Složený | Mars | Neptun | Polosextil | Představivost tu postupně získává sílu k činu, když pár vkládá úsilí do toho, čemu věří, a udělá jasný první krok.
 Složený | Mars | Neptun | Polokvadrát | Co pár chce, zůstává pod povrchem nevyslovené, a tato nejasnost ho dráždí, dokud se nenaučí říkat přání i odmítnutí přímo.
@@ -249,7 +249,7 @@ Složený | Saturn | Uran | Polosextil | Neobvyklé uspořádání na pevném z�
 Složený | Saturn | Uran | Polokvadrát | Napětí mezi zavedeným a novým vztah neustále dráždí, a když se o pravidlech nemluví průběžně, vybije se náhlým zvratem.
 Složený | Saturn | Uran | Seskvikvadrát | Dlouho držený řád se tu může náhle prolomit a změna pak přijde prudčeji, než bylo nutné, proto je lepší ohlásit potřebu změny dřív, než se nahromadí.
 Složený | Saturn | Neptun | Kvinkunx | Střízlivý řád a sny vztahu nemají společnou půdu, a jak dát ideálu tvar, aniž by se udusil, musí pár hledat stále znovu.
-Složený | Saturn | Neptun | Polosextil | Kde dostanou představy čas a plán, tam je pár dokáže převést do skutečnosti, i když střízlivost a fantazie si na sebe zatím teprve zvykají.
+Složený | Saturn | Neptun | Polosextil | Kde dostanou představy čas a plán, tam je pár dokáže převést do skutečnosti, i když si střízlivost a fantazie na sebe teprve zvykají.
 Složený | Saturn | Neptun | Polokvadrát | Kde zůstanou sliby neurčité, roste ve vztahu nejistota, a přesně pojmenovaná dohoda ji rozpustí rychleji než dobrá vůle.
 Složený | Saturn | Neptun | Seskvikvadrát | Když se představa srazí s realitou, přijde prudký pocit marnosti, který ale nevypovídá o tom, co se skutečně podařilo, a právě na to stojí za to se věcně podívat.
 Složený | Saturn | Pluto | Kvinkunx | Stabilita a hluboká proměna tu nemají nic společného, takže rozhodnutí, co udržet a co pustit, je pokaždé nové a bez jistoty.
@@ -257,81 +257,81 @@ Složený | Saturn | Pluto | Polosextil | Trvalou změnu pár zvládne jen trpě
 Složený | Saturn | Pluto | Polokvadrát | Snaha mít všechno pod kontrolou vztah svírá, a pár zjišťuje, že povolit sevření ho posílí víc než další pojistka.
 Složený | Saturn | Pluto | Seskvikvadrát | Dlouho zadržované napětí se umí vybít tvrdým střetem o moc. Co už neslouží, je lepší pustit dřív, než se o to začne bojovat.
 Složený | Saturn | Chiron | Kvinkunx | Odpovědnost a citlivé místo jdou každé jinou cestou a pár průběžně ladí, kolik povinností unese, aby ho netížil pocit nedostatečnosti.
-Složený | Saturn | Chiron | Polosextil | Pevný rámec budovaný s citem může dát bezpečí tomu, co bolí, a trpělivost se v něm se zranitelností učí vycházet.
+Složený | Saturn | Chiron | Polosextil | Pevný rámec budovaný s citem může dát bezpečí tomu, co bolí, a pár se v něm trpělivě učí unést i vlastní zranitelnost.
 Složený | Saturn | Chiron | Polokvadrát | Nároky, které si vztah klade, ho pod povrchem svírají, a pár potřebuje nahlas uznat i to, co už zvládl.
 Složený | Saturn | Chiron | Seskvikvadrát | Kritika dokáže zasáhnout hluboko a vyvolat přehnaný pocit selhání, a vztah se učí mluvit o nárocích laskavěji.
 Složený | Saturn | Severní uzel | Kvinkunx | Některé závazky páru brání jít tam, kam by měl vztah růst, a protože povinnosti a směr vývoje spolu nesouvisejí, je potřeba je upravovat s každou změnou.
 Složený | Saturn | Severní uzel | Polosextil | Který závazek přijmout, to musí pár rozhodnout vědomě, a teprve pak se odpovědnost a kázeň stanou oporou dalšího vývoje vztahu.
 Složený | Saturn | Severní uzel | Polokvadrát | Obava udělat chybu vztah nenápadně drží na místě, a vyjasnit si, které povinnosti ho opravdu posouvají, mu vrací pohyb.
 Složený | Saturn | Severní uzel | Seskvikvadrát | V nejistotě se vztah snadno přehnaně upne na pravidla a na to vydržet za každou cenu, a s odstupem je třeba posoudit, zda ho tato tíha ještě vede správným směrem.
-Složený | Saturn | Ascendent | Kvinkunx | Za vážnou tváří, kterou pár ukazuje okolí, se skrývají city, které s ní nesouvisejí, a kolik zdrženlivosti a kolik tepla si dovolit, se vztah učí odhadovat podle situace.
+Složený | Saturn | Ascendent | Kvinkunx | Za vážnou tváří, kterou pár ukazuje okolí, se skrývají city, které k ní neladí, a kolik zdrženlivosti a kolik tepla si dovolit, se vztah učí odhadovat podle situace.
 Složený | Saturn | Ascendent | Polosextil | Důvěru okolí si pár získává pomalu, spolehlivostí, kterou dlouhodobě pěstuje, a právě ta mu časem dodá klidnou jistotu.
-Složený | Saturn | Ascendent | Polokvadrát | Odměřenost, kterou pár působí, svazuje i jeho samotného, a vřelost projevená i před lidmi mu dodává jistotu.
+Složený | Saturn | Ascendent | Polokvadrát | Odměřenost, se kterou pár vystupuje, svazuje i jeho samotného, a vřelost projevená i před lidmi mu dodává jistotu.
 Složený | Saturn | Ascendent | Seskvikvadrát | Chlad nebo překážky ze strany okolí v páru vyvolají pocit, že stojí proti celému světu, ačkoli skutečných bariér bývá méně, než se v tu chvíli zdá.
 Složený | Saturn | Medium coeli | Kvinkunx | Kde končí odpovědnost navenek a kde začíná péče o zázemí, není u tohoto páru dané jednou provždy, a přednost se mezi nimi přesouvá podle okolností.
 Složený | Saturn | Medium coeli | Polosextil | Uznání za společnou práci nepřichází hned, dostavuje se s vytrvalostí, kterou pár do cíle vloží.
 Složený | Saturn | Medium coeli | Polokvadrát | Povinnosti a nároky okolí vztah tíží víc, než je vidět, a pár musí sám určit, které závazky jsou opravdu jeho.
 Složený | Saturn | Medium coeli | Seskvikvadrát | Zdržení nebo neúspěch v práci tu umí srazit náladu víc, než by odpovídalo věci, a rovnováhu vrátí, když si pár připomene, co vztah drží pohromadě i bez vnějšího výsledku.
-Složený | Uran | Neptun | Kvinkunx | Touha po novém a touha po ideálu se tu nepotkávají a vztah opakovaně hledá, čemu věřit, přičemž u vrstevníků jde spíš o otisk doby než o rys samotného páru.
+Složený | Uran | Neptun | Kvinkunx | Touha po novém a touha po ideálu se tu nepotkávají a vztah opakovaně hledá, čemu věřit. U vrstevníků jde spíš o otisk doby než o rys páru.
 Složený | Uran | Neptun | Polosextil | Citlivost k novým proudům v umění a myšlení se ve vztahu probouzí pozvolna a přinese užitek, když jí pár dá konkrétní podobu.
-Složený | Uran | Neptun | Polokvadrát | Mezi novotou a snem vzniká ve vztahu neklid, v němž je těžké rozeznat opravdové tušení od lákavé iluze, a právě toto rozlišování je tu nutné.
-Složený | Uran | Neptun | Seskvikvadrát | Nadšení pro novou víru nebo myšlenku může stejně rychle přejít v rozčarování, a taková vzplanutí si zaslouží čas, než se podle nich pár zařídí.
-Složený | Uran | Pluto | Kvinkunx | Potřeba osvobození a potřeba hluboké proměny nemají společnou cestu a vztah hledá, jak změnu vést, aby ho nerozložila, což u vrstevníků patří spíš k jejich době.
+Složený | Uran | Neptun | Polokvadrát | Chuť po novém se ve vztahu mísí se sněním a pár těžko rozezná opravdové tušení od lákavé iluze, proto mu prospívá ověřovat si věci střízlivě.
+Složený | Uran | Neptun | Seskvikvadrát | Nadšení pro novou myšlenku nebo víru přijde rychle a stejně rychle může vyprchat, proto je dobré nechat ho uležet, než se podle něj pár zařídí.
+Složený | Uran | Pluto | Kvinkunx | Potřeba volnosti a potřeba hluboké proměny jdou každá jinudy a vztah hledá, jak změny zvládat, aby ho nerozvrátily. U vrstevníků je to spíš otisk doby.
 Složený | Uran | Pluto | Polosextil | Velké změny pár dokáže přijmout a využít k vědomé obnově, pokud se jim nebrání, tato schopnost v něm ale dozrává s časem.
-Složený | Uran | Pluto | Polokvadrát | Co je opravdu potřeba proměnit a co je jen neklid doby, na to se vztah musí ptát pod tlakem na změnu, který působí neviditelně, ale vytrvale.
-Složený | Uran | Pluto | Seskvikvadrát | Nastřádané napětí se dokáže vybít prudkým převratem. Když změny dostávají prostor včas, tlak se nesčítá.
+Složený | Uran | Pluto | Polokvadrát | Pod povrchem vztahu působí tichý, ale vytrvalý tlak na změnu a pár se musí ptát, co je potřeba proměnit a co je jen neklid doby.
+Složený | Uran | Pluto | Seskvikvadrát | Napětí, které se ve vztahu dlouho střádá, se může vybít prudkým převratem. Když pár dává změnám prostor průběžně, tlak se nehromadí.
 Složený | Uran | Chiron | Kvinkunx | Kolik nezávislosti vztah unese, aniž by se ozvala obava z opuštění, se tu musí zkoušet opakovaně, protože svoboda a citlivé místo mluví každé jinou řečí.
-Složený | Uran | Chiron | Polosextil | Svéráznost a zranitelnost se k sobě přibližují krok za krokem a neobvyklá cesta může vztahu pomoci tam, kde běžné nestačily, pokud ji pár vědomě hledá.
+Složený | Uran | Chiron | Polosextil | Neobvyklá cesta může vztahu pomoci tam, kde běžné postupy nestačily, pokud ji pár vědomě hledá a nestydí se za vlastní jinakost.
 Složený | Uran | Chiron | Polokvadrát | Pocit, že pár nikam nezapadá, ho vnitřně dráždí a tlačí k tomu, aby si našel prostředí, kde smí být svůj.
-Složený | Uran | Chiron | Seskvikvadrát | Náhlá změna zasáhne citlivé místo a obava z chaosu vyroste nad skutečnou míru, a v takové chvíli páru dodá jistotu, když se zastaví a ujistí, že blízkost trvá.
-Složený | Uran | Severní uzel | Kvinkunx | Potřeba nezávislosti a cesta, kterou má vztah růst, leží každá jinde, a pár musí opakovaně rozlišovat, která změna ho posune a která je jen útěk.
+Složený | Uran | Chiron | Seskvikvadrát | Náhlá změna zasáhne citlivé místo a obava z chaosu bývá větší, než odpovídá situaci, proto páru pomůže zastavit se a ujistit, že blízkost trvá.
+Složený | Uran | Severní uzel | Kvinkunx | Potřeba nezávislosti táhne vztah jinam, než kam má růst, a pár musí opakovaně rozlišovat, která změna ho posune a která je jen útěk.
 Složený | Uran | Severní uzel | Polosextil | Oporou vývoje vztahu se stávají nápady, které pár promění v činy, sama otevřenost novému nestačí.
-Složený | Uran | Severní uzel | Polokvadrát | Touha po změně svádí vztah z cesty, a pár se musí ptát, jestli ho vytoužená změna opravdu někam vede.
-Složený | Uran | Severní uzel | Seskvikvadrát | Ve vypjaté chvíli láká vztah prudký odchod nebo obrat o sto osmdesát stupňů, a s odstupem je potřeba posoudit, zda by takový krok sloužil růstu.
-Složený | Uran | Ascendent | Kvinkunx | Nezávislá tvář, kterou pár ukazuje světu, a jeho potřeba blízkosti se míjejí, a mezi jinakostí a stálostí se vztah pohybuje bez pevného bodu.
+Složený | Uran | Severní uzel | Polokvadrát | Chuť něco změnit vztah snadno svede z cesty a pár se musí ptát, jestli ho nová věc opravdu někam vede, nebo jen láká novostí.
+Složený | Uran | Severní uzel | Seskvikvadrát | Ve vypjaté chvíli pár láká prudký odchod nebo obrat o sto osmdesát stupňů, a s odstupem se ukáže, zda by takový krok vztahu pomohl růst.
+Složený | Uran | Ascendent | Kvinkunx | Navenek působí pár nezávisle a svérázně, jeho potřeba blízkosti tomu ale ne vždy odpovídá, a vztah tak hledá, kolik jinakosti a kolik stálosti unese.
 Složený | Uran | Ascendent | Polosextil | Svěží a neotřelý přístup páru otevírá nové možnosti, nejvíc tehdy, když ho dvojice používá s rozmyslem, a ne jen pro efekt.
-Složený | Uran | Ascendent | Polokvadrát | Jinakost páru provokuje okolí i vztah samotný, a dokud nenajde místo, kde smí být svá, přenáší se neklid do každého jednání.
+Složený | Uran | Ascendent | Polokvadrát | Svéráznost páru dráždí okolí i vztah samotný, a dokud si dvojice nenajde prostředí, kde smí být sama sebou, nese si neklid do všeho, co dělá.
 Složený | Uran | Ascendent | Seskvikvadrát | Na tlak k přizpůsobení reaguje pár prudce a nevypočitatelně, a rozhodnutí udělané po chvíli klidu bývá lepší než to první.
-Složený | Uran | Medium coeli | Kvinkunx | Okolí od vztahu čeká jiný směr, než jaký si pár sám volí, a cíle se tak upravují znovu a znovu, aniž by bylo předem jasné, čemu dát přednost.
+Složený | Uran | Medium coeli | Kvinkunx | Pár si volí jinou cestu, než jakou od něj čeká okolí, a společné cíle proto upravuje znovu a znovu, než zjistí, čemu dát přednost.
 Složený | Uran | Medium coeli | Polosextil | Originální přístup se může stát výhodou ve společných cílech, pokud za nápadem přijde i vytrvalá práce.
-Složený | Uran | Medium coeli | Polokvadrát | Nutkání měnit směr vztah dráždí, jakmile se plány ustálí, a pár se učí rozlišit, kdy změna plánu přináší něco nového a kdy jen ruší rozdělanou práci.
+Složený | Uran | Medium coeli | Polokvadrát | Jakmile se plány ustálí, vztah dostane chuť změnit směr a pár se učí rozlišit, kdy změna přináší nové a kdy jen ruší rozdělanou práci.
 Složený | Uran | Medium coeli | Seskvikvadrát | Náhlé události mohou společné plány prudce zvrátit, a pár potřebuje klid a pružnost, aby se z každé změny nestala krize.
-Složený | Neptun | Pluto | Kvinkunx | Aspekt patří spíš k pozadí doby než ke vztahu a přináší tichou nejistotu, zda hledat smysl v soucitu, nebo v neúprosné pravdě, a pár se učí obojí ladit podle situace.
-Složený | Neptun | Pluto | Polosextil | Ve vztahu se tento aspekt ozývá jen zprostředka, jako pozvolna sílící zájem o to, co leží pod povrchem, a k užitku přijde, když mu pár věnuje pozornost.
+Složený | Neptun | Pluto | Kvinkunx | Jako tichá otázka celé generace se ve vztahu ozývá nejistota, zda hledat smysl v soucitu, nebo v nesmlouvavé pravdě, a pár se učí volit podle situace.
+Složený | Neptun | Pluto | Polosextil | Zájem o to, co leží pod povrchem, ve vztahu sílí jen pozvolna a spíš v pozadí, jako ozvěna doby, a k užitku přijde, když mu pár věnuje pozornost.
 Složený | Neptun | Pluto | Polokvadrát | Tlak doby se tu ozývá jako skrytý neklid a otázka, o co se opřít, a pár se učí spoléhat na to, co si sám ověřil.
-Složený | Neptun | Pluto | Seskvikvadrát | Vrstevníci tento aspekt sdílejí s celou svou generací, ve vztahu se ale může projevit tím, že zklamání z ideálů doby dopadne na pár silněji, než odpovídá jeho vlastnímu životu, a věcný pohled na to, co se doma skutečně daří, mu vrací pevnou půdu.
-Složený | Neptun | Chiron | Kvinkunx | Soucit a staré citlivé místo vztahu nemluví stejnou řečí, takže kolik cizí bolesti dvojice přijme za svou a kolik jí nechá stranou, se pokaždé rozhoduje jinak.
-Složený | Neptun | Chiron | Polosextil | Cit pro to, co bolí, se může proměnit v tvorbu nebo tichou pomoc, k tomu však vede jen trpělivé hledání podoby, kterou si pár musí zvolit sám.
+Složený | Neptun | Pluto | Seskvikvadrát | Zklamání z ideálů doby, které sdílí celá generace, může na pár doléhat víc, než odpovídá jeho vlastnímu životu. Pevnou půdu mu vrací věcný pohled na to, co se doma skutečně daří.
+Složený | Neptun | Chiron | Kvinkunx | Soucit a staré citlivé místo vztahu tu nemluví stejnou řečí a pár pořád hledá, kolik cizí bolesti vezme za svou.
+Složený | Neptun | Chiron | Polosextil | Cit pro to, co bolí, se může proměnit v tvorbu nebo tichou pomoc druhým, ale podobu si pár musí trpělivě najít sám.
 Složený | Neptun | Chiron | Polokvadrát | Sklon přikrývat bolest snem nebo útěchou vnáší do vztahu nejasný neklid, který ustoupí, až strany řeknou, co je skutečně trápí, místo aby to jen tušily.
-Složený | Neptun | Chiron | Seskvikvadrát | Snaha zachraňovat se nečekaně zvrhne v role toho, kdo trpí, a toho, kdo spasí, a z této pasti se vztah dostane, když má pomoc jasné hranice a obě strany zůstanou rovnocenné.
-Složený | Neptun | Severní uzel | Kvinkunx | Ideály, ke kterým vztah tíhne, a cesta, kterou se má vyvíjet, spolu nesouvisejí, a dvojice tak průběžně přeskupuje své sny, aby jí nebránily v dalším kroku.
+Složený | Neptun | Chiron | Seskvikvadrát | Snaha pomáhat se nečekaně zvrhne v role trpícího a zachránce, a z nich vztah vyvede pomoc s jasnými hranicemi, při které jsou obě strany rovnocenné.
+Složený | Neptun | Severní uzel | Kvinkunx | Ideály, ke kterým vztah tíhne, a cesta, kterou se má vyvíjet, spolu nesouvisejí, a dvojice proto své sny průběžně upravuje, aby jí nebránily v dalším kroku.
 Složený | Neptun | Severní uzel | Polosextil | Důvěra v něco, co nejde změřit, může vztahu ukázat další směr, pokud ji pár převede do konkrétních rozhodnutí a nenechá ji rozplynout v náladě.
 Složený | Neptun | Severní uzel | Polokvadrát | Neurčité touhy a nevyslovené dohady o tom, kam vztah vlastně míří, ho zdržují nekonečným odkládáním, a jasně stanovený cíl tu pomůže víc než čekání na znamení.
 Složený | Neptun | Severní uzel | Seskvikvadrát | Když se společná vize nenaplní, může vztah zaskočit pocit, že každá cesta vede špatně, a dokud se neoddělí skutečnost od přání, nemá smysl dělat trvalá rozhodnutí.
 Složený | Neptun | Ascendent | Kvinkunx | Jemná, nesnadno čitelná tvář páru a jeho skutečné potřeby se k sobě nehodí, a podle situace se znovu rozhoduje, kolik z idealizovaného obrazu ukázat a kolik obyčejné skutečnosti.
 Složený | Neptun | Ascendent | Polosextil | Vnímavost k náladám okolí se do vystupování dvojice dostává pomalu a slouží jí, jen když ji spojí s jasnou řečí a neschovává se za pouhé tušení.
-Složený | Neptun | Ascendent | Polokvadrát | Nejistota, jak vztah působí na lidi a čím vlastně je, se táhne jako neustálé nepohodlí, které slábne s každou věcí řečenou bez náznaků.
-Složený | Neptun | Ascendent | Seskvikvadrát | Když se ukáže, že okolí vidí pár jinak, než si o sobě myslel, nebo že vzájemné obrazy byly jen představy, přijde silné rozčarování, a z něj vyvede přijetí skutečné podoby vztahu i lidí v něm.
-Složený | Neptun | Medium coeli | Kvinkunx | Touha, aby společné úsilí mělo hlubší smysl, a praktické nároky práce či okolí jdou každá jinudy, a pár tak stále dolaďuje, čemu dá čas a čemu jen sympatie.
+Složený | Neptun | Ascendent | Polokvadrát | Nejistota, jak vztah působí na lidi a čím vlastně je, se táhne jako stálé nepohodlí a polevuje pokaždé, když si pár něco řekne na rovinu.
+Složený | Neptun | Ascendent | Seskvikvadrát | Rozčarování přichází, když se ukáže, že okolí vidí pár jinak, než si o sobě myslel, nebo že si o sobě oba dělali iluze. Pomůže přijmout vztah i oba lidi v něm takové, jací opravdu jsou.
+Složený | Neptun | Medium coeli | Kvinkunx | Touha, aby společná práce měla hlubší smysl, a praktické nároky okolí jdou každá jinudy, a pár proto stále znovu zvažuje, čemu dát skutečné úsilí a co nechat jen přáním.
 Složený | Neptun | Medium coeli | Polosextil | Ideál, kterému by vztah chtěl ve světě sloužit, získává tvar jen s úsilím, a pomáhá, když se z něj stane konkrétní práce, umělecká nebo pomáhající.
-Složený | Neptun | Medium coeli | Polokvadrát | Nejasnost, kam společně směřovat a jak vztah zapadá mezi lidi, pár vytrvale znepokojuje, a obrys mu dá pojmenovaný cíl, ne pouhý dobrý pocit.
-Složený | Neptun | Medium coeli | Seskvikvadrát | Velké představy o tom, čeho dvojice ve světě dosáhne, se v rozhodující chvíli rozplynou a nechají po sobě rozčarování, ze kterého se vychází střízlivým plánem a ochotou začít menším krokem.
-Složený | Pluto | Chiron | Kvinkunx | Potřeba proměny a staré citlivé místo vztahu nemají společnou míru, a kolik hloubky bolavé místo snese a kdy je lepší počkat, se zjišťuje stále znovu.
+Složený | Neptun | Medium coeli | Polokvadrát | Nejasnost, kam společně směřovat a jaké místo má vztah mezi lidmi, pár dlouhodobě znepokojuje, a jistotu mu dá jasně pojmenovaný cíl, ne jen dobrý pocit.
+Složený | Neptun | Medium coeli | Seskvikvadrát | Velké představy o tom, čeho dvojice ve světě dosáhne, se v rozhodující chvíli snadno rozplynou. Z rozčarování pomůže střízlivý plán a ochota začít menším krokem.
+Složený | Pluto | Chiron | Kvinkunx | Potřeba proměny a staré citlivé místo vztahu se špatně slaďují, a kolik hloubky bolavé místo snese a kdy je lepší počkat, musí pár zjišťovat stále znovu.
 Složený | Pluto | Chiron | Polosextil | Schopnost vidět pod povrch může vztahu otevřít cestu k zahojení starých ran, ukáže se ale jen páru, který se k těžkým věcem odhodlá vracet s trpělivostí.
 Složený | Pluto | Chiron | Polokvadrát | Staré zkušenosti s tlakem nebo bezmocí ve vztahu nepřestávají hlodat a probouzejí potřebu mít vše v rukou, kterou je dobré rozpoznat dřív, než začne řídit každý rozhovor.
 Složený | Pluto | Chiron | Seskvikvadrát | Dotek na hluboké zranění umí vyvolat tvrdou obranu, ve které se zraněná strana sama stane tou, která zraňuje, a vztahu pomáhá, když se v takové chvíli nikdo nenutí k odkrývání.
 Složený | Pluto | Severní uzel | Kvinkunx | Intenzita, kterou vztah přitahuje, a směr, kterým má růst, nejdou dohromady, a pár proto pořád znovu váží, která krize ho posouvá a která ho jen vrací k témuž.
 Složený | Pluto | Severní uzel | Polosextil | Hluboká proměna se tu nabízí jako dveře k dalšímu kroku vztahu, otevřou se však jen tehdy, když dvojice opustí, co dosloužilo, z vlastní vůle a bez nátlaku.
-Složený | Pluto | Severní uzel | Polokvadrát | Opakované přetahování o vliv a stará nedůvěra vztah vyčerpávají opotřebením, a o to důležitější je mluvit o rozdílných cílech dřív, než si je strany začnou vnucovat.
-Složený | Pluto | Severní uzel | Seskvikvadrát | Snaha prosadit vlastní představu o tom, kam má vztah jít, se vyhrotí v situaci, kdy ustoupit i trvat na svém vypadá jako prohra, a cesta ven začíná, když přestane jít o vítězství.
+Složený | Pluto | Severní uzel | Polokvadrát | Opakované přetahování o vliv a stará nedůvěra vztah pomalu vyčerpávají, a o to důležitější je mluvit o rozdílných cílech dřív, než je začne jeden druhému vnucovat.
+Složený | Pluto | Severní uzel | Seskvikvadrát | Snaha prosadit vlastní představu o tom, kam má vztah jít, se snadno vyhrotí tak, že ustoupit i trvat na svém vypadá jako prohra. Cesta ven začíná, když přestane jít o vítězství.
 Složený | Pluto | Ascendent | Kvinkunx | Hluboké síly, které vztah v obou probouzí, se nevejdou do podoby, jakou pár ukazuje lidem, a dvojice proto opakovaně hledá, kolik z této intenzity pustit ven.
 Složený | Pluto | Ascendent | Polosextil | Ochota rozebírat sebe i vztah do hloubky se zvolna promítá do toho, jak pár jedná s lidmi, a mění ho k lepšímu, když z ní nedělá projekt na předělání protějšku.
-Složený | Pluto | Ascendent | Polokvadrát | Potřeba mít situaci pod kontrolou prosakuje do jednání s okolím i mezi strany samotné, a vztah se uvolní, když vliv přestane uplatňovat skrytě a řekne přímo, co chce.
+Složený | Pluto | Ascendent | Polokvadrát | Potřeba mít situaci pod kontrolou prosakuje do jednání s okolím i do vztahu samotného, a uleví se, když pár přestane působit skrytě a řekne přímo, co chce.
 Složený | Pluto | Ascendent | Seskvikvadrát | Když se nahromaděné city konečně dostanou ven, vyjdou s větší silou, než si situace žádá, a z maličkosti je rázem drama, proto stojí za to pouštět napětí průběžně.
-Složený | Pluto | Medium coeli | Kvinkunx | Ctižádost, kterou vztah v obou probouzí, a to, co dvojice potřebuje mimo práci, si nerozumějí, a jak daleko za cílem jít, se musí rozhodovat případ od případu.
+Složený | Pluto | Medium coeli | Kvinkunx | Ctižádost, kterou vztah v obou probouzí, se těžko snáší s tím, co dvojice potřebuje mimo práci, a jak daleko za cílem jít, rozhoduje pár případ od případu.
 Složený | Pluto | Medium coeli | Polosextil | Schopnost měnit věci kolem sebe se ve společných cílech páru probouzí pozvolna a k vlivu vede jen tehdy, když ji dvojice nasměruje k věci, ne k vlastní moci.
-Složený | Pluto | Medium coeli | Polokvadrát | Ctižádost páru tlačí na postavení a pověst vytrvaleji, než je zvenku vidět, a právě proto je potřeba hlídat, aby cíl neospravedlňoval bezohlednost k lidem ani mezi stranami.
-Složený | Pluto | Medium coeli | Seskvikvadrát | Střet s autoritou nebo nečekaný otřes v práci může vztah vyprovokovat k unáhleným a nevratným rozhodnutím, a vliv i pověst lépe ochrání, když se zásadní kroky dělají až po vychladnutí.
+Složený | Pluto | Medium coeli | Polokvadrát | Touha páru po vlivu a dobré pověsti je vytrvalejší, než je zvenku vidět, a proto je potřeba hlídat, aby cíl neospravedlňoval bezohlednost k lidem ani k sobě navzájem.
+Složený | Pluto | Medium coeli | Seskvikvadrát | Střet s autoritou nebo otřes v práci může pár vyprovokovat k unáhleným a nevratným rozhodnutím, a jeho pověsti prospěje, když zásadní kroky udělá až s chladnou hlavou.
 Složený | Chiron | Severní uzel | Kvinkunx | Staré citlivé místo a cesta, kterou má vztah jít, si nerozumějí, a jak prožitou bolest využít v dalším vývoji, zjišťuje dvojice v každé situaci znovu.
 Složený | Chiron | Severní uzel | Polosextil | Zkušenost s tím, co bolelo, může vztah posunout dál, samo se to ale nestane, pár ji musí vědomě využít i pro druhé.
 Složený | Chiron | Severní uzel | Polokvadrát | Bolavé místo vztah zdržuje opakovaným klopýtáním o tutéž věc, a pomůže brát tato zaváhání jako ukazatel, kterým směrem se pohnout.
@@ -345,10 +345,10 @@ Složený | Chiron | Medium coeli | Polosextil | Z prožité bolesti může pár
 Složený | Chiron | Medium coeli | Polokvadrát | Pochybnost, jestli si vztah zaslouží uznání, se hlásí při každém srovnávání s druhými a pár ji tlumí nejlépe tím, že si stanoví vlastní měřítka úspěchu.
 Složený | Chiron | Medium coeli | Seskvikvadrát | Neúspěch nebo kritika od autorit zasáhne pár silněji, než by se čekalo, a svádí buď k přehnané snaze, nebo ke vzdání. Víc pomůže v klidu posoudit, co se doopravdy stalo.
 Složený | Severní uzel | Ascendent | Kvinkunx | Způsob, jakým pár vstupuje mezi lidi, a cesta jeho vývoje spolu přímo nesouvisejí, a tak se stále zkouší, která setkání ho posunou a která patří jen ke zvyku.
-Složený | Severní uzel | Ascendent | Polosextil | Nové známosti a společná vystoupení mohou vztahu otevřít další krok, záleží ale na tom, zda si dvojice takové příležitosti sama vyhledá.
+Složený | Severní uzel | Ascendent | Polosextil | Nové známosti a společné chvíle mezi lidmi mohou vztahu otevřít další krok, záleží ale na tom, zda si dvojice takové příležitosti sama vyhledá.
 Složený | Severní uzel | Ascendent | Polokvadrát | Závislost na tom, jak vztah přijímají lidé kolem, ho vytrvale připravuje o samostatnost, a vlastní rozhodnutí bez ohlížení na okolí mu dodává pevnost.
-Složený | Severní uzel | Ascendent | Seskvikvadrát | Mezi potřebou být mezi lidmi a potřebou jít vlastní cestou se pár může zamotat do uzlu, ze kterého nepomůže ani přizpůsobení, ani útěk do samoty, a východisko přinese nový způsob, jak se ukázat.
+Složený | Severní uzel | Ascendent | Seskvikvadrát | Mezi potřebou být mezi lidmi a potřebou jít vlastní cestou se pár snadno zamotá do uzlu, ze kterého nepomůže přizpůsobení ani útěk do samoty. Východisko přinese nový způsob, jak se lidem ukázat.
 Složený | Severní uzel | Medium coeli | Kvinkunx | Veřejná role vztahu a směr jeho růstu jsou dvě oddělené věci, a co v práci či mezi lidmi přijmout a co odmítnout, se rozhoduje podle toho, kam se pár zrovna vyvíjí.
 Složený | Severní uzel | Medium coeli | Polosextil | Spolupráce a kontakty z pracovního světa mohou vztahu nenápadně pomáhat v jeho vývoji, ale jen tehdy, když je pár nebere jako samozřejmost.
 Složený | Severní uzel | Medium coeli | Polokvadrát | Pracovní nároky odvádějí pár od toho, co by chtěl společně rozvíjet, a každý další ústupek se přičítá k předchozím, dokud si nestanoví, čemu dá přednost.
-Složený | Severní uzel | Medium coeli | Seskvikvadrát | Rozhodnutí o práci nebo postavení může pár dostat do chvíle, kdy se zdá, že kariéra a vývoj vztahu jdou proti sobě, a vyjasní se to, když přestane hledat dokonalé řešení a zvolí to, které ho vede dál.
+Složený | Severní uzel | Medium coeli | Seskvikvadrát | Rozhodnutí o práci nebo postavení může pár přivést do chvíle, kdy kariéra a vývoj vztahu zdánlivě jdou proti sobě. Vyjasní se to, když přestane hledat dokonalé řešení a zvolí to, které ho vede dál.

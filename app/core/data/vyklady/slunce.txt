@@ -110,9 +110,9 @@ Slunce | Chiron | Opozice | Rána se často ukazuje ve vztazích, kde {1} nará�
 Slunce | Chiron | Kvadratura | Pocit nedostatečnosti může {1a} hnát k velkým výkonům, které {1:ho|ji} přesto neuspokojí. Když tento pocit přijme, může být pro druhé velmi {1:chápajícím průvodcem|chápající průvodkyní}.
 Slunce | Chiron | Trigon | {1} přirozeně rozumí bolesti druhých a umí pomáhat, aniž by se tím {1:vyčerpával|vyčerpávala}. Své schopnosti si často ani neuvědomuje.
 Slunce | Chiron | Sextil | Vlastní zkušenost se slabostí lze dobře využít k učení a podpoře druhých, když se {1} odhodlá o ní mluvit. Bez toho nadání snadno zůstane nerozvinuté.
-Slunce | Chiron | Kvinkunx | Stará nejistota ohledně vlastní hodnoty {1a} nenechá odpočinout a žene {1:ho|ji} dávat druhým víc, než {1:mu|jí} síly stačí, proto se učí pečovat i o sebe.
-Slunce | Chiron | Polosextil | Vlastní zkušenost s pocitem nedostatečnosti {1d} tiše pomáhá rozumět druhým a hledat pro ně i pro sebe nenápadné cesty k úlevě.
-Slunce | Chiron | Polokvadrát | Pocit, že to, čím {1} je, nikdo neocení, {1:ho|ji} občas popudí a nutí dokazovat vlastní hodnotu víc, než je potřeba.
+Slunce | Chiron | Kvinkunx | Nejistota, zda za něco stojí, {1a} nenechá odpočinout a žene {1:ho|ji} dávat druhým víc, než {1:mu|jí} stačí síly, a úkolem je naučit se pečovat i o sebe.
+Slunce | Chiron | Polosextil | Vlastní zkušenost s pocitem nedostatečnosti pomáhá {1d} rozumět druhým a hledat, co uleví jim i {1:jemu samému|jí samé}.
+Slunce | Chiron | Polokvadrát | Když má {1} pocit, že {1:ho|ji} nikdo neocení {1:takového, jaký je|takovou, jaká je}, snadno se rozčílí a dokazuje vlastní hodnotu víc, než je potřeba.
 Slunce | Chiron | Seskvikvadrát | Stálý neklid kolem staré rány vede {1a} k tomu, aby ji {1:vyjádřil|vyjádřila} po svém, třeba i tvořivě.
 
 Slunce | Severní uzel | Konjunkce | {1} se {1:narodil|narodila} v období zatmění a vlastní osobnost se shoduje se směrem, kterým má růst. Životní cesta bývá výrazná a vyžaduje odvahu vystoupit do popředí. Pozor na přílišnou jistotu, protože to, co bere jako samozřejmé, {1:mu|jí} může zakrývat slepá místa.

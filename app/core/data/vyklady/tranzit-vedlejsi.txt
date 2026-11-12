@@ -1,60 +1,60 @@
 # Tranzity: menší aspekty (kvinkunx, polosextil, polokvadrát, seskvikvadrát).
 Tranzit | Slunce | Slunce | Kvinkunx | Asi pět měsíců před narozeninami nebo po nich se osobní cíle nehodí k nárokům práce nebo okolí a {1} musí změnit postup, ne cíl.
-Tranzit | Slunce | Slunce | Polosextil | Asi měsíc před narozeninami nebo po nich {1} cítí, že nový záměr se zatím nehodí k všednímu dni, a skutečností se stane jen vlastním úsilím.
-Tranzit | Slunce | Slunce | Polokvadrát | Šest týdnů od narozenin se ozve vnitřní netrpělivost, plán začatý kolem narozenin se zadrhává a {1} musí rozhodnout, zda trvat na svém, nebo změnit zvyk.
+Tranzit | Slunce | Slunce | Polosextil | Asi měsíc před narozeninami nebo po nich {1} cítí, že nový záměr do všedních dnů zatím nezapadá, a aby se uskutečnil, musí pro něj {1:sám|sama} něco udělat.
+Tranzit | Slunce | Slunce | Polokvadrát | Šest týdnů před narozeninami nebo po nich se ozve netrpělivost, rozdělaná věc se zadrhává a {1} musí rozhodnout, zda trvat na svém, nebo změnit zvyk.
 Tranzit | Slunce | Slunce | Seskvikvadrát | Asi čtyři a půl měsíce od narozenin vyvolá střet s druhými prudší reakci, než si věc zaslouží, a sebevědomí se obhájí spíš klidem než silou.
 Tranzit | Slunce | Měsíc | Kvinkunx | Pracovní povinnosti a domácí potřeby si tento den nerozumějí, {1} neustále přelaďuje plán a blízkým prospěje vědět, kolik toho zvládne.
-Tranzit | Slunce | Měsíc | Polosextil | Vůle a nálada stojí vedle sebe, ale nemluví stejnou řečí, a když {1} věnuje chvíli tomu, co cítí, ujasní si i to, co chce.
+Tranzit | Slunce | Měsíc | Polosextil | Vůle a nálada dnes nemluví stejnou řečí, a když {1} věnuje chvíli tomu, co cítí, ujasní si i to, co chce.
 Tranzit | Slunce | Měsíc | Polokvadrát | Potlačené napětí z domova nebo z práce dnes tlačí na povrch a {1} jedná ukvapeně, pokud si nepřizná, co {1:ho|ji} vlastně trápí.
-Tranzit | Slunce | Měsíc | Seskvikvadrát | Zásah druhých do soukromí nebo rodinná poznámka vyvolá prudší reakci, než je třeba, a den chce pevné, ale klidné hranice.
+Tranzit | Slunce | Měsíc | Seskvikvadrát | Zásah druhých do soukromí nebo rodinná poznámka vyvolá prudší reakci, než je třeba, a vyplatí se držet hranice pevně, ale klidně.
 Tranzit | Slunce | Merkur | Kvinkunx | Co {1} chce prosadit a jak o tom mluví, se dnes nekryje, a slova je třeba průběžně upravovat podle toho, jak je druzí chápou.
-Tranzit | Slunce | Merkur | Polosextil | Den zve dát myšlenkám pevnější tvar, ale nápad zůstane jen v hlavě, pokud si {1} nesedne a nezapíše ho.
+Tranzit | Slunce | Merkur | Polosextil | Dnes se hodí dát myšlenkám pevnější tvar, jenže nápad zůstane jen v hlavě, pokud si {1} nesedne a nezapíše ho.
 Tranzit | Slunce | Merkur | Polokvadrát | Hlava je přeplněná a netrpělivost tlačí k rychlé odpovědi, ale důležitou zprávu se vyplatí ještě jednou přečíst, než odejde.
 Tranzit | Slunce | Merkur | Seskvikvadrát | V rozhovoru se ukáže, jak pevné jsou argumenty {1g}, a dotčená pýcha by z nedorozumění snadno udělala hádku.
 Tranzit | Slunce | Venuše | Kvinkunx | Touha po pohodlí a potěšení se nehodí k tomu, co den žádá, a {1} hledá, kolik si dopřát, aby {1:nezanedbal|nezanedbala} povinnosti.
-Tranzit | Slunce | Venuše | Polosextil | Den nabízí příležitost ocenit {1:sám|sama} sebe a udělat si radost, jen ji {1} musí vědomě využít, jinak zapadne mezi povinnostmi.
+Tranzit | Slunce | Venuše | Polosextil | {1} má dnes příležitost ocenit {1:sám|sama} sebe a udělat si radost, jen ji musí vědomě využít, jinak zapadne mezi povinnostmi.
 Tranzit | Slunce | Venuše | Polokvadrát | Chuť na pohodlí a příjemné věci brzdí pracovní tempo a {1} se snadno vyhne potřebnému rozhovoru jen proto, aby zůstal klid.
 Tranzit | Slunce | Venuše | Seskvikvadrát | Ve vztazích se ozve pocit, že si {1g} nikdo neváží, a ublížená reakce by situaci spíš zhoršila; lepší je si o uznání klidně říct.
-Tranzit | Slunce | Mars | Kvinkunx | Síla a chuť jednat nemají dnes kam jít, plán narazí na okolnosti a {1} volí mezi tlačením silou a změnou postupu.
-Tranzit | Slunce | Mars | Polosextil | Energie je po ruce, ale chce cíl, a když ji {1} vloží do pohybu nebo do odložené práce, nepřejde v netrpělivost.
+Tranzit | Slunce | Mars | Kvinkunx | Chuť jednat dnes naráží na okolnosti, které plánu nepřejí, a {1} se rozhoduje, zda dál tlačit silou, nebo zkusit jiný postup.
+Tranzit | Slunce | Mars | Polosextil | Sil je dnes dost, jen potřebují cíl, a když je {1} vloží do pohybu nebo do odložené práce, nezmění se v netrpělivost.
 Tranzit | Slunce | Mars | Polokvadrát | Podrážděnost roste z maličkostí a vlastní tvrdohlavost vyvolá odpor tam, kde by stačilo ustoupit o krok, a vyplatí se zeptat, o co ve sporu jde.
 Tranzit | Slunce | Mars | Seskvikvadrát | Něčí povýšené chování probudí v {1l} bojovnost a den je zkouškou, zda dokáže hájit své místo bez zbytečné prudkosti.
 Tranzit | Slunce | Jupiter | Kvinkunx | Velké plány se nehodí k tomu, co je teď skutečně možné, a {1} musí ubrat z očekávání, aby z nich něco zůstalo.
-Tranzit | Slunce | Jupiter | Polosextil | Den skrývá příležitost k růstu, třeba nabídku nebo dobrou radu, ale uplatní se jen tehdy, když za ní {1} {1:sám|sama} vykročí.
+Tranzit | Slunce | Jupiter | Polosextil | Den může přinést nabídku nebo dobrou radu, jenže {1} z ní bude mít užitek, jen když se o to {1:sám|sama} přičiní.
 Tranzit | Slunce | Jupiter | Polokvadrát | {1} dnes snese jen málo poučování a {1:sám|sama} přitom snadno káže ostatním, takže při řeči o vlastním přesvědčení se vyplatí hlídat tón.
-Tranzit | Slunce | Jupiter | Seskvikvadrát | Přehnaná sebejistota v jednání s druhými vede k velkorysému slibu nebo výdaji, který se později těžko vrací, a s podpisem je moudré počkat do zítřka.
+Tranzit | Slunce | Jupiter | Seskvikvadrát | Přehnaná sebejistota v jednání s druhými svádí k velkorysému slibu nebo výdaji, který se pak těžko bere zpět, a s podpisem je lepší počkat do zítřka.
 Tranzit | Slunce | Saturn | Kvinkunx | Povinnosti vůči druhým a vlastní potřeby se dnes nedají sladit jedním rozhodnutím a {1} hledá, kolik odpovědnosti opravdu musí unést.
-Tranzit | Slunce | Saturn | Polosextil | Den chce kus soustředěné práce, a když se {1} pustí do nepříjemného úkolu, získá pocit pevné půdy pod nohama.
-Tranzit | Slunce | Saturn | Polokvadrát | Vnitřní kritik se ozývá při každém kroku a brzdí, proti němu stojí připomínka toho, co už {1} {1:zvládl|zvládla}.
+Tranzit | Slunce | Saturn | Polosextil | K soustředěné práci je dnes dobrá chvíle, a když se {1} pustí i do nepříjemného úkolu, získá pocit pevné půdy pod nohama.
+Tranzit | Slunce | Saturn | Polokvadrát | Vnitřní hlas, který kritizuje každý krok, dnes brzdí, a pomůže si připomenout, co už {1} {1:zvládl|zvládla}.
 Tranzit | Slunce | Saturn | Seskvikvadrát | Odmítnutí nebo přísné slovo autority zasáhne hlouběji, než by mělo, a místo ostré odpovědi pomůže být k sobě {1:shovívavý|shovívavá}.
 Tranzit | Slunce | Uran | Kvinkunx | Neplánovaná změna rozvrhu nutí den přeskládat a {1} se přizpůsobuje, i když by nejraději {1:šel|šla} vlastní cestou.
-Tranzit | Slunce | Uran | Polosextil | Pocit, že {1} nikam úplně nezapadá, je dnes výzvou ocenit, čím se liší, a odvážit se to ukázat.
-Tranzit | Slunce | Uran | Polokvadrát | Rutina dnes dusí a vnitřní neklid se snadno vybije podrážděnou reakcí na pravidla, a lepší odtok mu dá nový nápad nebo neobvyklý postup.
+Tranzit | Slunce | Uran | Polosextil | {1} má dnes pocit, že nikam úplně nezapadá, a právě teď stojí za to ocenit, čím se liší, a odvážit se to ukázat.
+Tranzit | Slunce | Uran | Polokvadrát | Rutina dnes dusí a neklid se snadno vybije podrážděnou reakcí na pravidla, lepším ventilem je nový nápad nebo neobvyklý postup.
 Tranzit | Slunce | Uran | Seskvikvadrát | Něčí nevypočitatelnost nebo náhlá změna plánu vyvolá prudkou reakci a pomůže nechat si chvíli na rozmyšlenou, než {1} odpoví.
 Tranzit | Slunce | Neptun | Kvinkunx | Citlivost na okolí je vysoká a síly se rychle vyčerpají, proto se vyplatí průběžně ubírat z plánu a dopřát si klid.
-Tranzit | Slunce | Neptun | Polosextil | Den otevírá tichou vnímavost pro druhé nebo pro umění, ale bez vědomé snahy se rozplyne ve snění.
-Tranzit | Slunce | Neptun | Polokvadrát | Vůle se rozmělňuje a láká vyhnout se něčemu nepříjemnému, a právě proto stojí za to aspoň jednu věc jasně dotáhnout do konce.
+Tranzit | Slunce | Neptun | Polosextil | {1} je dnes vnímavější k druhým i k umění, ale bez vědomé snahy se ta citlivost snadno rozplyne ve snění.
+Tranzit | Slunce | Neptun | Polokvadrát | Vůle povoluje a {1a} láká vyhnout se všemu nepříjemnému, právě proto stojí za to dotáhnout aspoň jednu věc do konce.
 Tranzit | Slunce | Neptun | Seskvikvadrát | Výtka, že je {1} {1:nepraktický|nepraktická} nebo {1:roztěkaný|roztěkaná}, zasáhne citlivé místo a lepší je nebrat ji jako soud nad celou osobou.
 Tranzit | Slunce | Pluto | Kvinkunx | Tlak okolností nutí změnit něco, co už nefunguje, a {1} se učí přijmout, že některé věci neovlivní.
-Tranzit | Slunce | Pluto | Polosextil | V pozadí dne leží skrytá síla a {1} ji využije, když se pustí do problému, kterému se dlouho vyhýbá.
-Tranzit | Slunce | Pluto | Polokvadrát | Pocit, že na {1l} nikomu nezáleží, se snadno změní v urputnou snahu mít vše pod kontrolou, a úkolem je vrátit si vlastní hodnotu bez boje.
+Tranzit | Slunce | Pluto | Polosextil | {1} má dnes víc vnitřní síly, než je vidět, a nejlépe ji využije, když se konečně pustí do problému, kterému se dlouho vyhýbá.
+Tranzit | Slunce | Pluto | Polokvadrát | Pocit, že na {1l} nikomu nezáleží, se snadno změní v urputnou snahu mít všechno pod kontrolou, a úkolem je cítit vlastní cenu i bez boje o moc.
 Tranzit | Slunce | Pluto | Seskvikvadrát | Střet s někým, kdo chce mít navrch, se vyhrotí rychleji, než {1} čeká, a je moudré nepřijmout pravidla mocenské hry.
 Tranzit | Slunce | Chiron | Kvinkunx | Snaha prosadit se dnes zavadí o staré citlivé místo a {1} hledá, jak jít za svým a přitom k sobě zůstat {1:šetrný|šetrná}.
-Tranzit | Slunce | Chiron | Polosextil | Den dává šanci podívat se na starou bolest s větším pochopením, pokud se {1} nevyhne otázce, proč {1:ho|ji} stále bolí.
+Tranzit | Slunce | Chiron | Polosextil | Den dává šanci podívat se na staré zranění s větším pochopením, pokud se {1} nevyhne otázce, proč {1:ho|ji} to pořád bolí.
 Tranzit | Slunce | Chiron | Polokvadrát | Nejistota ohledně vlastní hodnoty se zvedá zevnitř a láká stáhnout se do role {1:toho|té}, kdo jen pomáhá vyniknout jiným.
 Tranzit | Slunce | Chiron | Seskvikvadrát | Cizí úspěch nebo poznámka druhých se dotkne staré rány a závist či obrana by den zbytečně ztížily, úlevu přinese pojmenovat, co se v {1l} ozvalo.
 Tranzit | Slunce | Severní uzel | Kvinkunx | Cesta k důležitému cíli se dnes zdá neschůdná a {1} musí upravit postup, ne opustit směr, protože i malý krok se počítá.
-Tranzit | Slunce | Severní uzel | Polosextil | Den nenápadně ukazuje cíl příbuzný tomu, o který {1} usiluje, a stojí za to si ho všimnout a udělat k němu první krok.
-Tranzit | Slunce | Severní uzel | Polokvadrát | Ozve se pochybnost, zda se {1} někdy dostane tam, kam chce, a staré jistoty lákají zpět, sílu však vrací připomenout si, na čem {1:mu|jí} záleží.
+Tranzit | Slunce | Severní uzel | Polosextil | Dnes se může nenápadně ukázat cesta blízká tomu, o co {1} dlouhodobě usiluje, a stojí za to si jí všimnout a udělat první krok.
+Tranzit | Slunce | Severní uzel | Polokvadrát | Ozve se pochybnost, jestli se {1} někdy dostane tam, kam chce, a staré jistoty lákají zpátky. Sílu najde, když si připomene, na čem {1:mu|jí} záleží.
 Tranzit | Slunce | Severní uzel | Seskvikvadrát | Okolí jako by stálo proti tomu, kam {1} míří, a netrpělivost svádí k závěru, že nic nemá smysl, přitom vytrvalost je teď cennější než rychlost.
 Tranzit | Slunce | Ascendent | Kvinkunx | Způsob, jakým {1} působí, se nehodí k tomu, co čekají druzí, a den chce upravit vystupování podle situace.
-Tranzit | Slunce | Ascendent | Polosextil | Chuť ukázat se a získat uznání je dnes přítomná, jen se musí {1} odhodlat vystoupit z ústraní.
+Tranzit | Slunce | Ascendent | Polosextil | Dnes je chuť ukázat se a získat uznání silnější, jen se {1} musí odhodlat vystoupit z ústraní.
 Tranzit | Slunce | Ascendent | Polokvadrát | Vlastní přání tlačí do popředí a {1} snadno působí tvrdohlavě, aniž by to {1:zamýšlel|zamýšlela}, proto stojí za to sledovat, jak reagují druzí.
 Tranzit | Slunce | Ascendent | Seskvikvadrát | Přetahování o to, kdo bude mít hlavní slovo, se v jednání s druhými rychle vyostří a dohodu usnadní nechat i ostatním prostor.
 Tranzit | Slunce | Medium coeli | Kvinkunx | Pracovní cíle a osobní život se dnes míjejí a {1} musí přeskládat priority, aby ani jedno nepřišlo zkrátka.
 Tranzit | Slunce | Medium coeli | Polosextil | Den skrývá příležitost posunout práci dál, pokud {1} udělá konkrétní krok místo pouhého přemýšlení o kariéře.
-Tranzit | Slunce | Medium coeli | Polokvadrát | Netrpělivost s vlastním postupem v práci roste a {1} snadno přehlíží, co chtějí ostatní, takže je lepší své cíle vysvětlit, než je prosadit.
-Tranzit | Slunce | Medium coeli | Seskvikvadrát | Střet s nadřízeným nebo s pracovním očekáváním vyvolá silnou reakci a vyplatí se oddělit vlastní ctižádost od pocitu ohrožení.
+Tranzit | Slunce | Medium coeli | Polokvadrát | Chuť rychle se v práci posunout roste a {1} snadno přehlédne, co chtějí ostatní, proto je lepší své cíle vysvětlit, než je prosazovat silou.
+Tranzit | Slunce | Medium coeli | Seskvikvadrát | Spor s nadřízeným nebo nárok v práci vyvolá silnější reakci, než je nutné, a pomůže si ujasnit, jestli jde opravdu o věc, nebo jen o dotčenou ctižádost.
 Tranzit | Merkur | Slunce | Kvinkunx | Co {1} o sobě říká a jak {1:ho|ji} vidí druzí, se v těchto dnech nekryje, a vlastní obraz chce průběžně opravovat podle ohlasu okolí.
 Tranzit | Merkur | Slunce | Polosextil | Dny přejí zamyšlení nad vlastním směrem, ale postřeh zůstane nevyužitý, pokud ho {1} nepřevede do rozhovoru nebo zápisu.
 Tranzit | Merkur | Slunce | Polokvadrát | V hlavě se točí hlavně vlastní zájmy a {1} snadno mluví víc o sobě, než situace snese, takže pomůže nejdřív se zeptat druhých.
@@ -71,8 +71,8 @@ Tranzit | Merkur | Venuše | Kvinkunx | Co {1} chce a co si myslí, že by chtí
 Tranzit | Merkur | Venuše | Polosextil | Je tu příležitost říct blízkému něco hezkého nebo vyjádřit, co se {1d} líbí, stačí najít odvahu to vyslovit.
 Tranzit | Merkur | Venuše | Polokvadrát | Rozhovor s blízkou osobou odhalí rozdílný vkus nebo očekávání a {1} by to kvůli klidu snadno {1:zamlčel|zamlčela}, upřímnost však přinese víc.
 Tranzit | Merkur | Venuše | Seskvikvadrát | Snaha všem vyhovět vede k tomu, že {1} slíbí víc, než chce, a v rozhovoru o penězích nebo citech je lepší říct jasně ne.
-Tranzit | Merkur | Mars | Kvinkunx | Myšlenky pospíchají jinam než síly a práce se drolí na mnoho rozdělaných věcí, a nejvíc přinese vybrat jednu a tu dokončit.
-Tranzit | Merkur | Mars | Polosextil | Dny podporují hájit vlastní záměr slovem, pokud {1} vloží úsilí do přípravy a nespoléhá jen na pohotovost.
+Tranzit | Merkur | Mars | Kvinkunx | Myšlenky utíkají jinam, než kam {1} právě vkládá síly, a práce se drolí na mnoho rozdělaných věcí. Nejvíc přinese vybrat jednu a dokončit ji.
+Tranzit | Merkur | Mars | Polosextil | V těchto dnech jde dobře obhájit vlastní záměr, pokud {1} vloží úsilí do přípravy a nespoléhá jen na pohotovost.
 Tranzit | Merkur | Mars | Polokvadrát | Vnitřní podrážděnost roste a každá připomínka zní jako výzva k boji, a úkolem je všimnout si, kdy se hněv hromadí, a nevybíjet ho na nejbližších.
 Tranzit | Merkur | Mars | Seskvikvadrát | V debatě snadno padne slovo, které se těžko bere zpět, a odpověď je lepší nechat na chvíli, kdy {1} pochopí, co {1:ho|ji} tolik zlobí.
 Tranzit | Merkur | Jupiter | Kvinkunx | Velký plán a skutečné podrobnosti do sebe nezapadají a {1} musí přepočítat, co se opravdu vejde do času i rozpočtu.
@@ -88,22 +88,22 @@ Tranzit | Merkur | Uran | Polosextil | Objeví se nápad, jak udělat něco jina
 Tranzit | Merkur | Uran | Polokvadrát | Nervy jsou napjaté a nuda přichází rychle, takže {1} snadno řekne něco vzdorovitého jen proto, aby si {1:ulevil|ulevila}.
 Tranzit | Merkur | Uran | Seskvikvadrát | Spor o pravidla nebo o volnost rozhodování se náhle vyostří a {1} odpoví ostřeji, než {1:chtěl|chtěla}, užitečné je pak poznat, co doopravdy potřebuje změnit.
 Tranzit | Merkur | Neptun | Kvinkunx | Intuice a fakta si v těchto dnech odporují a {1} musí obojí znovu ověřit, než se rozhodne.
-Tranzit | Merkur | Neptun | Polosextil | Představivost a vnímavost pro nevyslovené sílí, a když jí {1} dá tvar v psaní, hudbě nebo fotografii, nezůstane jen u snění.
+Tranzit | Merkur | Neptun | Polosextil | Představivost a vnímavost pro nevyslovené sílí, a když jim {1} dá podobu v psaní, hudbě nebo fotografii, nezůstane jen u snění.
 Tranzit | Merkur | Neptun | Polokvadrát | Myšlenky se rozplývají a sdělení se snadno ztratí cestou, proto je dobré formulovat přesně a nepředpokládat, že druhý pochopil.
 Tranzit | Merkur | Neptun | Seskvikvadrát | Nejasná domluva s druhými vede k nedorozumění a pak ke zklamání, takže je moudré nic neidealizovat a důležité si nechat potvrdit písemně.
 Tranzit | Merkur | Pluto | Kvinkunx | Vtíravá myšlenka se plete do běžných povinností a {1} musí rozhodnout, kolik pozornosti jí opravdu dá.
 Tranzit | Merkur | Pluto | Polosextil | Dny lákají jít pod povrch a pochopit, proč {1} o něčem přemýšlí právě takto, jen to chce trpělivé hledání.
 Tranzit | Merkur | Pluto | Polokvadrát | Ozve se nepříjemná myšlenka, třeba žárlivost nebo pohrdání, a {1} ji nemusí poslouchat, stačí si jí všimnout a pojmenovat ji.
 Tranzit | Merkur | Pluto | Seskvikvadrát | Rozhovor se snadno změní v přetlačování a {1} sklouzne k nátlaku nebo vyptávání, lepší je nechat druhého domluvit a nehledat za každým slovem skrytý úmysl.
-Tranzit | Merkur | Chiron | Kvinkunx | Slova a staré zranění se v těchto dnech míjejí a {1} hledá, jak mluvit o citlivé věci, aby nikomu {1:neublížil|neublížila}.
-Tranzit | Merkur | Chiron | Polosextil | Nabízí se šance pojmenovat starou nejistotu ohledně vlastního rozumu nebo vyjadřování, pokud ji {1} vezme vážně.
+Tranzit | Merkur | Chiron | Kvinkunx | O staré bolesti se v těchto dnech těžko hledají slova a {1} zkouší, jak mluvit o citlivé věci, aby nikomu {1:neublížil|neublížila}.
+Tranzit | Merkur | Chiron | Polosextil | V těchto dnech jde snáz pojmenovat starou pochybnost o tom, jak {1} myslí nebo mluví, pokud ji vezme vážně a neodbude ji.
 Tranzit | Merkur | Chiron | Polokvadrát | Ostrý postřeh se snadno změní v uštěpačnou poznámku, která zraní druhé i {1a} {1:samotného|samotnou}, a pomáhá vážit, co říct nahlas.
 Tranzit | Merkur | Chiron | Seskvikvadrát | Slovo druhého, které zasáhne bolavé místo, vyvolá nečekaně silnou reakci, a dny učí neodpovídat stejnou zbraní.
 Tranzit | Merkur | Severní uzel | Kvinkunx | Informace o tom, jak se přiblížit důležitému cíli, přichází v nečekané podobě a {1} musí upravit plán, aby ji {1:dokázal|dokázala} využít.
 Tranzit | Merkur | Severní uzel | Polosextil | Náhodná poznámka nebo zpráva připomene dávné přání a {1} se k němu přiblíží, když rychle zjistí víc.
 Tranzit | Merkur | Severní uzel | Polokvadrát | Myšlenky se točí kolem starých výmluv, proč něco nejde, a stojí za to zachytit, co z nich je jen zvyk.
 Tranzit | Merkur | Severní uzel | Seskvikvadrát | Názor druhých zpochybní, kam se {1} chce vydat, a místo obhajoby se vyplatí ujasnit si vlastní důvody.
-Tranzit | Merkur | Ascendent | Kvinkunx | To, jak {1} mluví, a jak to druzí přijímají, si nerozumějí, a dny chtějí přizpůsobit tón posluchači.
+Tranzit | Merkur | Ascendent | Kvinkunx | To, jak {1} v těchto dnech mluví, druzí přijímají jinak, než {1:čekal|čekala}, a vyplatí se přizpůsobit tón tomu, kdo poslouchá.
 Tranzit | Merkur | Ascendent | Polosextil | Dny přejí novým kontaktům, ale ty vzniknou jen tehdy, když se {1} ozve první.
 Tranzit | Merkur | Ascendent | Polokvadrát | Hlava jede rychle a {1} skáče druhým do řeči, aniž by si toho {1:všiml|všimla}, proto je dobré zpomalit a naslouchat.
 Tranzit | Merkur | Ascendent | Seskvikvadrát | Rozhovor s partnerem nebo spolupracovníkem narazí na rozdílný výklad téže věci a je lepší ujasnit si, co kdo slíbil, než se dohadovat.
@@ -117,15 +117,15 @@ Tranzit | Venuše | Slunce | Polokvadrát | Pohodlnost brzdí a {1} odkládá ú
 Tranzit | Venuše | Slunce | Seskvikvadrát | Touha po obdivu vede k přehnaným výdajům nebo k ústupkům kvůli klidu, a dny učí dopřát si radost s mírou.
 Tranzit | Venuše | Měsíc | Kvinkunx | Potřeba něhy a péče o domov se nehodí k tomu, co {1} zrovna musí zvládnout, a pomáhá najít pro blízké aspoň krátkou chvíli.
 Tranzit | Venuše | Měsíc | Polosextil | City měknou a nabízí se příležitost usmířit se s někým blízkým, pokud {1} udělá první vstřícný krok.
-Tranzit | Venuše | Měsíc | Polokvadrát | Touha po blízkosti vede k tomu, že {1} chce od druhého víc pozornosti, než může dát, a pomáhá postarat se o pohodu i {1:sám|sama} sobě.
+Tranzit | Venuše | Měsíc | Polokvadrát | Touha po blízkosti sílí a {1} snadno zahrne druhého péčí víc, než je mu milé, takže pomáhá nechat mu volnost a o vlastní pohodu se postarat {1:sám|sama}.
 Tranzit | Venuše | Měsíc | Seskvikvadrát | Rodinná nálada je citlivá a poznámka o domácnosti se dotkne víc, než má, takže je dobré nejdřív pochopit, co druhý potřebuje.
 Tranzit | Venuše | Merkur | Kvinkunx | Lehký tón a vážné téma si v těchto dnech nerozumějí a {1} musí odhadnout, kdy stačí vtip a kdy je třeba mluvit napřímo.
-Tranzit | Venuše | Merkur | Polosextil | Nabízí se šance najít pro nelehkou věc vlídná slova, ale rozhovor je třeba začít, sám nepřijde.
-Tranzit | Venuše | Merkur | Polokvadrát | Pozornost, o kterou {1} stojí, dostává někdo jiný, a místo hledání urážky je lepší připomenout si vlastní hodnotu.
+Tranzit | Venuše | Merkur | Polosextil | Pro nelehkou věc se teď dají najít vlídná slova, jen rozhovor musí {1} začít {1:sám|sama}.
+Tranzit | Venuše | Merkur | Polokvadrát | Kvůli pohodě by {1} nejraději {1:obešel|obešla} nepříjemné téma, jenže co se teď odloží, vrátí se později, a proto pomůže říct to vlídně hned.
 Tranzit | Venuše | Merkur | Seskvikvadrát | Milé slovo snadno zakryje nesouhlas a {1} pak ustoupí v něčem, na čem {1:mu|jí} záleží, proto pomáhá říct svůj názor laskavě, ale celý.
 Tranzit | Venuše | Venuše | Kvinkunx | Co {1d} přináší radost a co od {1:něj|ní} čekají druzí, se rozchází, a vztah potřebuje víc místa pro vlastní vkus.
 Tranzit | Venuše | Venuše | Polosextil | Dny dávají příležitost obnovit vztah k tomu, co je krásné a cenné, pokud si {1} najde čas a nenechá ho zabrat povinnostmi.
-Tranzit | Venuše | Venuše | Polokvadrát | Ozve se pochybnost o vlastní přitažlivosti a {1} hledá potvrzení u druhých, i když by pomohlo spíš ocenit se {1:sám|sama}.
+Tranzit | Venuše | Venuše | Polokvadrát | Ozve se pochybnost o vlastní přitažlivosti a {1} hledá potvrzení u druhých, i když by pomohlo spíš ocenit {1:sám|sama} sebe.
 Tranzit | Venuše | Venuše | Seskvikvadrát | Ve vztahu se ukáže, kde {1} ustupuje víc, než chce, a nespokojenost vyjde ven prudčeji, než si věc žádá, proto je dobré mluvit včas.
 Tranzit | Venuše | Mars | Kvinkunx | Přitažlivost a vlastní potřeby se v těchto dnech nekryjí a {1} hledá, jak dát najevo zájem, aniž by se {1:vzdal|vzdala} sebe.
 Tranzit | Venuše | Mars | Polosextil | Probouzí se chuť na blízkost nebo tvůrčí práci, ale z touhy vznikne něco jen tehdy, když ji {1} vloží do činu.
@@ -133,30 +133,30 @@ Tranzit | Venuše | Mars | Polokvadrát | Nenaplněná touha se mění v podrá�
 Tranzit | Venuše | Mars | Seskvikvadrát | Soupeření v lásce nebo kvůli penězům se rychle vyostří a stojí za to rozlišit, co je skutečné přání a co jen chuť vyhrát.
 Tranzit | Venuše | Jupiter | Kvinkunx | Chuť na nové zážitky a povinnosti si nerozumějí a {1} musí rozhodnout, kolik času a peněz potěšení opravdu věnuje.
 Tranzit | Venuše | Jupiter | Polosextil | Lákavá nabídka nebo setkání může rozšířit obzor, pokud ji {1} vezme vážně a ozve se.
-Tranzit | Venuše | Jupiter | Polokvadrát | Nespokojenost s všedností žene k velkým gestům a {1} snadno přehání štědrost, i když nikdo nečeká tolik.
+Tranzit | Venuše | Jupiter | Polokvadrát | Nespokojenost se všedností žene k velkým gestům a {1} to snadno přežene se štědrostí, i když nikdo tolik nečeká.
 Tranzit | Venuše | Jupiter | Seskvikvadrát | Ve společnosti se snadno slíbí víc, než se dá splnit, a přehnaná velkorysost se obrátí proti {1d}, proto je moudré počkat den.
 Tranzit | Venuše | Saturn | Kvinkunx | Povinnosti a potřeba blízkosti se v těchto dnech míjejí a {1} hledá, kolik času dát práci a kolik lidem, na kterých {1:mu|jí} záleží.
 Tranzit | Venuše | Saturn | Polosextil | Dny dávají příležitost upevnit vztah nebo finance skutkem, ale chce to vytrvalost, ne jen dobrý úmysl.
 Tranzit | Venuše | Saturn | Polokvadrát | Ve vztazích se ozve chlad a nejistota, zda {1} dostává tolik, kolik dává, a poctivá bilance teď přinese víc než uražené mlčení.
 Tranzit | Venuše | Saturn | Seskvikvadrát | Zdrženlivost druhých se snadno vyloží jako odmítnutí a {1} se stáhne dřív, než se věci vyjasní, takže pomáhá zeptat se přímo.
-Tranzit | Venuše | Uran | Kvinkunx | Touha po něčem novém se nehodí k tomu, co {1} už má, a dny chtějí najít místo pro změnu, aniž by se bourala celá stavba.
+Tranzit | Venuše | Uran | Kvinkunx | Touha po něčem novém se nehodí k tomu, co {1} už má, a vyplatí se najít pro změnu místo, aniž by se bourala celá stavba.
 Tranzit | Venuše | Uran | Polosextil | Osvěžení přichází v podobě nové známosti nebo neobvyklého zážitku, jen je třeba vyjít ze zaběhnutého rozvrhu.
 Tranzit | Venuše | Uran | Polokvadrát | Nuda ve vztahu vyvolá chuť po vzrušení a {1} snadno vyprovokuje spor jen proto, aby se něco dělo.
 Tranzit | Venuše | Uran | Seskvikvadrát | Náhlá chuť utéct od zavedeného nebo koupit si něco neplánovaného přijde prudce, a rozhodnutí je moudré nechat do rána.
 Tranzit | Venuše | Neptun | Kvinkunx | Romantická představa a skutečný stav vztahu se v těchto dnech nekryjí a {1} musí obraz průběžně opravovat podle toho, co opravdu vidí.
-Tranzit | Venuše | Neptun | Polosextil | Sílí citlivost pro hudbu, umění a jemné nálady, ale inspirace se uplatní jen tehdy, když jí {1} dá čas.
-Tranzit | Venuše | Neptun | Polokvadrát | Snění o ideální lásce odvádí pozornost od toho, co je potřeba udělat, a k všednímu dni pomůže vrátit se jednou konkrétní věcí.
+Tranzit | Venuše | Neptun | Polosextil | Sílí vnímavost k hudbě, umění a jemným náladám, ale inspirace se uplatní jen tehdy, když jí {1} dá čas.
+Tranzit | Venuše | Neptun | Polokvadrát | Snění o ideální lásce odvádí pozornost od toho, co je potřeba udělat, a zpátky do všedního dne pomůže jedna konkrétní věc, kterou {1} dotáhne do konce.
 Tranzit | Venuše | Neptun | Seskvikvadrát | Přehnaná důvěra nebo soucit vedou k ústupku, který druhý ani nežádal, a {1d} prospěje dávat jen tolik, kolik unese.
 Tranzit | Venuše | Pluto | Kvinkunx | Silná přitažlivost a běžný život se nedají snadno sladit a {1} musí rozhodnout, kolik moci nad sebou citům dovolí.
-Tranzit | Venuše | Pluto | Polosextil | City se prohlubují a nabízí se šance pochopit, co {1} ve vztahu doopravdy potřebuje, pokud se nevyhne nepříjemné otázce.
+Tranzit | Venuše | Pluto | Polosextil | City se prohlubují a {1} může pochopit, co ve vztahu doopravdy potřebuje, pokud se nevyhne nepříjemné otázce.
 Tranzit | Venuše | Pluto | Polokvadrát | Přitažlivost se v těchto dnech mísí se žárlivostí nebo s chutí mít druhého jen pro sebe, a když si {1} takové hnutí přizná, nemusí podle něj jednat.
 Tranzit | Venuše | Pluto | Seskvikvadrát | Ve vztahu nebo kolem společných peněz se rozhoří přetahování o vliv a {1} nejvíc získá, když nepřistoupí na citový nátlak z žádné strany.
-Tranzit | Venuše | Chiron | Kvinkunx | Potřeba blízkosti a staré citlivé místo se v těchto dnech míjejí. {1} se přitom plete do cizích sporů jako smírce a zapomíná, kolik péče potřebuje {1:sám|sama}.
-Tranzit | Venuše | Chiron | Polosextil | Setkání nebo rozhovor v těchto dnech přinese nový pohled na staré zranění ve vztazích, pokud {1} dovolí, aby se ho někdo laskavě dotkl.
+Tranzit | Venuše | Chiron | Kvinkunx | Touha po blízkosti naráží na starou nejistotu, zda {1} stojí za lásku, a vyplatí se přijmout projevenou náklonnost, aniž by ji hned {1:zpochybňoval|zpochybňovala}.
+Tranzit | Venuše | Chiron | Polosextil | Vlídný rozhovor s blízkým v těchto dnech pomůže podívat se jinak na staré zklamání v lásce, pokud {1} dovolí druhým, aby {1:mu|jí} byli nablízku.
 Tranzit | Venuše | Chiron | Polokvadrát | Vlastní vkus a hodnoty se {1d} v těchto dnech zdají nedost dobré a vnitřní neklid svádí přijmout cizí měřítko, přitom právě osobitý pohled je {1:jeho|její} síla.
-Tranzit | Venuše | Chiron | Seskvikvadrát | Spor mezi blízkými, do kterého {1} vstoupí jako smírce, se obrátí proti {1d}, a dny učí nenést cizí nesoulad jako vlastní vinu.
+Tranzit | Venuše | Chiron | Seskvikvadrát | Chladnější slovo od blízkého se dotkne starého pocitu, že {1} není dost {1:milovaný|milovaná}, a vyplatí se neověřovat si lásku druhých zkouškami.
 Tranzit | Venuše | Severní uzel | Kvinkunx | Potěšení a pohodlí se v těchto dnech nehodí k tomu, kam {1} směřuje, a je potřeba volit, čemu dát čas, aniž by se {1:vzdal|vzdala} radosti úplně.
-Tranzit | Venuše | Severní uzel | Polosextil | Něco krásného nebo setkání s laskavou osobou připomene vzdálený cíl a ukáže, že je blíž, než se zdálo, když {1} udělá první krok.
+Tranzit | Venuše | Severní uzel | Polosextil | Něco krásného nebo setkání s někým laskavým připomene, kam {1} v životě míří, a když udělá první krok, cíl se ukáže bližší, než se zdálo.
 Tranzit | Venuše | Severní uzel | Polokvadrát | Ozve se nespokojenost, že vztahy nebo peníze nejdou tam, kam {1} chce, a místo stesku pomůže ujasnit si, co z toho je pro další cestu opravdu důležité.
 Tranzit | Venuše | Severní uzel | Seskvikvadrát | Přání partnera nebo přátel se v těchto dnech staví proti tomu, kam {1} míří, a ústupek jen kvůli klidu by {1:ho|ji} vzdálil od vlastní cesty.
 Tranzit | Venuše | Ascendent | Kvinkunx | To, jak {1} chce působit, se v těchto dnech nekryje s tím, co čeká společnost nebo partner, a vlídnost je třeba dávkovat podle situace.
@@ -164,49 +164,49 @@ Tranzit | Venuše | Ascendent | Polosextil | Dny přinášejí chuť být mezi l
 Tranzit | Venuše | Ascendent | Polokvadrát | Potřeba přízně okolí v těchto dnech roste a každý chladnější pohled {1a} znejistí, oporu přinese spíš vlastní pohoda než souhlas druhých.
 Tranzit | Venuše | Ascendent | Seskvikvadrát | Ve společnosti nebo s partnerem vznikne nesoulad v tom, kdo komu vychází vstříc, a {1} by ho nejraději {1:zahladil|zahladila} úsměvem, ačkoli věc chce otevřený rozhovor.
 Tranzit | Venuše | Medium coeli | Kvinkunx | Péče o vztahy a pracovní nároky se v těchto dnech nedají spojit naráz a {1} musí průběžně rozhodovat, kdy dát přednost blízkým a kdy povinnostem.
-Tranzit | Venuše | Medium coeli | Polosextil | Vlídné jednání v těchto dnech pomáhá v práci i u nadřízených, ale přízeň se promění v užitek, jen když {1} {1:sám|sama} požádá o to, co chce.
+Tranzit | Venuše | Medium coeli | Polosextil | Vlídné jednání v těchto dnech pomáhá v práci i u nadřízených, ale něco z toho {1} bude mít, jen když si {1:sám|sama} řekne o to, co chce.
 Tranzit | Venuše | Medium coeli | Polokvadrát | Chuť na lásku a společnost se hlásí právě uprostřed pracovních povinností a {1} se těžko soustředí, pokud jí nedá aspoň večer prostor.
 Tranzit | Venuše | Medium coeli | Seskvikvadrát | Ve vztazích v práci nebo doma se ukáže, že {1} čeká víc pozornosti, než {1:sám|sama} dává, a nespokojenost se snadno obrátí proti druhým.
-Tranzit | Mars | Slunce | Kvinkunx | Chuť jednat a vlastní cíle se tento týden nekryjí s tím, co žádají okolnosti, a {1} musí sílu přesměrovat, místo aby {1:tlačil|tlačila} hlavou proti zdi.
-Tranzit | Mars | Slunce | Polosextil | Sebedůvěra roste a nabízí se šance zastat se vlastního názoru, jen to chce překonat váhání a ozvat se včas.
+Tranzit | Mars | Slunce | Kvinkunx | Chuť jednat a vlastní cíle se tento týden nekryjí s tím, co žádají okolnosti, a {1} musí sílu přesměrovat, místo aby {1:šel|šla} hlavou proti zdi.
+Tranzit | Mars | Slunce | Polosextil | Sebedůvěra roste a je příležitost stát si za vlastním názorem, jen to chce překonat váhání a ozvat se včas.
 Tranzit | Mars | Slunce | Polokvadrát | Vnitřní netrpělivost tento týden tlačí do rychlých rozhodnutí a {1} bere každou překážku osobně, přitom víc přinese ověřit si, o co skutečně jde.
-Tranzit | Mars | Slunce | Seskvikvadrát | Neuctivé chování druhých vyvolá v {1l} prudkou reakci a spor se rychle vyostří, a týden učí bránit vlastní důstojnost, aniž by z ní {1} {1:udělal|udělala} souboj.
+Tranzit | Mars | Slunce | Seskvikvadrát | Neuctivé chování druhých vyvolá u {1g} prudkou reakci a spor se snadno vyostří, a týden učí hájit vlastní důstojnost tak, aby z toho nebyl souboj.
 Tranzit | Mars | Měsíc | Kvinkunx | Potřeba něco rychle udělat a potřeba klidu doma se tento týden přetahují a {1} hledá rytmus, ve kterém zvládne práci a nepřehlédne únavu ani blízké.
 Tranzit | Mars | Měsíc | Polosextil | Týden se hodí pustit se do domácí práce, která dlouho čeká, a když se do ní {1} opravdu opře, uleví se i náladě.
-Tranzit | Mars | Měsíc | Polokvadrát | Nálada se bez zjevné příčiny zvrtne v podrážděnost a za výbuchem často stojí starší nespokojenost, kterou stojí za to pojmenovat.
-Tranzit | Mars | Měsíc | Seskvikvadrát | Něčí prudkost nebo soutěživost se {1g} dotkne víc, než by musela, a doma snadno vznikne hádka, které předejde klidně říct, co {1:ho|ji} ranilo.
+Tranzit | Mars | Měsíc | Polokvadrát | Nálada se bez zjevné příčiny zvrtne v podrážděnost a za výbuchem často stojí starší nespokojenost, kterou se vyplatí pojmenovat.
+Tranzit | Mars | Měsíc | Seskvikvadrát | Něčí prudkost nebo soutěživost se {1g} dotkne víc, než by musela, a doma snadno vznikne hádka. Předejít se jí dá, když klidně řekne, co {1:ho|ji} ranilo.
 Tranzit | Mars | Merkur | Kvinkunx | Hlava pracuje naplno, ale tempo práce se nehodí k tomu, co chtějí druzí, a {1} musí plán i slova stále upravovat, aby nevznikaly zbytečné třenice.
 Tranzit | Mars | Merkur | Polosextil | Myšlení je ostré a týden přeje psaní, studiu nebo vyjednávání, jen se {1} musí ke stolu opravdu posadit a začít.
 Tranzit | Mars | Merkur | Polokvadrát | Myšlenky běží rychle a každé vyrušení {1a} rozčílí, takže netaktní poznámka uteče dřív, než ji stihne zvážit.
-Tranzit | Mars | Merkur | Seskvikvadrát | Debata o podružné věci se tento týden mění ve střet ješitnosti a stojí za to rozlišit, zda jde o věc, nebo jen o to, kdo vyhraje.
+Tranzit | Mars | Merkur | Seskvikvadrát | Debata o podružné věci se tento týden snadno změní ve střet ješitnosti. Stojí za to rozlišit, zda jde o věc, nebo jen o to, kdo vyhraje.
 Tranzit | Mars | Venuše | Kvinkunx | Touha po něčem nebo po někom a ohled na druhé se tento týden těžko skloubí a {1} hledá, jak jít za svým, aniž by {1:přehlížel|přehlížela} cizí přání.
 Tranzit | Mars | Venuše | Polosextil | Chuť jít za tím, co {1} má {1:rád|ráda}, sílí a týden přináší příležitost k tvořivé práci nebo k blízkosti, když se odváží udělat první krok.
 Tranzit | Mars | Venuše | Polokvadrát | Ve vztahu se ozve pocit, že {1} dává víc, než dostává, a vnitřní nespokojenost tlačí k prudkému požadavku tam, kde by pomohla otevřená řeč.
 Tranzit | Mars | Venuše | Seskvikvadrát | Přání obou stran se tento týden srazí, třeba kvůli penězům nebo společnému času, a {1} získá víc, když se nebude snažit vyhrát na úkor druhého.
-Tranzit | Mars | Mars | Kvinkunx | V dvouletém cyklu Marsu přichází fáze, kdy rozjetý plán narazí na okolnosti, které nejde přeskočit, a {1} musí sílu i tempo přizpůsobit tomu, co se dá skutečně zvládnout.
-Tranzit | Mars | Mars | Polosextil | Měsíc či dva před návratem Marsu nebo po něm je dobré sladit se s rytmem cyklu: před ním spíš dotahovat a šetřit síly, po něm začínat nové věci.
-Tranzit | Mars | Mars | Polokvadrát | Netrpělivost s vlastním postupem v této fázi Marsova cyklu roste a {1} se pouští do zbytečných výzev dřív, než si ověří, zda o věc opravdu jde.
+Tranzit | Mars | Mars | Kvinkunx | V dvouletém cyklu Marsu přichází fáze, kdy rozjetý plán narazí na okolnosti, které nejde přeskočit. {1} musí sílu i tempo přizpůsobit tomu, co se dá opravdu zvládnout.
+Tranzit | Mars | Mars | Polosextil | Zhruba dva měsíce před návratem Marsu se vyplatí spíš dotahovat rozdělanou práci a šetřit síly, dva měsíce po něm je naopak dobré začínat nové věci.
+Tranzit | Mars | Mars | Polokvadrát | Netrpělivost s vlastním postupem v této fázi Marsova cyklu roste a {1} snadno vyvolá zbytečnou potyčku dřív, než si ověří, zda o něco opravdu jde.
 Tranzit | Mars | Mars | Seskvikvadrát | V této fázi Marsova cyklu se střet s něčí tvrdohlavostí vyostří rychleji než obvykle a {1} uspěje spíš trpělivostí než protiútokem.
-Tranzit | Mars | Jupiter | Kvinkunx | Velká chuť do akce se tento týden nehodí k tomu, co dovolují čas a prostředky, a {1} musí plán upravit tak, aby se dal skutečně začít.
-Tranzit | Mars | Jupiter | Polosextil | Týden přeje podnikavosti a vyjednávání a první krok k dlouho odkládanému přání se {1d} vrátí, jen ho musí udělat.
+Tranzit | Mars | Jupiter | Kvinkunx | Velká chuť do akce se tento týden nehodí k tomu, co dovolují čas a prostředky. {1} musí plán upravit tak, aby se dal skutečně začít.
+Tranzit | Mars | Jupiter | Polosextil | Týden přeje podnikavosti a vyjednávání a první krok k dlouho odkládanému přání se {1d} vyplatí, jen ho musí opravdu udělat.
 Tranzit | Mars | Jupiter | Polokvadrát | Nadšení předbíhá úvahu a {1} je v pokušení pustit se do všeho najednou, proto je rozumné určit si, co zvládne, dřív než sáhne po dalším.
 Tranzit | Mars | Jupiter | Seskvikvadrát | V jednání s druhými se {1} snadno nechá unést přesvědčením, že má pravdu, a slib nebo riziko přijaté v zápalu se později těžko vrací.
 Tranzit | Mars | Saturn | Kvinkunx | Rozběhnutý plán tento týden narazí na povinnosti a pravidla, která nejdou obejít, a {1} musí postupovat krok za krokem a průběžně ho upravovat.
 Tranzit | Mars | Saturn | Polosextil | Týden se hodí pro trpělivou, důkladnou práci a {1} dokáže hodně, když místo velkého výkonu zvolí vytrvalé tempo.
-Tranzit | Mars | Saturn | Polokvadrát | Zevnitř brzdí obava, že {1} na úkol nestačí, a frustrace roste, oporou je rozdělit práci na části a hodnotit se podle toho, co opravdu {1:udělal|udělala}.
+Tranzit | Mars | Saturn | Polokvadrát | Zevnitř brzdí obava, že {1} na úkol nestačí, a proti rostoucí frustraci pomůže rozdělit práci na části a hodnotit se podle toho, co opravdu {1:udělal|udělala}.
 Tranzit | Mars | Saturn | Seskvikvadrát | Odpor autority nebo cizí pravidla se tento týden postaví do cesty a {1} reaguje příkřeji, než situace žádá, a lépe obstojí, když zváží, za co stojí bojovat.
 Tranzit | Mars | Uran | Kvinkunx | Neklid a touha po volnosti se tento týden nehodí k zavedeným povinnostem a {1} hledá, kde změnit postup, aniž by {1:bořil|bořila} všechno najednou.
-Tranzit | Mars | Uran | Polosextil | Chuť zkusit něco nového je po ruce a týden se hodí obměnit zaběhnutý režim, jen změna potřebuje jasný cíl, nejen vybití neklidu.
+Tranzit | Mars | Uran | Polosextil | Chuť zkusit něco nového tento týden sílí a hodí se obměnit zaběhnutý režim, jen změna potřebuje jasný cíl, ne pouhé vybití neklidu.
 Tranzit | Mars | Uran | Polokvadrát | Vnitřní neklid se hromadí a každé omezení dráždí, takže {1} snadno udělá prudký krok jen proto, aby se {1:cítil|cítila} {1:volný|volná}.
 Tranzit | Mars | Uran | Seskvikvadrát | Náhlá změna plánu nebo cizí zákaz vyvolá vzdor a {1} jedná ukvapeně, a tak je dobré dát si před rozhodnutím chvíli, aby změna vedla k něčemu lepšímu.
 Tranzit | Mars | Neptun | Kvinkunx | Síly a vůle jsou tento týden nevyrovnané a cíl se rozmazává, takže {1} musí tempo průběžně přizpůsobovat a nepřetěžovat se tam, kde chybí jasný směr.
 Tranzit | Mars | Neptun | Polosextil | Týden nabízí šanci vložit sílu do pomoci druhým nebo do tvořivého záměru, ale z dobrého úmyslu bude čin, jen když {1} začne konkrétně.
 Tranzit | Mars | Neptun | Polokvadrát | Ozve se pochybnost, zda má úsilí smysl, a {1} má chuť to vzdát, přitom stačí posoudit práci vlastním měřítkem, ne podle cizích řečí.
 Tranzit | Mars | Neptun | Seskvikvadrát | Nejasné jednání druhých nebo skrytá hra vyvolá zlost, která se snadno obrátí proti {1d} {1:samotnému|samotné}, a lepší je věc otevřeně vyjasnit.
-Tranzit | Mars | Pluto | Kvinkunx | Původní plán se tento týden musí přepracovat, protože okolnosti ho nepustí dál, a {1} hledá, kolik síly do věci vložit, aby se z odhodlání nestala urputnost.
+Tranzit | Mars | Pluto | Kvinkunx | Původní plán se tento týden musí přepracovat, protože okolnosti ho nepustí dál. {1} hledá, kolik síly do věci vložit, aby se z odhodlání nestala urputnost.
 Tranzit | Mars | Pluto | Polosextil | Týden dává sílu pustit se do něčeho, co vyžaduje vytrvalost a odvahu ke změně, a když {1} začne, zvládne víc, než {1:čekal|čekala}.
 Tranzit | Mars | Pluto | Polokvadrát | Vnitřně roste urputnost a potřeba mít věci pod kontrolou a láká zakousnout se do sporu, z něhož {1} nic nezíská.
-Tranzit | Mars | Pluto | Seskvikvadrát | Někdo se tento týden pokusí prosadit svou vůli tlakem a {1} je v pokušení odpovědět stejně tvrdě, přitom víc síly ukáže, když se nenechá zastrašit ani nevrací úder.
+Tranzit | Mars | Pluto | Seskvikvadrát | Někdo se tento týden pokusí prosadit svou vůli tlakem a {1} je v pokušení odpovědět stejně tvrdě. Víc síly ale ukáže, když se nenechá zastrašit a úder nevrací.
 Tranzit | Mars | Chiron | Kvinkunx | Potřeba ozvat se a strach z konfliktu se tento týden přetahují a {1} hledá způsob, jak hájit své zájmy přímo, bez ustupování i bez prudkosti.
 Tranzit | Mars | Chiron | Polosextil | Týden dává šanci vidět vlastní hněv jinak a použít ho jako sílu k jasnému slovu, pokud {1} nenechá rozhodnutí na druhých.
 Tranzit | Mars | Chiron | Polokvadrát | Nevyslovený vztek se projeví oklikou, třeba trucováním nebo odmítnutím spolupráce, a {1} si uleví, když řekne přímo, co {1:ho|ji} zlobí.
@@ -214,7 +214,7 @@ Tranzit | Mars | Chiron | Seskvikvadrát | Cizí zlost nebo hádavost zasáhne s
 Tranzit | Mars | Severní uzel | Kvinkunx | Úsilí tento týden směřuje jinam, než kam vede dlouhodobý cíl, a {1} musí rozhodnout, co z rozdělaného opravdu slouží cestě, po které chce jít.
 Tranzit | Mars | Severní uzel | Polosextil | Odvážný krok k dlouholetému přání se tento týden vyplácí, i když výsledek může mít jinou podobu, než {1} {1:čekal|čekala}.
 Tranzit | Mars | Severní uzel | Polokvadrát | Netrpělivost žene k rychlým výsledkům a {1} sahá po starých způsobech boje, které už nikam nevedou.
-Tranzit | Mars | Severní uzel | Seskvikvadrát | Spor s někým, kdo má jiný plán, zabere sílu potřebnou pro vlastní cestu, a {1} udělá líp, když ji vrátí tam, kam opravdu chce dojít.
+Tranzit | Mars | Severní uzel | Seskvikvadrát | Spor s někým, kdo má jiný plán, tento týden ubírá sílu, kterou {1} potřebuje pro vlastní cestu, a vyplatí se vrátit pozornost tam, kam opravdu chce dojít.
 Tranzit | Mars | Ascendent | Kvinkunx | Způsob, jakým {1} jedná a prosazuje se, tento týden naráží na očekávání okolí a tón i tempo je potřeba stále přizpůsobovat lidem kolem.
 Tranzit | Mars | Ascendent | Polosextil | Chuť do společné práce sílí a týden přeje týmovému úkolu, pokud si {1} řekne o samostatnou část, kterou může vést.
 Tranzit | Mars | Ascendent | Polokvadrát | V těle i v náladě se hromadí neklid a {1} působí příkřeji, než {1:sám|sama} chce, takže pomůže vybít sílu pohybem dřív, než vybuchne.
@@ -222,59 +222,59 @@ Tranzit | Mars | Ascendent | Seskvikvadrát | S partnerem nebo spolupracovníkem
 Tranzit | Mars | Medium coeli | Kvinkunx | Chuť pohnout kariérou se tento týden nehodí k tomu, co žádá pracoviště nebo rodina, a {1} musí volit postup, který nikoho zbytečně nepřeválcuje.
 Tranzit | Mars | Medium coeli | Polosextil | Týden se hodí odškrtat pracovní úkoly a začít dlouhodobý plán, jen první krok musí {1} udělat {1:sám|sama}.
 Tranzit | Mars | Medium coeli | Polokvadrát | Netrpělivost s postupem v práci roste a {1} chce všechno udělat po svém, takže zbytečný střet vznikne tam, kde by stačila dohoda.
-Tranzit | Mars | Medium coeli | Seskvikvadrát | Spor s nadřízeným nebo s rodičem se tento týden rozhoří rychle a ostré slovo by pošramotilo pověst na delší dobu, proto se vyplatí počkat, až zlost opadne.
-Tranzit | Jupiter | Slunce | Kvinkunx | Nabídek a lákadel v těchto týdnech přibývá, ale ne všechny odpovídají tomu, kým {1} je a co chce, a vybírat mezi nimi je potřeba průběžně a střízlivě.
+Tranzit | Mars | Medium coeli | Seskvikvadrát | Spor s nadřízeným nebo s rodičem se tento týden rozhoří rychle a ostré slovo by pošramotilo pověst na delší dobu. Vyplatí se počkat, až zlost opadne.
+Tranzit | Jupiter | Slunce | Kvinkunx | Nabídek a lákadel v těchto týdnech přibývá, ale ne všechny odpovídají tomu, kým {1} je a co chce. Vybírat mezi nimi je potřeba průběžně a střízlivě.
 Tranzit | Jupiter | Slunce | Polosextil | Období otevírá cestu k uznání nebo k tvořivému projektu, ale dobrá šance zůstane jen šancí, pokud ji {1} nepodpoří vlastní snahou.
 Tranzit | Jupiter | Slunce | Polokvadrát | Sebedůvěra roste rychleji než trpělivost a {1} snadno přecení, kolik zvládne, takže je moudré nechat si v plánech i výdajích rezervu.
-Tranzit | Jupiter | Slunce | Seskvikvadrát | Ve vztahu k druhým se projeví přílišná jistota, že {1} má pravdu, a podělit se o úspěch i pozornost teď přinese víc než se předvádět.
+Tranzit | Jupiter | Slunce | Seskvikvadrát | Ve vztazích se ukáže přílišná jistota, že {1} má pravdu, a víc teď získá, když se o úspěch a pozornost podělí, než když se předvádí.
 Tranzit | Jupiter | Měsíc | Kvinkunx | Domov se v těchto týdnech plní lidmi, plány a povinnostmi a {1} musí neustále vážit, kolik toho pustí dovnitř, aby {1:mu|jí} zůstal klid.
 Tranzit | Jupiter | Měsíc | Polosextil | Období přeje pohostinnosti a péči o blízké, a když {1} otevře dveře návštěvě nebo rodinnému setkání, vrátí se {1:mu|jí} to dobrou náladou.
 Tranzit | Jupiter | Měsíc | Polokvadrát | City jsou silnější než obvykle a {1} snadno slíbí pomoc každému, kdo o ni stojí, proto se hodí naučit se laskavě odmítnout.
-Tranzit | Jupiter | Měsíc | Seskvikvadrát | Nároky rodiny a domácnosti v těchto týdnech přerůstají přes hlavu. Láká i velká úprava bydlení, ale nejdřív je dobré spočítat, co je opravdu nutné a na co stačí rozpočet.
+Tranzit | Jupiter | Měsíc | Seskvikvadrát | V těchto týdnech {1d} nároky rodiny a domácnosti snadno přerostou přes hlavu. Láká i velká úprava bydlení, ale nejdřív je dobré spočítat, co je opravdu nutné a na co stačí rozpočet.
 Tranzit | Jupiter | Merkur | Kvinkunx | Nápadů je v těchto týdnech víc, než se dá zpracovat, a {1} musí průběžně třídit, co stojí za rozpracování a co jen zahlcuje hlavu.
 Tranzit | Jupiter | Merkur | Polosextil | Období přeje učení, cestě nebo změně prostředí, která osvěží myšlení, jen je potřeba se k tomu odhodlat a nezůstat u plánů.
 Tranzit | Jupiter | Merkur | Polokvadrát | Myšlenky se rozbíhají do šíře a {1} přehlíží podrobnosti, které rozhodují, a fakta je dobré si zapsat dřív, než něco slíbí.
 Tranzit | Jupiter | Merkur | Seskvikvadrát | V zápalu pro vlastní myšlenku {1} přestává naslouchat, přitom právě kritika od druhých teď ukáže, kde plán kulhá.
 Tranzit | Jupiter | Venuše | Kvinkunx | To, co {1d} dělá radost, a to, co opravdu potřebuje, se v těchto týdnech rozcházejí, a spokojenost je třeba hledat v míře, ne v množství.
 Tranzit | Jupiter | Venuše | Polosextil | Období nabízí příjemné příležitosti ve vztazích nebo v tvořivosti, ale nepřijdou samy a {1} musí přemoci chuť nechat věci jen plynout.
-Tranzit | Jupiter | Venuše | Polokvadrát | Ozve se pocit, že {1d} něco chybí, a touha to hned vyrovnat vede k utrácení nebo k nadbytku, i když spokojenost přinese spíš ocenit, co už má.
-Tranzit | Jupiter | Venuše | Seskvikvadrát | Ve společnosti se {1} snadno nechá svést k velkorysosti, která {1:ho|ji} pak tíží, a radost je lepší dávat tak, aby nestála víc než klid.
+Tranzit | Jupiter | Venuše | Polokvadrát | Ozve se pocit, že {1d} něco chybí, a láká to hned vyrovnat utrácením nebo přebytkem, přitom spokojenější bude, když ocení, co už má.
+Tranzit | Jupiter | Venuše | Seskvikvadrát | Ve společnosti se {1} snadno nechá svést k velkorysosti, která {1:ho|ji} pak tíží, a lepší je dávat jen tolik, kolik opravdu unese.
 Tranzit | Jupiter | Mars | Kvinkunx | Chuť dobývat a skutečné možnosti se v těchto týdnech míjejí a {1} musí síly dávkovat, aby z elánu nevznikly závazky, které nedotáhne.
 Tranzit | Jupiter | Mars | Polosextil | Období přeje začít s pravidelným pohybem nebo rozjet konkrétní projekt, jen šance čeká, až po ní {1} sáhne.
-Tranzit | Jupiter | Mars | Polokvadrát | Sebevědomí a soutěživost rostou a nepatrná urážka se nafoukne do velkého sporu, takže je dobré nechat si chvíli na rozmyšlenou.
-Tranzit | Jupiter | Mars | Seskvikvadrát | V jednání s druhými se elán snadno změní v panovačnost a {1} přecení, co zvládne, přitom férové jednání teď přinese víc než vítězství za každou cenu.
+Tranzit | Jupiter | Mars | Polokvadrát | Sebevědomí a soutěživost rostou a z nepatrné urážky snadno vznikne velký spor, takže je dobré nechat si chvíli na rozmyšlenou.
+Tranzit | Jupiter | Mars | Seskvikvadrát | V jednání s druhými se elán snadno změní v panovačnost a {1} přecení, co zvládne. Férový přístup teď přinese víc než vítězství za každou cenu.
 Tranzit | Jupiter | Jupiter | Kvinkunx | Asi pět let po návratu Jupitera nebo pět let před dalším přestává dosavadní přesvědčení odpovídat životu a {1} musí plány i víru v ně přizpůsobit.
 Tranzit | Jupiter | Jupiter | Polosextil | Asi rok po návratu Jupitera nebo rok před dalším se nabízí šance rozvinout to, co začalo, ale růst přijde jen s vlastním úsilím.
 Tranzit | Jupiter | Jupiter | Polokvadrát | Asi rok a půl od návratu Jupitera nebo před dalším roste chuť rozšiřovat se a {1} snadno nabere víc závazků nebo výdajů, než dokáže pohlídat.
-Tranzit | Jupiter | Jupiter | Seskvikvadrát | Zhruba čtyři a půl roku od návratu Jupitera nebo před dalším narazí vlastní přesvědčení na jiný názor a střet {1d} ukáže, kde je potřeba rozšířit pohled.
+Tranzit | Jupiter | Jupiter | Seskvikvadrát | Zhruba čtyři a půl roku od návratu Jupitera nebo před dalším narazí vlastní přesvědčení na jiný názor. Střet {1d} ukáže, kde je potřeba rozšířit pohled.
 Tranzit | Jupiter | Saturn | Kvinkunx | Chuť rozšiřovat se a potřeba držet se jistoty se v těchto týdnech přetahují a {1} musí stále znovu vážit, kde přidat a kde ubrat.
 Tranzit | Jupiter | Saturn | Polosextil | Období dovoluje opatrně posunout hranici, kterou si {1} v práci nebo v životě {1:nastavil|nastavila}, pokud se odváží vykročit mimo vyšlapanou cestu.
-Tranzit | Jupiter | Saturn | Polokvadrát | Ozve se nejistota, zda jít vpřed, nebo zůstat u známého, a {1} se v ní točí dokola, přitom uleví uznat, že některé starosti jsou zbytečně velké.
-Tranzit | Jupiter | Saturn | Seskvikvadrát | Pravidla nebo povinnosti, které určili druzí, se v těchto týdnech ukážou jako příliš těsné a {1} musí rozhodnout, od čeho se oddělit a co si ponechat.
+Tranzit | Jupiter | Saturn | Polokvadrát | Ozve se nejistota, zda jít vpřed, nebo zůstat u známého, a {1} se v ní točí dokola. Uleví {1:mu|jí}, když uzná, že některé starosti jsou zbytečně velké.
+Tranzit | Jupiter | Saturn | Seskvikvadrát | Pravidla nebo povinnosti, které určili druzí, se v těchto týdnech ukážou jako příliš těsné. {1} musí rozhodnout, čeho se vzdát a co si ponechat.
 Tranzit | Jupiter | Uran | Kvinkunx | Touha po svobodě se v těchto týdnech nehodí k dosavadním závazkům a {1} musí hledat změnu, kterou zvládne, místo aby vše najednou {1:opustil|opustila}.
 Tranzit | Jupiter | Uran | Polosextil | Období přináší nečekanou příležitost k něčemu novému, třeba ke studiu, cestě nebo jiné práci, a {1} ji využije, když ji vezme vážně.
 Tranzit | Jupiter | Uran | Polokvadrát | Netrpělivost s omezeními roste a láká změna jen pro změnu, a stojí za to ověřit si, zda {1} jde k něčemu lepšímu, ne jen pryč.
-Tranzit | Jupiter | Uran | Seskvikvadrát | Náhlá nabídka nebo zlom v práci či v bydlení přijde zvenčí a vyzve {1a} k rychlému rozhodnutí, které chce víc rozvahy, než se v tu chvíli zdá.
+Tranzit | Jupiter | Uran | Seskvikvadrát | Náhlá nabídka nebo zlom v práci či v bydlení přijde zvenčí a vyzve {1a} k rychlému rozhodnutí. To ale chce víc rozvahy, než se v tu chvíli zdá.
 Tranzit | Jupiter | Neptun | Kvinkunx | Ideály a všední skutečnost se v těchto týdnech míjejí a {1} musí své vize průběžně ověřovat podle toho, co se dá opravdu udělat.
 Tranzit | Jupiter | Neptun | Polosextil | Období otevírá cit pro duchovní nebo umělecké hodnoty a {1} z něj vytěží víc, když inspiraci přetaví v konkrétní čin.
-Tranzit | Jupiter | Neptun | Polokvadrát | Ozvou se dávné obavy a zklamání, které {1} dlouho skrývá, a místo boje s nimi je úlevné přestat se bránit a podívat se na ně zblízka.
+Tranzit | Jupiter | Neptun | Polokvadrát | Přílišný optimismus zastírá skutečnost a {1} snadno vidí věci růžověji, než jsou. Ideály teď obstojí, jen když se dají převést do všedních kroků.
 Tranzit | Jupiter | Neptun | Seskvikvadrát | Okolí zpochybní, zda jsou plány {1g} reálné, a místo uraženého ústupu je dobré ukázat, na čem stojí, nebo je upravit.
 Tranzit | Jupiter | Pluto | Kvinkunx | Velké ambice a stávající pravidla se v těchto týdnech nedají snadno sladit a {1} musí cestu k cíli průběžně přeplánovat, aby {1:nenarazil|nenarazila} na odpor mocnějších.
 Tranzit | Jupiter | Pluto | Polosextil | Období dává odhodlání pustit se do podstatné změny prostředí nebo práce, a když do ní {1} vloží úsilí, získá větší volnost.
 Tranzit | Jupiter | Pluto | Polokvadrát | Odhodlání roste až k neústupnosti a {1} snadno uvěří, že jiný pohled neexistuje, proto je zdravé vyslechnout i opačný názor.
 Tranzit | Jupiter | Pluto | Seskvikvadrát | Snaha prosadit velký záměr vyvolá odpor lidí, kteří mají moc, a {1} uspěje spíš poctivými prostředky než tlakem.
-Tranzit | Jupiter | Chiron | Kvinkunx | Velké naděje a staré zranění se v těchto týdnech nedají spojit jedním gestem a {1} hledá, jak pomáhat druhým a nezapomínat přitom na vlastní bolest.
-Tranzit | Jupiter | Chiron | Polosextil | Období nabízí nový smysl pro staré zranění, třeba skrze studium nebo rozhovor s moudrým průvodcem, pokud se {1} nebojí hledat odpovědi i v sobě.
+Tranzit | Jupiter | Chiron | Kvinkunx | Velké naděje a staré zranění se v těchto týdnech těžko snášejí vedle sebe a {1} hledá, jak pomáhat druhým a nezapomínat přitom na vlastní bolest.
+Tranzit | Jupiter | Chiron | Polosextil | Staré zranění teď může dostat nový smysl, třeba při studiu nebo v rozhovoru s moudrým průvodcem, pokud se {1} nebojí hledat odpovědi i v sobě.
 Tranzit | Jupiter | Chiron | Polokvadrát | Nadšení pro velkou věc roste a {1} se pro ni zapálí tak, že přestane vnímat, co bolí {1:jeho samotného|ji samotnou}.
 Tranzit | Jupiter | Chiron | Seskvikvadrát | Spor s druhými o přesvědčení nebo o spravedlnost se dotkne staré bolesti a {1} zaujme vyhrocený postoj, za kterým se skrývá osobní zranění.
 Tranzit | Jupiter | Severní uzel | Kvinkunx | Příznivé okolnosti přicházejí v těchto týdnech jinou cestou, než {1} {1:čekal|čekala}, a je potřeba upravit plán, aby se jich {1:dokázal|dokázala} chopit.
-Tranzit | Jupiter | Severní uzel | Polosextil | Povzbudivé znamení, že {1} jde správným směrem, se v tomto období objevuje častěji, a stojí za to si ho všimnout a přidat další krok.
+Tranzit | Jupiter | Severní uzel | Polosextil | V tomto období přibývá náznaků, že {1} jde správným směrem, a stojí za to si jich všimnout a udělat další krok.
 Tranzit | Jupiter | Severní uzel | Polokvadrát | Hojnost možností svádí rozptýlit se do mnoha směrů a {1} se snadno vzdálí cíli, který je pro {1:něj|ni} podstatný.
 Tranzit | Jupiter | Severní uzel | Seskvikvadrát | Velkorysá nabídka od druhých se v těchto týdnech staví proti tomu, kam {1} směřuje, a přijmout ji jen kvůli pohodlí by {1:ho|ji} odvedlo stranou.
 Tranzit | Jupiter | Ascendent | Kvinkunx | Chuť změnit prostředí nebo vlastní podobu se v těchto týdnech nehodí k tomu, co čekají blízcí, a {1} musí novou svobodu dávkovat po krocích.
-Tranzit | Jupiter | Ascendent | Polosextil | Období přeje novým kontaktům a spolupráci a {1} z nich získá, pokud nebude chtít jít vším {1:sám|sama}.
-Tranzit | Jupiter | Ascendent | Polokvadrát | Změn a nových dojmů je najednou tolik, že {1a} vnitřně rozhodí, a oporou se stane stálý denní rytmus uprostřed novot.
-Tranzit | Jupiter | Ascendent | Seskvikvadrát | Ve vztazích s druhými svádí chtít víc výhod, než {1} dává, a skromnost i vděčnost k těm, kdo pomohli, teď udrží dobré vztahy.
+Tranzit | Jupiter | Ascendent | Polosextil | Období přeje novým známostem a společné práci a {1} z nich víc vytěží, když nebude chtít všechno zvládat {1:sám|sama}.
+Tranzit | Jupiter | Ascendent | Polokvadrát | Změn a nových dojmů je najednou tolik, že to {1a} vnitřně rozhodí, a oporou mezi nimi bude stálý denní rytmus.
+Tranzit | Jupiter | Ascendent | Seskvikvadrát | V jednání s lidmi láká brát víc, než {1} vrací, a dobré vztahy teď udrží spíš skromnost a ochota oplatit pomoc.
 Tranzit | Jupiter | Medium coeli | Kvinkunx | Pracovní příležitosti a soukromý život se v těchto týdnech přetahují o čas a {1} musí vybírat, kterou nabídku přijmout, aby za úspěch {1:nezaplatil|nezaplatila} klidem doma.
 Tranzit | Jupiter | Medium coeli | Polosextil | Období dává šanci posunout se v práci nebo získat uznání, ale nabídka se zhmotní, jen když {1} {1:sám|sama} ukáže, co umí.
 Tranzit | Jupiter | Medium coeli | Polokvadrát | Ctižádost roste a {1} chce víc než dosud, jenže nadšení snadno přehlédne všední podrobnosti, na kterých úspěch stojí.
@@ -282,27 +282,27 @@ Tranzit | Jupiter | Medium coeli | Seskvikvadrát | Snaha získat vyšší posta
 Tranzit | Saturn | Slunce | Kvinkunx | Odpovědnost, kterou {1} nese, se v tomto období nehodí k tomu, kam {1:ho|ji} táhne vlastní vůle, a únava velí průběžně ubírat ze závazků a upravovat cíle.
 Tranzit | Saturn | Slunce | Polosextil | Období dovoluje zpevnit jednu oblast života tak, aby později vydržela nápor, a {1} k tomu potřebuje pravidelnou, nenápadnou práci.
 Tranzit | Saturn | Slunce | Polokvadrát | Sil ubývá a vnitřní pocit, že námahu nikdo neocení, tíží víc než samotná práce, a oporou je vytrvat bez potřeby okamžité odměny.
-Tranzit | Saturn | Slunce | Seskvikvadrát | Nadřízený, úřad nebo jiná autorita v těchto týdnech nevychází plánům {1g} vstříc a místo boje je moudřejší postupovat trpělivě a šetřit síly.
+Tranzit | Saturn | Slunce | Seskvikvadrát | Nadřízený, úřad nebo jiná autorita teď nevychází plánům {1g} vstříc a místo boje je moudřejší postupovat trpělivě a šetřit síly.
 Tranzit | Saturn | Měsíc | Kvinkunx | Pracovní nároky a domácí povinnosti v tomto období nejdou dohromady a {1} hledá uspořádání, ve kterém obstojí obojí a zůstane {1:mu|jí} chvíle pro sebe.
 Tranzit | Saturn | Měsíc | Polosextil | Období dovoluje podívat se na citově složitý vztah s větším odstupem a {1} může klidně a rozumně upravit, co dlouho odkládá.
-Tranzit | Saturn | Měsíc | Polokvadrát | Uvnitř se přetahuje přísný hlas, který žádá zatnout zuby, s potřebou ochrany a útěchy, a {1d} pomáhá stanovit jasné hranice, za kterými se cítí v bezpečí.
-Tranzit | Saturn | Měsíc | Seskvikvadrát | Chlad nebo nároky blízkých či autorit se v těchto týdnech dotknou citů víc, než by měly, a {1d} prospěje ohradit se klidně a nestahovat se do samoty.
-Tranzit | Saturn | Merkur | Kvinkunx | Příběh, který si {1} o sobě vypráví, a skutečnost se v tomto období nekryjí, a poctivé přezkoumání vlastních plánů chce průběžné úpravy a trpělivost.
+Tranzit | Saturn | Měsíc | Polokvadrát | Přísný vnitřní hlas velí zatnout zuby, zatímco cit touží po ochraně a útěše, a {1d} pomůže stanovit si jasné hranice, za kterými se cítí v bezpečí.
+Tranzit | Saturn | Měsíc | Seskvikvadrát | Chlad nebo nároky blízkých či autorit se teď dotknou citů víc, než by měly, a {1d} prospěje ohradit se klidně a nestahovat se do samoty.
+Tranzit | Saturn | Merkur | Kvinkunx | To, co si {1} o sobě a svých plánech myslí, se v tomto období nekryje se skutečností, a plány je proto třeba poctivě prověřit a trpělivě upravovat.
 Tranzit | Saturn | Merkur | Polosextil | Období přeje soustředěné práci hlavou, třeba studiu nebo pečlivému plánu, a výsledek přijde, když {1} vydrží u jedné věci.
-Tranzit | Saturn | Merkur | Polokvadrát | Myšlenky se stáčejí k chmurám a {1} snadno uvěří, že {1:ho|ji} nikdo nechápe, proto je rozumné nedělat z dočasné nálady velká rozhodnutí.
-Tranzit | Saturn | Merkur | Seskvikvadrát | Spor o názory, třeba se sourozencem nebo se sousedem, se v těchto týdnech vyostří a {1} by se nejraději {1:uzavřel|uzavřela}, přitom věc se vyjasní spíš trpělivým rozhovorem.
+Tranzit | Saturn | Merkur | Polokvadrát | Myšlenky se stáčejí k chmurám a {1} snadno uvěří, že {1:ho|ji} nikdo nechápe, proto je rozumné nerozhodovat o velkých věcech pod vlivem chvilkové nálady.
+Tranzit | Saturn | Merkur | Seskvikvadrát | Spor o názory, třeba se sourozencem nebo se sousedem, se v těchto měsících vyostří a {1} by se nejraději {1:uzavřel|uzavřela} do sebe, přitom věc vyjasní spíš trpělivý rozhovor.
 Tranzit | Saturn | Venuše | Kvinkunx | Péče o vztahy a péče o peníze se v tomto období přetahují o tytéž síly a {1} se učí rozlišit, co opravdu potřebuje a co si jen přeje.
 Tranzit | Saturn | Venuše | Polosextil | Období přeje dát vztahům nebo financím pevnější tvar, třeba rozumnou dohodou či plánem, jen to chce vytrvalost a ochotu vyjít druhému vstříc.
 Tranzit | Saturn | Venuše | Polokvadrát | Ozve se pocit, že lásky nebo peněz je málo, a {1} má sklon stáhnout se do sebe, přitom pomůže sestavit plán a v případě potřeby si říct o pomoc.
-Tranzit | Saturn | Venuše | Seskvikvadrát | Ve vztahu se v těchto týdnech ukáže chlad nebo nárok, který tíží, a {1} zkoumá, zda vztah stojí na skutečném základě.
-Tranzit | Saturn | Mars | Kvinkunx | Úsilí a odpor okolností se v tomto období nedají srovnat jedním rázným činem a {1} musí rozvrhnout síly tak, aby {1:ho|ji} únava nepřiměla rozdělanou práci vzdát.
-Tranzit | Saturn | Mars | Polosextil | Období přeje pomalé a důkladné práci a co {1} teď staví postupně, vydrží dlouho.
-Tranzit | Saturn | Mars | Polokvadrát | Potlačený vztek se hromadí pod povrchem a {1} snadno vybuchne na někom, kdo za nic nemůže, takže je lepší najít mu bezpečný ventil, třeba pravidelný pohyb.
-Tranzit | Saturn | Mars | Seskvikvadrát | Ambice {1g} v těchto týdnech narazí na lidi, kteří se cítí ohroženi nebo chtějí opak, a v takovém střetu vyhrává trpělivost a sebeovládání, ne zuřivost.
-Tranzit | Saturn | Jupiter | Kvinkunx | Plány na rozvoj a nové povinnosti se v tomto období těžko skládají dohromady a {1} musí průběžně vážit, kde přidat a kde ubrat, aby se {1:nevyčerpal|nevyčerpala}.
-Tranzit | Saturn | Jupiter | Polosextil | Skromná příležitost k růstu přichází v podobě poctivé práce navíc, a když ji {1} vezme vážně, položí základ, který později unese větší plány.
+Tranzit | Saturn | Venuše | Seskvikvadrát | Ve vztahu se v těchto měsících ukáže chlad nebo nárok, který tíží, a {1} zkoumá, zda vztah stojí na skutečném základě.
+Tranzit | Saturn | Mars | Kvinkunx | Úsilí naráží na překážky, které jeden rázný čin neodstraní, a {1} si musí síly rozvrhnout tak, aby {1:ho|ji} únava nepřiměla rozdělanou práci vzdát.
+Tranzit | Saturn | Mars | Polosextil | Vytrvalost {1d} teď pomáhá dotáhnout i náročný úkol krok za krokem a výsledek má trvalou hodnotu.
+Tranzit | Saturn | Mars | Polokvadrát | Nevyslovená zlost se hromadí a snadno se vybije na nesprávném místě, proto se {1d} vyplatí najít jí bezpečný ventil, třeba pravidelný pohyb.
+Tranzit | Saturn | Mars | Seskvikvadrát | Ambice {1g} teď narážejí na lidi, kteří se cítí ohroženi nebo táhnou opačným směrem, a v takových střetech víc zmůže trpělivost a sebeovládání než zlost.
+Tranzit | Saturn | Jupiter | Kvinkunx | Chuť se rozvíjet a nové povinnosti se perou o stejný čas a {1} stále váží, kde přidat a kde ubrat, aby se {1:nevyčerpal|nevyčerpala}.
+Tranzit | Saturn | Jupiter | Polosextil | Příležitost k růstu přichází v podobě poctivé práce navíc, a když ji {1} vezme vážně, položí základ, který později unese větší plány.
 Tranzit | Saturn | Jupiter | Polokvadrát | Netrpělivost s omezeními v práci nebo v penězích sílí a svádí k ukvapené změně, přitom víc pomůže v klidu prověřit, co z dosavadních plánů opravdu nese.
-Tranzit | Saturn | Jupiter | Seskvikvadrát | Co {1} před lety {1:rozjel|rozjela} s velkým nadšením, teď prochází zkouškou, a obstojí jen to, co má krytí v penězích i v síle, zbytek je lepší pustit.
+Tranzit | Saturn | Jupiter | Seskvikvadrát | Plány, které {1} kdysi s nadšením {1:rozjel|rozjela}, narážejí na střízlivý účet. Udržet se vyplatí jen to, co má krytí v penězích i v silách.
 Tranzit | Saturn | Saturn | Kvinkunx | Kolem 12 a 17 let a znovu kolem 42 a 47 let je třeba upravit to, co {1} buduje, protože dosavadní postup už nestačí novým nárokům.
 Tranzit | Saturn | Saturn | Polosextil | Asi dva a půl roku po návratu Saturnu nebo stejně dlouho před dalším se ukazuje, které nové závazky lze vytrvale rozvíjet, a chce to trpělivou práci.
 Tranzit | Saturn | Saturn | Polokvadrát | Zhruba tři až čtyři roky po návratu Saturnu nebo stejně dlouho před dalším sílí tlak upevnit to, co je v životě ještě vratké, a nevyhýbat se odpovědnosti.
@@ -317,9 +317,9 @@ Tranzit | Saturn | Neptun | Polokvadrát | Pochybnosti, zda {1} vůbec dosáhne 
 Tranzit | Saturn | Neptun | Seskvikvadrát | Rozčarování z někoho blízkého nebo z vysněného plánu nutí podívat se na věci, jak opravdu jsou, a právě odtud se dá začít stavět znovu.
 Tranzit | Saturn | Pluto | Kvinkunx | Snaha něco ve svém okolí změnit a tvrdé okolnosti nejdou v tomto období dohromady, takže {1} musí volit, kam vložit omezené síly, a zbytečné boje pustit.
 Tranzit | Saturn | Pluto | Polosextil | Vytrvalost a vnitřní síla se teď dají zúročit v náročném úkolu, pokud {1} soustředí energii na jednu věc a zná míru vlastních možností.
-Tranzit | Saturn | Pluto | Polokvadrát | Ve chvíli úspěchu se ozve vnitřní hlas, který {1a} zpochybňuje, a úkolem je nenechat se jím ani kritikou druhých srazit.
+Tranzit | Saturn | Pluto | Polokvadrát | Pod tlakem okolností se ozve vnitřní hlas, který {1a} zpochybňuje, a úkolem je nenechat se jím ani kritikou druhých srazit a vytrvat v tom, co má smysl.
 Tranzit | Saturn | Pluto | Seskvikvadrát | Překážky v práci nebo v penězích dráždí k zápasu za každou cenu, přitom víc pomůže odstup a odstranění toho, co už dávno neslouží.
-Tranzit | Saturn | Chiron | Kvinkunx | Povinnosti a staré citlivé místo se v tomto období nesnadno slaďují a {1} se učí rozlišovat, za co opravdu odpovídá a co si zbytečně klade za vinu.
+Tranzit | Saturn | Chiron | Kvinkunx | Povinnosti se teď dotýkají starého citlivého místa a {1} se učí rozlišovat, za co opravdu odpovídá a co si zbytečně klade za vinu.
 Tranzit | Saturn | Chiron | Polosextil | Trpělivost se starou bolestí teď přináší výsledek, když {1} přijme radu zkušenějšího a nechá věcem čas, který potřebují.
 Tranzit | Saturn | Chiron | Polokvadrát | Přísný vnitřní soudce se ozývá hlasitěji než obvykle a {1} snadno měří vlastní hodnotu výkonem, ačkoli úleva přijde spíš s laskavějším pohledem na sebe.
 Tranzit | Saturn | Chiron | Seskvikvadrát | Zklamání z role nebo postavení, o které se {1} {1:opíral|opírala}, ukáže, jak křehká je hodnota odvozená zvenčí, a obrací pozornost k vnitřní opoře.
@@ -328,117 +328,117 @@ Tranzit | Saturn | Severní uzel | Polosextil | Vytrvalá práce na tom, co {1a}
 Tranzit | Saturn | Severní uzel | Polokvadrát | Pocit, že cesta k vytouženému cíli je zbytečně zdlouhavá, vyvolává netrpělivost, a právě teď se vyplatí nepolevit v kázni, protože úsilí se začíná sčítat.
 Tranzit | Saturn | Severní uzel | Seskvikvadrát | Vnější povinnosti nebo nároky autorit odvádějí od cesty, kterou {1} považuje za svou, a je třeba hájit čas pro to, co {1:ho|ji} vede dál.
 Tranzit | Saturn | Ascendent | Kvinkunx | Nároky práce nebo okolí nesedí k tomu, jak {1} chce vystupovat, a období žádá dolaďovat vzhled, styl i hranice tak, aby odpovídaly zralejší podobě.
-Tranzit | Saturn | Ascendent | Polosextil | Vztahy, které teď {1} navazuje nebo upevňuje, budou mít trvání, a proto stojí za to volit je vědomě a s ohledem na další roky.
+Tranzit | Saturn | Ascendent | Polosextil | Názory druhých na to, jak {1} působí, teď stojí za vyslechnutí, ale vyplatí se je vážit a nepřebírat bez rozmyslu.
 Tranzit | Saturn | Ascendent | Polokvadrát | Pocit, že {1} stojí mezi lidmi bez opory, sílí a svádí uzavřít se do sebe, přitom pomáhá ozvat se jako první a říct, co potřebuje.
 Tranzit | Saturn | Ascendent | Seskvikvadrát | Dlouholetá vazba nebo spolupráce narazí na otázku, zda ještě odpovídá tomu, kam {1} směřuje, a odpověď je lepší hledat otevřeně než mlčky.
 Tranzit | Saturn | Medium coeli | Kvinkunx | Kariéra a domov si v tomto období kladou požadavky, které nejde splnit současně, a {1} musí průběžně dolaďovat, kolik času dá které straně.
 Tranzit | Saturn | Medium coeli | Polosextil | Uznání v práci přichází za konkrétní výsledky a {1} si teď může ujasnit, jakou laťku si nastaví, aby nebyla vyšší, než unese.
 Tranzit | Saturn | Medium coeli | Polokvadrát | Únava z dosavadního směru a pocit odcizení od blízkých se ozývají, a když {1} omezí přepracování, ukáže se, které cíle jsou ještě živé.
 Tranzit | Saturn | Medium coeli | Seskvikvadrát | Odpovědnost v práci tlačí víc, než se zdá únosné, a {1} zjišťuje, že úcta k sobě i k druhým váží víc než samotný úspěch.
-Tranzit | Uran | Slunce | Kvinkunx | Potřeba změnit kus vlastního života přichází v nevhodnou chvíli a {1} musí hledat, jak nové pojmout, aby {1:neztratil|neztratila} směr, kterým jde.
-Tranzit | Uran | Slunce | Polosextil | Neobvyklé setkání nebo nápad ukáže, že vlastní cestu lze jít i jinak, a záleží na {1d}, zda tomu dá v životě skutečné místo.
+Tranzit | Uran | Slunce | Kvinkunx | Potřeba změnit kus vlastního života přichází v nevhodnou chvíli a {1} hledá, jak změnu zařídit, aby přitom {1:neztratil|neztratila} směr, kterým jde.
+Tranzit | Uran | Slunce | Polosextil | Neobvyklé setkání nebo nápad ukáže, že vlastní cestu lze jít i jinak, a záleží na {1l}, zda tomu dá v životě skutečné místo.
 Tranzit | Uran | Slunce | Polokvadrát | Neklid a chuť vymanit se z toho, co {1a} svazuje, rostou nenápadně, ale vytrvale, a je lepší jim dát vědomý směr než čekat na náhlý výbuch.
 Tranzit | Uran | Slunce | Seskvikvadrát | Okolnosti zvenčí zkoušejí, zda {1} věří tomu, co dělá, a náhlé zvraty ukazují, které z dosavadních cílů jsou skutečně {1:jeho|její}.
 Tranzit | Uran | Měsíc | Kvinkunx | Domov a citové zázemí přestávají vyhovovat a {1} musí pořád dolaďovat, kolik změny a kolik soukromí potřebuje, aby se {1:cítil|cítila} v bezpečí.
 Tranzit | Uran | Měsíc | Polosextil | Pocity, které {1} dosud {1:odsouval|odsouvala}, se hlásí o slovo a dávají chuť zkusit jiný způsob, jak se o sebe postarat.
 Tranzit | Uran | Měsíc | Polokvadrát | Potlačené napětí v rodině nebo ve vztahu vystupuje na povrch a {1} ho potřebuje pojmenovat dřív, než se projeví v prudké reakci.
-Tranzit | Uran | Měsíc | Seskvikvadrát | Blízcí čekají jiný druh péče, než {1} dává, a právě toto tření může vést k vnitřní jistotě, která nezávisí na okolnostech.
+Tranzit | Uran | Měsíc | Seskvikvadrát | Blízcí čekají jinou péči, než {1} dává, a když se s tím rozdílem vyrovná, najde jistotu, která nezávisí na okolnostech.
 Tranzit | Uran | Merkur | Kvinkunx | Nové informace přicházejí rychleji, než je {1} stačí zpracovat, a je potřeba stále upravovat plány a nerozhodovat narychlo.
 Tranzit | Uran | Merkur | Polosextil | Zvědavost se probouzí a nový kontakt nebo obor rozhýbe myšlení, když se mu {1} věnuje soustavně, ne jen v prvním nadšení.
 Tranzit | Uran | Merkur | Polokvadrát | Myšlenky přeskakují a podráždění svádí k unáhleným slovům nebo smlouvám, proto je lepší důležité věci promyslet, až se hlava uklidní.
 Tranzit | Uran | Merkur | Seskvikvadrát | {1} má pocit, že {1:ho|ji} okolí neposlouchá, a sklon říkat věci příliš ostře může rozhovor zablokovat, i když nápad sám je dobrý.
 Tranzit | Uran | Venuše | Kvinkunx | Touha po volnosti ve vztazích a potřeba jistoty si v tomto období odporují a {1} musí hledat, jak dát sobě i partnerovi víc prostoru, aniž by vztah ztratil oporu.
 Tranzit | Uran | Venuše | Polosextil | Neobvyklý vkus, nové přátelství nebo jiný druh zábavy osvěží citový život a ukážou, co {1} od vztahů skutečně chce.
-Tranzit | Uran | Venuše | Polokvadrát | Zaběhnutý vztah nebo způsob utrácení začíná nudit a {1} touží po vzrušení, přitom stojí za to zjistit, co přesně chybí, dřív než věci převrátí.
+Tranzit | Uran | Venuše | Polokvadrát | Zaběhnutý vztah nebo obvyklý způsob, jak {1} hospodaří s penězi, začíná nudit a láká vzrušení, přitom se vyplatí nejdřív zjistit, co přesně chybí, a teprve pak něco měnit.
 Tranzit | Uran | Venuše | Seskvikvadrát | Přitažlivost k někomu velmi odlišnému nebo nečekaný výdaj rozkolísá citovou i finanční rovnováhu a vyplatí se nepodřídit se prvnímu popudu.
 Tranzit | Uran | Mars | Kvinkunx | Chuť jednat po svém a okolnosti, které tomu nepřejí, se v tomto období míjejí, a sílu je třeba stále přizpůsobovat tomu, co situace snese.
-Tranzit | Uran | Mars | Polosextil | Probouzí se chuť vyzkoušet nový sport nebo pracovní postup a {1} má sil na rozdávání, jen je potřeba je vést k cíli.
+Tranzit | Uran | Mars | Polosextil | Probouzí se chuť vyzkoušet nový sport nebo jiný pracovní postup a {1} má dost sil, jen je potřeba zaměřit je k cíli.
 Tranzit | Uran | Mars | Polokvadrát | Netrpělivost s tím, co stojí v cestě, se hromadí a hledá ventil, takže je dobré ji vybíjet pohybem a v jednání s lidmi počítat do deseti.
-Tranzit | Uran | Mars | Seskvikvadrát | Pocit, že musí dokázat svou sílu, svádí {1a} k riskantním krokům a střetům s autoritami, a víc získá klidnou rozhodností než předváděním.
+Tranzit | Uran | Mars | Seskvikvadrát | {1} má pocit, že musí dokázat svou sílu, a láká {1:ho|ji} to k riskantním krokům a střetům s autoritami, víc ale získá klidnou rozhodností než předváděním.
 Tranzit | Uran | Jupiter | Kvinkunx | Chuť rozšířit obzor a stávající možnosti se v tomto období rozcházejí a {1} musí plány na cesty, studium nebo podnikání stále přepočítávat.
 Tranzit | Uran | Jupiter | Polosextil | Setkání s jinou kulturou, názorem nebo vírou otřese zaběhnutým přesvědčením a {1} díky tomu lépe pochopí, kam se chce rozvíjet.
 Tranzit | Uran | Jupiter | Polokvadrát | Optimismus předbíhá rozvahu a láká k sázce na štěstí, takže u peněz a závazků je dobré nechat si rezervu na nečekané.
 Tranzit | Uran | Jupiter | Seskvikvadrát | Dlouhé omezení vyvolá touhu se najednou osvobodit a {1} může v očích okolí působit zbrkle, i když jen dohání, co {1:mu|jí} chybělo.
-Tranzit | Uran | Saturn | Kvinkunx | Zaběhnutý řád a potřeba změny se v tomto období obtížně snášejí a {1} musí znovu a znovu volit, které povinnosti podržet a které uvolnit.
+Tranzit | Uran | Saturn | Kvinkunx | Zaběhnutý řád a potřeba změny se v tomto období špatně snášejí a {1} znovu a znovu volí, které povinnosti si ponechat a kterých se vzdát.
 Tranzit | Uran | Saturn | Polosextil | Strach ze selhání teď povoluje a {1} vidí, že některá omezení si {1:udržoval|udržovala} {1:sám|sama}, což otevírá cestu dál.
 Tranzit | Uran | Saturn | Polokvadrát | Omezení, která dřív šla snést, začínají dusit, a je moudré ověřit si, které z nich mají smysl, dřív než {1} odhodí všechno najednou.
-Tranzit | Uran | Saturn | Seskvikvadrát | Dosavadní jistoty se otřesou a {1} musí přehodnotit část svých názorů, přičemž obstojí to, co mělo skutečný základ.
-Tranzit | Uran | Uran | Kvinkunx | Kolem 35 a 49 let se ozve nespokojenost s tím, jak {1} žije, a je třeba dolaďovat, kolik svobody si v dané životní situaci může dovolit.
+Tranzit | Uran | Saturn | Seskvikvadrát | Dosavadní jistoty se otřásají a {1} rozpoznává, na čem opravdu stojí a co {1:držel|držela} jen ze zvyku.
+Tranzit | Uran | Uran | Kvinkunx | Kolem 35 a 49 let se ozve nespokojenost s tím, jak {1} žije, a postupně hledá, kolik svobody si může dovolit, aniž by {1:rozbil|rozbila} to, na čem {1:mu|jí} záleží.
 Tranzit | Uran | Uran | Polosextil | Kolem 7 a 77 let se probouzí potřeba dělat věci po svém, poprvé jako první krůčky k samostatnosti, podruhé jako chuť zkusit něco nového.
 Tranzit | Uran | Uran | Polokvadrát | Kolem 10 až 11 let a znovu kolem 73 let sílí neklid a touha vymanit se z pravidel, která {1} dosud {1:přijímal|přijímala} bez otázek.
 Tranzit | Uran | Uran | Seskvikvadrát | Kolem 31 a 52 let tlačí potřeba změny na dosavadní způsob života a {1} se musí rozhodnout, co z ní promítne do skutečných činů.
 Tranzit | Uran | Neptun | Kvinkunx | Nové myšlenky a dosavadní ideály se v tomto období míjejí a {1} musí stále prověřovat, kterou představu přijmout za svou a kterou nechat plavat.
-Tranzit | Uran | Neptun | Polosextil | Zájem o duchovní nebo umělecké věci ožívá a {1} objevuje, že zaběhnutý pohled na svět nestačí, což otevírá cestu k novému poznání.
+Tranzit | Uran | Neptun | Polosextil | Zájem o duchovní nebo umělecké věci ožívá a {1} zjišťuje, že dosavadní pohled na svět {1:mu|jí} nestačí a chce poznat víc.
 Tranzit | Uran | Neptun | Polokvadrát | Neklid se mísí s touhou utéct od těžkostí a je třeba hlídat, aby úlevu nepřinášelo něco, co {1a} nakonec ještě víc svazuje.
 Tranzit | Uran | Neptun | Seskvikvadrát | Nová myšlenka nebo učení může {1a} pohltit víc, než je zdravé, a vyplatí se zkoušet je v praxi dřív, než jim podřídí život.
 Tranzit | Uran | Pluto | Kvinkunx | Touha osvobodit se a hluboké vnitřní vazby se v tomto období neslučují a {1} musí postupně hledat, jak změnit život bez nevratných kroků.
-Tranzit | Uran | Pluto | Polosextil | Lepší porozumění vlastním hlubokým pohnutkám teď umožňuje vědomou změnu a hodí se k tomu rozhovor s odborníkem nebo soustavné sebepoznání.
+Tranzit | Uran | Pluto | Polosextil | {1} teď lépe chápe, co {1:ho|ji} v hloubi pohání, a může díky tomu něco vědomě změnit. Pomůže rozhovor s odborníkem nebo soustavné sebepoznávání.
 Tranzit | Uran | Pluto | Polokvadrát | Odpor vůči tomu, aby {1a} kdokoli ovládal, sílí a může vést k prudkému vzdoru, a víc pomůže pochopit, odkud se ta síla bere.
-Tranzit | Uran | Pluto | Seskvikvadrát | Ve skupině přátel nebo kolegů se probudí žárlivost či boj o vliv a {1} pozná, které vlastní pocity {1:ho|ji} brzdí v navazování užitečných vazeb.
+Tranzit | Uran | Pluto | Seskvikvadrát | Ve skupině přátel nebo kolegů se probudí žárlivost či boj o vliv a {1} pozná, které vlastní pocity {1:mu|jí} brání dobře vycházet s lidmi.
 Tranzit | Uran | Chiron | Kvinkunx | Potřeba žít po svém a staré citlivé místo se v tomto období obtížně slaďují a {1} musí hledat, kde je vzdor zdravý a kde jen chrání před bolestí.
 Tranzit | Uran | Chiron | Polosextil | Nečekaný podnět ukáže jiný pohled na starou bolest a {1} může objevit, že právě odlišnost, kterou dřív {1:skrýval|skrývala}, je {1:jeho|její} silou.
 Tranzit | Uran | Chiron | Polokvadrát | Neklid a chuť přetrhat vazby sílí, a dřív než {1} udělá prudký krok, vyplatí se zjistit, zda neutíká před vlastní zranitelností.
 Tranzit | Uran | Chiron | Seskvikvadrát | Střet s autoritou nebo pravidly otevře staré zranění a {1} se učí odlišit tvořivý odpor od vzdoru, který zbývá z dávných let.
 Tranzit | Uran | Severní uzel | Kvinkunx | Nečekané podněty se v tomto období nehodí k tomu, kam {1} dlouhodobě míří, a je potřeba volit, které změny cestu posunou a které jen rozptylují.
-Tranzit | Uran | Severní uzel | Polosextil | Starý sen se znovu připomene a {1} může zjistit, že překážky, kterým {1:věřil|věřila}, už neplatí, a stačí se k němu natáhnout.
+Tranzit | Uran | Severní uzel | Polosextil | Starý sen se znovu připomene a {1} může zjistit, že překážky, které {1:považoval|považovala} za nepřekonatelné, už neplatí, a stačí se k němu natáhnout.
 Tranzit | Uran | Severní uzel | Polokvadrát | Netrpělivost s tím, jak pomalu se blíží vytoužený cíl, svádí k odbočkám, a víc pomůže pustit vžitá přesvědčení o tom, co je nemožné.
-Tranzit | Uran | Severní uzel | Seskvikvadrát | Náhlá změna okolností postaví do cesty volbu mezi pohodlným starým a nejistým novým a {1} nemusí splnit sen přesně tak, jak si ho {1:představoval|představovala}.
+Tranzit | Uran | Severní uzel | Seskvikvadrát | Náhlá změna okolností staví {1a} před volbu mezi pohodlným starým a nejistým novým, a sen se možná splní jinak, než si ho {1:představoval|představovala}.
 Tranzit | Uran | Ascendent | Kvinkunx | Chuť vystupovat jinak než dosud se v tomto období nehodí k tomu, co čeká okolí, a {1} musí dolaďovat, kolik ze sebe ukáže a kde.
 Tranzit | Uran | Ascendent | Polosextil | Mezi sousedy, přáteli nebo kolegy se objeví podnět, který přinese víc volnosti, a stačí ho přijmout bez obav z toho, jak to bude vypadat.
-Tranzit | Uran | Ascendent | Polokvadrát | Dosavadní maska začíná {1a} dusit a ukázat se opravdověji chce odvahu, i když to znamená vzdát se části pohodlí.
-Tranzit | Uran | Ascendent | Seskvikvadrát | Nečekané setkání nebo změna v blízkém okolí naruší zaběhnutý způsob života a {1} zjistí, které vazby stojí za obnovu.
+Tranzit | Uran | Ascendent | Polokvadrát | Dosavadní způsob, jak se {1} ukazuje lidem, začíná být těsný, a ukázat se opravdověji vyžaduje odvahu, i když to znamená vzdát se části pohodlí.
+Tranzit | Uran | Ascendent | Seskvikvadrát | Nečekané setkání nebo změna v blízkém okolí naruší zaběhnutý způsob života a {1} zjistí, kterých vztahů si opravdu cení.
 Tranzit | Uran | Medium coeli | Kvinkunx | Touha po vlastní cestě v práci se v tomto období nehodí k nárokům rodiny nebo zaměstnání a {1} musí obojí pořád znovu vyvažovat.
 Tranzit | Uran | Medium coeli | Polosextil | V práci se otevírá možnost změnit směr tak, aby lépe odpovídal tomu, co {1a} baví, a vyplatí se ji využít s jasným cílem, ne jen ze zvědavosti.
-Tranzit | Uran | Medium coeli | Polokvadrát | Roky přizpůsobování cizím očekáváním se hlásí o slovo a {1a} láká všechno odhodit, přitom je lepší změnu připravit a nejednat naslepo.
+Tranzit | Uran | Medium coeli | Polokvadrát | Potřeba žít a pracovat po svém už {1a} nenechá v klidu a láká {1:ho|ji} všechno naráz zahodit, lepší je ale změnu připravit a nejednat naslepo.
 Tranzit | Uran | Medium coeli | Seskvikvadrát | Autorita v práci nebo rodinné očekávání se staví proti tomu, jak chce {1} žít, a odstup od nich je možný bez spálení mostů.
-Tranzit | Neptun | Slunce | Kvinkunx | Vlastní cíle a nejasné okolnosti se v tomto období míjejí a {1} musí směr pořád upřesňovat a dbát na odpočinek, když síly ubývají.
-Tranzit | Neptun | Slunce | Polosextil | Zájem o blízké a ochota pomáhat sílí a {1} poznává, kolik pro {1:něj|ni} znamenají přátelé, i když vlastní prospěch ustoupí stranou.
+Tranzit | Neptun | Slunce | Kvinkunx | Cíl, za kterým {1} jde, se rozmazává pod rukama, a vyplatí se ho průběžně upřesňovat a dopřát si odpočinek, když síly ubývají.
+Tranzit | Neptun | Slunce | Polosextil | {1} ochotně pomáhá tam, kde je to potřeba, a v péči o druhé i v duchovním hledání nachází víc uspokojení než v osobním úspěchu.
 Tranzit | Neptun | Slunce | Polokvadrát | Někdo, ke komu {1} {1:vzhlížel|vzhlížela}, ukáže lidskou slabost, a právě to {1:ho|ji} vede k tomu, aby si vlastní směr {1:hledal sám|hledala sama}.
 Tranzit | Neptun | Slunce | Seskvikvadrát | Pochybnosti o tom, kam vlastně směřuje, {1a} oslabují v rozhodování, a lepší než velký obrat je ověřovat si krok za krokem, co platí.
 Tranzit | Neptun | Měsíc | Kvinkunx | Citové potřeby a nejasná situace doma se v tomto období obtížně slaďují a {1} musí pořád rozlišovat, co je vlastní pocit a co nálada okolí.
 Tranzit | Neptun | Měsíc | Polosextil | Citlivost na nálady druhých roste a {1} vycítí, co se v lidech odehrává, jen je dobré vybírat si společnost, která {1:ho|ji} nevyčerpává.
 Tranzit | Neptun | Měsíc | Polokvadrát | Tušení jsou silná, ale mohou klamat, a {1} by {1:měl|měla} důležité kroky doma i ve vztazích opírat také o ověřená fakta.
-Tranzit | Neptun | Měsíc | Seskvikvadrát | Někdo blízký se zdá ztělesněním všech přání, a když se ukáže obyčejnější, pomůže soucit víc než zklamání.
+Tranzit | Neptun | Měsíc | Seskvikvadrát | {1} vidí někoho blízkého v růžovějším světle, než odpovídá skutečnosti, a když se iluze rozplyne, pomůže spíš soucit než zklamání.
 Tranzit | Neptun | Merkur | Kvinkunx | Rozum a intuice si v tomto období nerozumějí a {1} musí stále přepínat mezi přesnou prací a tím, co jen tuší, aby se {1:nedopouštěl|nedopouštěla} chyb.
 Tranzit | Neptun | Merkur | Polosextil | Jemné postřehy se teď dají dobře předat druhým a {1} najde slova pro to, co dosud jen {1:cítil|cítila}.
 Tranzit | Neptun | Merkur | Polokvadrát | Nedotažené úvahy se teď vymstí zmatkem, a než {1} podepíše něco důležitého, vyplatí se věc nechat uležet.
 Tranzit | Neptun | Merkur | Seskvikvadrát | Co {1} čte, poslouchá a sleduje, v {1:něm|ní} silně doznívá, a proto je dobré pečlivě volit, čím se mysl sytí.
-Tranzit | Neptun | Venuše | Kvinkunx | Představa o lásce a skutečný vztah se v tomto období rozcházejí a {1} musí pořád upravovat očekávání, aby {1:viděl|viděla} druhého takového, jaký je.
-Tranzit | Neptun | Venuše | Polosextil | Snivá nálada podporuje tvořivost a umělecké sklony, jen je potřeba dát jim aspoň nějaký praktický rámec.
+Tranzit | Neptun | Venuše | Kvinkunx | Vysněný obraz lásky a skutečný partner se k sobě úplně nehodí, a {1} se učí vidět druhého takového, jaký je, a podle toho upravit očekávání.
+Tranzit | Neptun | Venuše | Polosextil | Krása, hudba a umění {1a} teď víc oslovují a stojí za to dát té inspiraci pevný tvar, ať už vlastní tvorbou, nebo úpravou domova.
 Tranzit | Neptun | Venuše | Polokvadrát | Pochybnosti o vlastní hodnotě svádějí ke vztahu nebo výdajům, které nic nevracejí, a období učí pustit to, co {1a} vyčerpává.
 Tranzit | Neptun | Venuše | Seskvikvadrát | Okouzlení někým nebo něčím zastírá skutečnost a {1} by si {1:měl|měla} před rozhodnutím o vztahu či penězích nechat poradit od někoho střízlivého.
 Tranzit | Neptun | Mars | Kvinkunx | Chuť prosadit se a ubývající síly si v tomto období odporují a {1} musí volit úkoly, v nichž záleží víc na vytrvalosti a ohleduplnosti než na rychlosti.
-Tranzit | Neptun | Mars | Polosextil | Úsilí jde snáz, když slouží něčemu většímu než vlastnímu prospěchu, třeba pomoci komunitě nebo vedení druhých.
+Tranzit | Neptun | Mars | Polosextil | Úsilí jde snáz, když slouží něčemu většímu než vlastnímu prospěchu, třeba společné věci nebo pomoci druhým, při níž {1} nemusí stát v popředí.
 Tranzit | Neptun | Mars | Polokvadrát | Nejasné okolnosti nebo cizí zájmy mohou {1a} vtáhnout do situace, kde jedná naslepo, a vyplatí se ověřit si, o co jde, než se do čehokoli pustí.
-Tranzit | Neptun | Mars | Seskvikvadrát | Hněv, který {1} nedá najevo, se obrací v únavu nebo skrytý odpor, a pomáhá vložit energii do pohybu, který neklade velké nároky na výkon.
+Tranzit | Neptun | Mars | Seskvikvadrát | Hněv, který {1} nedá najevo, se snadno mění v únavu nebo skrytý odpor, a pomáhá vybít ho v klidném pohybu, který nežene k výkonu.
 Tranzit | Neptun | Jupiter | Kvinkunx | Víra a zkušenost si v tomto období odporují a {1} musí pořád přehodnocovat, čemu věřit, aniž by {1:ztratil|ztratila} půdu pod nohama.
 Tranzit | Neptun | Jupiter | Polosextil | Touha porozumět hlubšímu smyslu věcí přivádí k duchovnímu nebo filozofickému studiu, které obohatí i střízlivé myšlení.
-Tranzit | Neptun | Jupiter | Polokvadrát | Netrpělivost s všedními omezeními svádí k únikům do snů o lepším životě, a víc přinese hledat možnosti ve skutečné situaci.
+Tranzit | Neptun | Jupiter | Polokvadrát | Netrpělivost se všedními omezeními svádí k únikům do snů o lepším životě, a víc přinese hledat možnosti ve skutečné situaci.
 Tranzit | Neptun | Jupiter | Seskvikvadrát | Dosavadní přesvědčení narazí na zkušenost, kterou neumí vysvětlit, a {1} se učí přijmout, že ne na všechno existuje jistá odpověď.
-Tranzit | Neptun | Saturn | Kvinkunx | Povinnosti a potřeba ztišení se v tomto období navzájem ruší a {1} musí stále hledat, jak do pevného řádu vpustit i něco krásného.
-Tranzit | Neptun | Saturn | Polosextil | Skutečnost a ideál se dají v klidu porovnat a {1} vidí, co z toho, kým chce být, lze postupně vnést do svých povinností.
+Tranzit | Neptun | Saturn | Kvinkunx | Pevný řád a povinnosti nenechávají dost místa pro ticho a krásu a {1} hledá, jak je vpravit do všedních dní, aniž by práce utrpěla.
+Tranzit | Neptun | Saturn | Polosextil | Je čas v klidu srovnat, jak život skutečně vypadá a jak by {1} {1:chtěl|chtěla}, aby vypadal. Z rozdílu se dají vybrat kroky, které jdou udělat hned.
 Tranzit | Neptun | Saturn | Polokvadrát | Pevný rozvrh, který dřív dával jistotu, začíná dusit, a podráždění z drobností prozrazuje, že je třeba do dne vpustit víc volnosti.
 Tranzit | Neptun | Saturn | Seskvikvadrát | Pocit, že se pevná půda pod nohama drolí, je hlavně věcí nálady a {1} ho zvládne, když se drží jednoduchých a ověřitelných kroků.
-Tranzit | Neptun | Uran | Kvinkunx | Touha být {1:svůj|svá} a potřeba někam patřit se v tomto období rozcházejí a {1} musí stále hledat, kolik ze své jinakosti podržet.
-Tranzit | Neptun | Uran | Polosextil | Zájem o neobvyklé stavy mysli a způsoby vnímání ožívá a {1} poznává, že život má hlubší rozměr, než dosud {1:znal|znala}.
-Tranzit | Neptun | Uran | Polokvadrát | Pocit, že mezi vrstevníky nezapadá, {1a} bolí víc než obvykle, a je třeba dávat pozor, kde hledá úlevu a společenství.
-Tranzit | Neptun | Uran | Seskvikvadrát | Náhlé změny nálad a názorů rozkolísají rozhodování a {1} by se {1:neměl|neměla} vázat k ničemu, co vzniklo v jednom vzepětí.
+Tranzit | Neptun | Uran | Kvinkunx | Chuť jít vlastní cestou se přetahuje s touhou někam patřit a {1} opakovaně zkouší, kolik ze své svéráznosti si podržet a kde povolit.
+Tranzit | Neptun | Uran | Polosextil | Láká {1a} poznávat duchovní nauky, meditaci nebo astrologii a nachází v nich rozměr života, který dosud {1:míjel|míjela}.
+Tranzit | Neptun | Uran | Polokvadrát | Nečekané odhalení otřese tím, jak {1} dosud {1:viděl|viděla} sebe nebo svět, a lepší než před ním utíkat je dát novému pohledu čas, aby se usadil.
+Tranzit | Neptun | Uran | Seskvikvadrát | Vnitřní neklid hází rozhodováním sem a tam a {1} by se {1:neměl|neměla} vázat k ničemu, co vzniklo v jednom vzepětí.
 Tranzit | Neptun | Neptun | Kvinkunx | Kolem 69 let je třeba znovu dolaďovat, čemu {1} věnuje čas a víru, a smířit dosavadní ideály s tím, co život skutečně přinesl.
 Tranzit | Neptun | Neptun | Polosextil | Kolem 14 let se poprvé otevírá svět snů a ideálů za hranicí rodiny a s ním i první otázky, čemu věřit.
 Tranzit | Neptun | Neptun | Polokvadrát | Kolem 21 let se mladické sny střetávají se skutečností a je dobré se ptát, které z nich jsou ještě živé a možné.
 Tranzit | Neptun | Neptun | Seskvikvadrát | Kolem 62 let se sny a ideály znovu hlásí o slovo a {1} zvažuje, co z dávných tužeb chce ještě naplnit a s čím se rozloučit.
-Tranzit | Neptun | Pluto | Kvinkunx | Vnitřní proměna a touha po klidu se v tomto období míjejí a {1} musí znovu a znovu přijímat, že některé věci nemá ve své moci.
-Tranzit | Neptun | Pluto | Polosextil | Staré jistoty pomalu odcházejí a {1} se k novému začátku dostane nejsnáz, když se jich nebude křečovitě držet.
-Tranzit | Neptun | Pluto | Polokvadrát | Představa utéct od všeho a začít jinde láká, ale smysl má spíš hledat, jak těžkosti nést a co z nich vyrůstá.
-Tranzit | Neptun | Pluto | Seskvikvadrát | Snaha mít všechno pod kontrolou naráží na okolnosti, které řídit nejde, a vyplatí se hledat duchovní oporu, která snese i nejistotu.
+Tranzit | Neptun | Pluto | Kvinkunx | Hluboké vnitřní změny nejdou uspěchat a {1} se opakovaně učí přijmout, že na všechno nestačí vlastní vůle.
+Tranzit | Neptun | Pluto | Polosextil | Lidé narození zhruba po roce 1915 toto období nezažijí. Starší ročníky ho prožily v dětství, kdy se kolem nich pomalu měnil známý svět.
+Tranzit | Neptun | Pluto | Polokvadrát | Lidé narození zhruba po roce 1930 toto období nezažijí a starší ročníky ho prožily už v raném dětství.
+Tranzit | Neptun | Pluto | Seskvikvadrát | {1} naráží na okolnosti, se kterými silou nepohne, a učí se hledat v nich smysl a oporu ve víře, ne v kontrole.
 Tranzit | Neptun | Chiron | Kvinkunx | Potřeba splynout s druhými a nutnost chránit vlastní hranice se v tomto období míjejí a {1} musí pořád rozlišovat, čí bolest nese.
 Tranzit | Neptun | Chiron | Polosextil | Sny, představivost nebo tvořivá činnost nabízejí nový přístup ke staré bolesti, pokud {1} dá svým vnitřním obrazům prostor a podobu.
-Tranzit | Neptun | Chiron | Polokvadrát | Střet s druhými {1a} zraňuje víc než obvykle a svádí ustoupit nebo hrát roli oběti, přitom pomáhá klidně říct, co potřebuje.
+Tranzit | Neptun | Chiron | Polokvadrát | Střety s druhými teď {1a} zraňují víc než obvykle a svádějí k ústupu nebo k roli oběti, přitom víc pomůže klidně říct, co potřebuje.
 Tranzit | Neptun | Chiron | Seskvikvadrát | Citlivost na cizí trápení stoupá a {1} snadno uvěří komukoli, kdo slibuje úlevu, proto je dobré nabídky pomoci prověřovat.
-Tranzit | Neptun | Severní uzel | Kvinkunx | Pohodlí známého a volání nového směru se v tomto období nedají snadno sladit a {1} musí krok za krokem zkoušet, kudy vede {1:jeho|její} cesta.
-Tranzit | Neptun | Severní uzel | Polosextil | Víra v to, co dává životu smysl, pomáhá překonat strach z neznáma, a {1} se může rozhodnout i bez jistoty, že všechno vyjde.
+Tranzit | Neptun | Severní uzel | Kvinkunx | Kam {1} v životě míří, se teď halí do mlhy, a cestu je lepší ohledávat postupně než sázet na jedno velké rozhodnutí.
+Tranzit | Neptun | Severní uzel | Polosextil | Na cestě, která {1a} láká, se objevují lidé se stejnými duchovními nebo uměleckými zájmy, a jejich společnost dodává odvahu jít dál.
 Tranzit | Neptun | Severní uzel | Polokvadrát | Lákavá představa snadné cesty odvádí od náročnějšího, ale smysluplného směru, a {1} by {1:měl|měla} rozlišit, co je útěk a co volba.
-Tranzit | Neptun | Severní uzel | Seskvikvadrát | Rozhodnutí přestavět život podle vlastní cesty přináší osamělost a strach a oporou je důvěra, že tato cesta je pro {1a} právě teď správná.
+Tranzit | Neptun | Severní uzel | Seskvikvadrát | Nejistota v tom, kam {1} směřuje, svádí svěřit rozhodnutí někomu, kdo slibuje jednoduché odpovědi, a vyplatí se dobře prověřit, komu důvěřuje.
 Tranzit | Neptun | Ascendent | Kvinkunx | To, jak {1} působí na okolí, a to, jak se {1:sám|sama} cítí, se v tomto období rozcházejí, a vlastní projev je třeba průběžně dolaďovat.
 Tranzit | Neptun | Ascendent | Polosextil | Citlivost na pocity druhých roste a {1} snáz navazuje jemné porozumění, jen je dobré hlídat, aby se v cizích náladách {1:neztratil|neztratila}.
 Tranzit | Neptun | Ascendent | Polokvadrát | Zažité způsoby, jak se ukázat světu, přestávají fungovat a {1} se cítí bezbranně, ale právě tak vzniká prostor pro opravdovější podobu.
@@ -447,9 +447,9 @@ Tranzit | Neptun | Medium coeli | Kvinkunx | Pracovní ambice a touha dělat ně
 Tranzit | Neptun | Medium coeli | Polosextil | Nový cíl v práci, který okolí připadá nepraktický, může dát životu skutečný smysl, pokud ho {1} spojí s rozumným plánem.
 Tranzit | Neptun | Medium coeli | Polokvadrát | Pochybnosti, zda dosavadní práce má smysl, sílí a ztěžují hájit vlastní postoj, a pomáhá nepodlehnout cizím představám o tom, co je správné.
 Tranzit | Neptun | Medium coeli | Seskvikvadrát | Rozčarování z kariéry vede k otázce, kým {1} vlastně chce být, a je dobré nechat nový sen dozrát, než se změní všechno najednou.
-Tranzit | Pluto | Slunce | Kvinkunx | Snaha prosadit se a okolnosti, které vyžadují ustoupit, se v tomto období nedají snadno sladit a {1} musí opakovaně hledat, co z dosavadní role pustit.
+Tranzit | Pluto | Slunce | Kvinkunx | Okolnosti žádají ústupky právě tam, kde by se {1} {1:rád prosadil|ráda prosadila}, a tak opakovaně zkoumá, co z dosavadní role může pustit.
 Tranzit | Pluto | Slunce | Polosextil | Odhodit něco falešného z vlastní role teď přináší úlevu a {1} zjišťuje, že bez přetvářky má víc síly, než {1:čekal|čekala}.
-Tranzit | Pluto | Slunce | Polokvadrát | Vnitřní tlak zkouší, jak pevně {1} stojí za tím, kým je, a dráždí ctižádost až ke sporům o vliv, kterým se vyplatí včas ubrat na ostrosti.
+Tranzit | Pluto | Slunce | Polokvadrát | Vnitřní tlak prověřuje, jak pevně {1} stojí za tím, kým je, a ctižádost snadno přeroste ve spor o vliv, kterému se dá předejít klidnějším tónem.
 Tranzit | Pluto | Slunce | Seskvikvadrát | Střet s nadřízeným nebo jinou silnou osobností vyvolá prudší reakci, než si situace žádá, a {1} se v něm učí rozeznat, kde brání sebe a kde jen svou pýchu.
 Tranzit | Pluto | Měsíc | Kvinkunx | To, o co se {1} citově opírá, přestává sedět novým okolnostem, a místo jednoho velkého rozhodnutí přichází řada postupných úprav doma i v blízkých vztazích.
 Tranzit | Pluto | Měsíc | Polosextil | Upřímnější pohled na vlastní city a rodinné zvyky přináší užitek, jen když {1} najde odvahu pojmenovat, co doma dlouho zůstávalo nevyslovené.
@@ -457,8 +457,8 @@ Tranzit | Pluto | Měsíc | Polokvadrát | Staré citové reakce se vracejí s n
 Tranzit | Pluto | Měsíc | Seskvikvadrát | V blízkém vztahu se rozehrává skrytý zápas o převahu a {1} reaguje prudčeji, než situace žádá, takže víc pomůže otevřeně říct, co {1:ho|ji} zraňuje.
 Tranzit | Pluto | Merkur | Kvinkunx | Přesvědčení, o která se {1} dlouho {1:opíral|opírala}, přestávají odpovídat tomu, co zažívá, a myšlení se přestavuje kus po kuse, s každou novou zkušeností.
 Tranzit | Pluto | Merkur | Polosextil | Hloubavá mysl teď dokáže proniknout k jádru otázky, pokud jí {1} dopřeje soustředěné studium místo povrchních rozhovorů.
-Tranzit | Pluto | Merkur | Polokvadrát | Myšlenky se točí kolem jedné věci a v debatách roste chuť přesvědčit druhé za každou cenu, přitom hlavě uleví soustředěná činnost, třeba běh nebo ruční práce.
-Tranzit | Pluto | Merkur | Seskvikvadrát | Spor o pravdu doma nebo v práci odhalí, kde {1} drží názor jen proto, aby {1:nemusel|nemusela} ustoupit, a nabízí příležitost myšlení poctivě přestavět.
+Tranzit | Pluto | Merkur | Polokvadrát | Myšlenky se točí kolem jedné věci a v debatách sílí chuť přesvědčit druhé za každou cenu, přitom spor často rozsoudí až poctivé ověření faktů.
+Tranzit | Pluto | Merkur | Seskvikvadrát | Spor o pravdu doma nebo v práci odhalí, kde {1} drží názor jen proto, aby {1:nemusel|nemusela} ustoupit, a je to dobrá chvíle myšlení poctivě přestavět.
 Tranzit | Pluto | Venuše | Kvinkunx | Co {1} od lásky a od peněz čeká, se nekryje s tím, co skutečně přichází, a vztahy i rozpočet žádají opakované dolaďování bez přehnaných gest.
 Tranzit | Pluto | Venuše | Polosextil | Ve známém vztahu nebo přátelství se otevírá hlubší vrstva citu, která se ukáže, když {1} odloží zvyk a mluví o tom, co pro {1:něj|ni} skutečně má cenu.
 Tranzit | Pluto | Venuše | Polokvadrát | Silná přitažlivost nebo touha lpět na tom, co {1} má, se hlásí naléhavě, a s důležitým citovým rozhodnutím je rozumné počkat, až první vášeň opadne.
@@ -470,41 +470,41 @@ Tranzit | Pluto | Mars | Seskvikvadrát | Soupeření v práci nebo v okolí př
 Tranzit | Pluto | Jupiter | Kvinkunx | Vidina velkého úspěchu a skutečné možnosti se rozcházejí, a když {1} plány průběžně krotí, nevznikne z nich závazek, který by nešel unést.
 Tranzit | Pluto | Jupiter | Polosextil | Spolupráce s lidmi, kteří sdílejí podobné ideály, otevírá cestu k rozvoji v práci nebo ve studiu, a výsledek roste s tím, kolik vytrvalosti do ní {1} vloží.
 Tranzit | Pluto | Jupiter | Polokvadrát | Sebejistota roste rychleji než opora pro ni a svádí k přeceňování sil, takže každý větší slib nebo výdaj stojí za druhé zvážení.
-Tranzit | Pluto | Jupiter | Seskvikvadrát | Přesvědčení o vlastní pravdě budí odpor u vlivných lidí nebo institucí a dál vede ochota ke kompromisu a pochopení, že i cizí cíle mají svou váhu.
+Tranzit | Pluto | Jupiter | Seskvikvadrát | Neochvějné přesvědčení o vlastní pravdě narazí na odpor vlivných lidí nebo úřadů a dál pomůže najít s nimi společnou řeč.
 Tranzit | Pluto | Saturn | Kvinkunx | Zavedený řád, na kterém {1} staví, už neodpovídá novým okolnostem, a přestavba jde jen postupně, s ochotou vzdát se jistot, které spíš svazují.
-Tranzit | Pluto | Saturn | Polosextil | Trpělivost a schopnost vystačit s málem teď pomáhají pomalu, ale trvale upevnit to, co {1} buduje, pokud se nenechá odradit nenápadným tempem.
+Tranzit | Pluto | Saturn | Polosextil | Je dobrá doba připravit si zázemí na horší časy, třeba úspory nebo pevný denní řád, a co {1} takto zajistí, vydrží.
 Tranzit | Pluto | Saturn | Polokvadrát | Okolnosti tlačí k ústupkům, které {1} dělat nechce, a urputný odpor bere síly, zatímco poctivé prověření vlastních zásad ukáže, co stojí za obranu.
 Tranzit | Pluto | Saturn | Seskvikvadrát | Autority, o které se {1} {1:opíral|opírala}, ukazují slabiny, a pevnější oporou se stávají zásady, za kterými si stojí i bez cizího souhlasu.
 Tranzit | Pluto | Uran | Kvinkunx | Proměny ve společnosti, které zasahují celé ročníky, nutí {1a} znovu a znovu upravovat plány i představu o tom, kam {1:ho|ji} život vede.
 Tranzit | Pluto | Uran | Polosextil | Spolu s vrstevníky {1} objevuje nové obory a způsoby práce a největší užitek přinesou ty, do kterých se pustí s chutí se něco skutečně naučit.
 Tranzit | Pluto | Uran | Polokvadrát | Tlak doby na změnu se setkává s vnitřní nechutí měnit cokoli, a právě strnulost teď škodí víc než odvaha zkusit jinou cestu.
 Tranzit | Pluto | Uran | Seskvikvadrát | Otřesy ve společnosti, které prožívají i vrstevníci, zpochybňují dosavadní jistoty, a {1} se osvobodí spíš tím, že změní pohled na sebe, než vzdorem proti všemu.
-Tranzit | Pluto | Neptun | Kvinkunx | Za běžný lidský život tento aspekt nenastává, protože Pluto by se k němu dostal až kolem opozice ke svému místu v radixu nebo později, a prakticky nemá význam.
+Tranzit | Pluto | Neptun | Kvinkunx | Toto období přichází nejdřív kolem devadesáti pěti let a lidé narození po polovině minulého století ho nezažijí vůbec.
 Tranzit | Pluto | Neptun | Polosextil | Spolu s celými ročníky se prohlubuje zájem o smysl života a {1} hledá, které ideály {1:mu|jí} ještě opravdu patří.
 Tranzit | Pluto | Neptun | Polokvadrát | Rozpadá se část ideálů, které sdílela celá generace, a obstojí jen ty, které jsou {1:jeho|její} vlastní.
-Tranzit | Pluto | Neptun | Seskvikvadrát | Aspekt přichází jen ve velmi vysokém věku, pokud vůbec, a pak učí smířit se s odchodem staré doby a hledat oporu ve vnitřní víře.
-Tranzit | Pluto | Pluto | Kvinkunx | Mezi trigonem kolem padesáti let a opozicí ve vysokém věku přichází kvinkunx, kdy {1} přizpůsobuje tempo i nároky tomu, co už nejde ovládat jako dřív.
-Tranzit | Pluto | Pluto | Polosextil | V mládí, ještě před sextilem kolem pětadvaceti let, {1} s vrstevníky poprvé tuší vlastní sílu a stojí za to ji obrátit k učení, ne ke vzdoru.
-Tranzit | Pluto | Pluto | Polokvadrát | Několik let před sextilem, podle ročníku na prahu dospělosti, sílí potřeba vymanit se z cizí kontroly a {1} zjišťuje, kolik odpovědnosti s tím přichází.
-Tranzit | Pluto | Pluto | Seskvikvadrát | Několik let po trigonu, který přichází kolem padesáti let, se ozve tlak pustit role a jistoty, které už nejsou potřeba, a život zjednodušit.
+Tranzit | Pluto | Neptun | Seskvikvadrát | Až v hlubokém stáří se {1} smiřuje s odchodem starého světa a oporu hledá ve vnitřní víře. Lidé narození po polovině minulého století toto období nezažijí.
+Tranzit | Pluto | Pluto | Kvinkunx | Kolem sedmdesátky, u mladších ročníků i později, {1} přizpůsobuje tempo i nároky tomu, co už nejde ovládat jako dřív.
+Tranzit | Pluto | Pluto | Polosextil | V dospívání, mezi dvanáctým a dvacátým rokem, {1} s vrstevníky poprvé tuší vlastní sílu, kterou je dobré obrátit k učení, ne ke vzdoru.
+Tranzit | Pluto | Pluto | Polokvadrát | Kolem dvacítky, u některých ročníků až před třicítkou, sílí potřeba vymanit se z cizí kontroly a {1} zjišťuje, kolik odpovědnosti s tím přichází.
+Tranzit | Pluto | Pluto | Seskvikvadrát | Kolem šedesátky, u mladších ročníků později, se ozve tlak pustit role a jistoty, které už nejsou potřeba, a život zjednodušit.
 Tranzit | Pluto | Chiron | Kvinkunx | Hluboké síly, které tlačí na citlivé místo, nejde zvládnout jedním rozhodnutím, a {1} hledá rytmus, v němž unese zranitelnost a přitom žije běžný život.
 Tranzit | Pluto | Chiron | Polosextil | Zkušenost s vlastní bolestí se teď dá nenápadně proměnit v sílu, když {1} věnuje soustředěnou pozornost jedné staré obraně a zkusí ji povolit.
 Tranzit | Pluto | Chiron | Polokvadrát | Pod povrchem se hromadí tlak na nejcitlivější místo a stará kontrola ho drží jen s námahou, proto prospívá dávat mu průchod po částech, s někým důvěryhodným.
 Tranzit | Pluto | Chiron | Seskvikvadrát | Setkání s cizí mocí nebo cizí bezbranností rozjitří staré zranění, a když {1} pozná, která část reakce patří minulosti, přestane {1:ho|ji} ta síla ovládat.
-Tranzit | Pluto | Severní uzel | Kvinkunx | Pluto stojí zároveň v polosextilu k Jižnímu uzlu, a tak {1} průběžně rozplétá, co ze starých jistot ještě nese a co {1:ho|ji} odvádí od vlastní cesty.
+Tranzit | Pluto | Severní uzel | Kvinkunx | To, co {1} nese z minulosti, se teď těžko shoduje se směrem, kterým chce jít. Pomáhá třídit, které staré jistoty ještě slouží a které {1:ho|ji} odvádějí stranou.
 Tranzit | Pluto | Severní uzel | Polosextil | Krok k vlastnímu směru se teď dá udělat, jen když {1} odolá strachu a nesáhne po první nabídce, která slibuje jistotu.
-Tranzit | Pluto | Severní uzel | Polokvadrát | Strach ztratit kontrolu svádí k volbě práce nebo vztahu, který jen vypadá jako jediná možnost, a dát rozhodnutí čas je teď moudřejší než jednat.
-Tranzit | Pluto | Severní uzel | Seskvikvadrát | Staré vzorce a cizí očekávání táhnou zpět ke známému, a když {1} chybný krok přizná bez sebetrestání, snáz se vrátí na svou cestu.
+Tranzit | Pluto | Severní uzel | Polokvadrát | Ve vztazích nebo v práci sílí zápas o moc a {1} by se {1:neměl|neměla} nechat dotlačit k volbě, která {1:mu|jí} vnitřně nesedí.
+Tranzit | Pluto | Severní uzel | Seskvikvadrát | Staré vzorce a cizí očekávání táhnou zpět ke známému, a když {1} pozná, kde se jim {1:podvolil|podvolila}, snáz najde cestu, která {1:mu|jí} opravdu sedí.
 Tranzit | Pluto | Ascendent | Kvinkunx | Osvědčený způsob, jak {1} vychází s lidmi, přestává fungovat, a novou podobu vystupování si hledá postupně, v každém blízkém vztahu zvlášť.
 Tranzit | Pluto | Ascendent | Polosextil | Větší vliv na lidi kolem sebe {1} získává tím, že přestává hrát naučenou roli, a s tím přichází i odpovědnost tuto sílu používat ohleduplně.
 Tranzit | Pluto | Ascendent | Polokvadrát | Vlastní vystupování přestává stačit na to, co okolí žádá, a vnitřní tlak nutí odložit masku, i když se to zatím zdá nepohodlné.
 Tranzit | Pluto | Ascendent | Seskvikvadrát | Partnerský nebo pracovní vztah se dostává do napjatého bodu, kde {1} buď ustupuje, nebo tlačí silou, a východiskem je říct otevřeně, co od spolupráce čeká.
-Tranzit | Pluto | Medium coeli | Kvinkunx | Pracovní směr a potřeby domova se teď neslučují a {1} musí cíle průběžně upravovat, aby kariéra neodčerpala síly, které patří rodině.
-Tranzit | Pluto | Medium coeli | Polosextil | Za scénou se mění poměry v práci a {1} dostává možnost přesunout se k úkolu, který má pro {1:něj|ni} hlubší smysl, pokud ji pozná a využije.
-Tranzit | Pluto | Medium coeli | Polokvadrát | Zaujetí pro jeden pracovní cíl roste nad míru a budí odpor u kolegů, proto stojí za to ubrat na tempu a vysvětlit, oč {1d} jde.
+Tranzit | Pluto | Medium coeli | Kvinkunx | Pracovní ambice a potřeby domova se přetahují o čas i síly a {1} si cíle přerovnává tak, aby domov nezůstal na vedlejší koleji.
+Tranzit | Pluto | Medium coeli | Polosextil | V práci se v zákulisí mění poměry a {1} se může přesunout k úkolu, který pro {1:něj|ni} má hlubší smysl, když tu příležitost včas pozná.
+Tranzit | Pluto | Medium coeli | Polokvadrát | Jeden pracovní cíl {1a} pohltí víc, než je zdrávo, a kolegové na to reagují nedůvěrou, proto pomůže zpomalit a vysvětlit, oč jde.
 Tranzit | Pluto | Medium coeli | Seskvikvadrát | Nadřízení nebo okolnosti tlačí na změnu kariéry, které se {1} brání, a víc než vzdor pomůže zjistit, co z dosavadních ambicí už neodpovídá tomu, kým se stává.
 Tranzit | Chiron | Slunce | Kvinkunx | Role, kterou {1} hraje pro druhé, se nekryje s tím, kým se cítí uvnitř, a nový pocit vlastního středu se skládá pomalu, z řady menších rozhodnutí.
-Tranzit | Chiron | Slunce | Polosextil | Když {1} přestane zářit hlavně skrze úspěchy druhých, objeví kus vlastní tvořivosti, který stojí za to rozvíjet i bez potlesku.
+Tranzit | Chiron | Slunce | Polosextil | Když {1} přestane žít hlavně z úspěchů druhých, objeví kus vlastní tvořivosti, který stojí za to rozvíjet i bez potlesku.
 Tranzit | Chiron | Slunce | Polokvadrát | Pochybnost o vlastní ceně se ozývá naléhavě a žene k honbě za uznáním, a důležité je všimnout si, kdy {1} jedná jen proto, aby {1:ho|ji} druzí obdivovali.
 Tranzit | Chiron | Slunce | Seskvikvadrát | Kritika nebo přehlížení ze strany někoho významného zasáhne víc, než by odpovídalo, a {1} má šanci tentokrát nesáhnout po roli, která se druhým líbí.
 Tranzit | Chiron | Měsíc | Kvinkunx | Péče o druhé a vlastní citové potřeby se stále rozcházejí a {1} se krok za krokem učí říkat si o to, co dosud {1:čekal|čekala}, že druzí poznají sami.
@@ -533,9 +533,9 @@ Tranzit | Chiron | Saturn | Polokvadrát | Přísný vnitřní soudce zvyšuje h
 Tranzit | Chiron | Saturn | Seskvikvadrát | Nadřízený, úřad nebo jiná autorita postaví {1a} před zkoušku, při které se ozve starý strach z neúspěchu, a víc pomůže věcný postup než sebeobviňování.
 Tranzit | Chiron | Uran | Kvinkunx | Potřeba žít po svém a strach z odmítnutí se proplétají a {1} zkouší, kolik změny unese, aniž by {1:ztratil|ztratila} půdu pod nohama.
 Tranzit | Chiron | Uran | Polosextil | Neobvyklý nápad nebo skupina lidí s podobnou zkušeností ukazuje cestu, jak vlastní odlišnost proměnit v užitečný dar.
-Tranzit | Chiron | Uran | Polokvadrát | Nutkání se náhle utrhnout a změnit všechno najednou sílí, ale víc unese změna, kterou {1} dá najevo v tvorbě nebo v jednom promyšleném kroku.
+Tranzit | Chiron | Uran | Polokvadrát | Sílí nutkání náhle se utrhnout a změnit všechno najednou, trvalejší je ale změna, kterou {1} vloží do tvorby nebo do jednoho promyšleného kroku.
 Tranzit | Chiron | Uran | Seskvikvadrát | Nečekaná změna v okolí oživí pocit, že {1} nikam nepatří, a právě v té chvíli se ukáže, které vlastní nápady stojí za to hájit.
-Tranzit | Chiron | Neptun | Kvinkunx | Soucit s druhými a ochrana vlastních sil se vzájemně ruší a {1} hledá míru, kolik pomoci dát, aby se {1:sám nevyčerpal|sama nevyčerpala}.
+Tranzit | Chiron | Neptun | Kvinkunx | Soucit s druhými a ochrana vlastních sil si teď překážejí a {1} hledá míru, kolik pomoci dát, aby se {1:sám nevyčerpal|sama nevyčerpala}.
 Tranzit | Chiron | Neptun | Polosextil | Hudba, tvorba nebo tichá chvíle o samotě otevírá cestu k soucitu, který neztrácí ze zřetele vlastní hranice.
 Tranzit | Chiron | Neptun | Polokvadrát | Sklon nechat se unést cizí bolestí nebo slibem spásy sílí, a teď víc než jindy záleží na rozlišení mezi skutečnou pomocí a sebeobětováním.
 Tranzit | Chiron | Neptun | Seskvikvadrát | Zklamání z někoho, komu {1} {1:důvěřoval|důvěřovala} až příliš, ukazuje starý sklon k roli oběti, a z té zkušenosti může vyrůst střízlivější soucit.
@@ -543,15 +543,15 @@ Tranzit | Chiron | Pluto | Kvinkunx | Staré zranění spojené s mocí nebo ztr
 Tranzit | Chiron | Pluto | Polosextil | Pohled pod povrch vlastních reakcí přináší sílu, když {1} věnuje pozornost jednomu vzorci, který se v životě opakuje.
 Tranzit | Chiron | Pluto | Polokvadrát | Potlačená žárlivost, hněv nebo touha ovládat se derou na povrch a je moudřejší dát jim bezpečný průchod než je dál držet silou.
 Tranzit | Chiron | Pluto | Seskvikvadrát | Mocenský střet s někým blízkým rozjitří staré pocity bezmoci a cílem je nevynucovat si převahu, ani se jí předem vzdávat.
-Tranzit | Chiron | Chiron | Kvinkunx | Podle ročníku přichází kvinkunx v různém věku a připomíná staré bolavé místo v nové podobě, ke které {1} hledá postoj průběžně, bez rychlých závěrů.
-Tranzit | Chiron | Chiron | Polosextil | Jeden polosextil přichází v dětství, druhý několik let před návratem Chirona kolem padesátky, a ten se hodí k tiché práci s tím, co ještě bolí.
-Tranzit | Chiron | Chiron | Polokvadrát | Ještě před první kvadraturou a znovu v pozdní fázi cyklu dostává citlivé místo naléhavý podnět a vyplatí se nepřehlížet signály těla ani duše.
-Tranzit | Chiron | Chiron | Seskvikvadrát | Seskvikvadrát přichází dvakrát, před opozicí Chirona a po ní, a vrací staré nevyřešené otázky v jiné podobě, aby je {1} {1:mohl|mohla} uzavřít.
+Tranzit | Chiron | Chiron | Kvinkunx | Staré bolavé místo se připomíná v nové podobě, podle ročníku v různém věku, a {1} k němu hledá postoj průběžně, bez rychlých závěrů.
+Tranzit | Chiron | Chiron | Polosextil | Tato doba přichází jednou v dětství a podruhé několik let před padesátkou, kdy se hodí k tiché práci s tím, co ještě bolí.
+Tranzit | Chiron | Chiron | Polokvadrát | Jednou v dětství a znovu v letech před padesátkou dostává citlivé místo naléhavý podnět a vyplatí se nepřehlížet signály těla ani duše.
+Tranzit | Chiron | Chiron | Seskvikvadrát | Dvakrát během první poloviny života, podle ročníku v různém věku, se vracejí staré nevyřešené otázky v jiné podobě, aby je {1} {1:mohl|mohla} uzavřít.
 Tranzit | Chiron | Severní uzel | Kvinkunx | Vlastní citlivé místo a směr, kterým {1} roste, zatím nesouzní, a cesta se hledá opakovaným vyvažováním mezi tím, co je známé, a tím, co láká.
 Tranzit | Chiron | Severní uzel | Polosextil | Zkušenost s vlastní bolestí se teď dá nabídnout jiným, a právě tím se {1} posouvá směrem, který {1:ho|ji} dlouho volal.
 Tranzit | Chiron | Severní uzel | Polokvadrát | Únava a stará zranění táhnou zpět k pohodlným rolím a {1} se posune, když nový krok udělá i s vědomím vlastní nejistoty.
-Tranzit | Chiron | Severní uzel | Seskvikvadrát | Chiron svírá zároveň polokvadrát s Jižním uzlem, takže se ozývají staré obranné návyky a {1} se učí, které z nich může s vděčností odložit.
-Tranzit | Chiron | Ascendent | Kvinkunx | Způsob, jakým se {1} ukazuje světu, a to, co skutečně cítí, se míjejí, a prospívá dovolit si postupně víc opravdovosti i v běžném kontaktu.
+Tranzit | Chiron | Severní uzel | Seskvikvadrát | Ozývají se staré obranné návyky a pohodlné jistoty z minulosti a {1} se učí, které z nich může s vděčností odložit.
+Tranzit | Chiron | Ascendent | Kvinkunx | Způsob, jakým se {1} ukazuje světu, a to, co skutečně cítí, se míjejí, a prospívá dovolit si postupně víc opravdovosti i v běžném styku s lidmi.
 Tranzit | Chiron | Ascendent | Polosextil | Péče o tělo nebo nové setkání vrací chuť ukazovat se bez naučené masky a {1} zjišťuje, že opravdovost působí silněji než dokonalost.
 Tranzit | Chiron | Ascendent | Polokvadrát | Pocit, že na {1a} všichni hledí a vidí každou slabinu, sílí, ale jde spíš o starou citlivost, která chce pozornost, než o pravdu o sobě.
 Tranzit | Chiron | Ascendent | Seskvikvadrát | V blízkém vztahu se ozve stará rána, na kterou partner nebo spolupracovník nevědomky sáhne, a {1} má šanci reagovat jinak než dřív.
@@ -559,7 +559,7 @@ Tranzit | Chiron | Medium coeli | Kvinkunx | Pracovní cíle a vnitřní citlivo
 Tranzit | Chiron | Medium coeli | Polosextil | Zkušenost, kterou {1} dosud {1:považoval|považovala} za slabinu, se v práci nebo ve veřejné roli ukazuje jako užitečná schopnost.
 Tranzit | Chiron | Medium coeli | Polokvadrát | Tlak uspět ve zvolené dráze dráždí starý strach z neúspěchu a vyplatí se oddělit hodnocení výkonu od hodnocení sebe.
 Tranzit | Chiron | Medium coeli | Seskvikvadrát | Nejistota v práci nebo změna postavení oživí pochybnost o vlastním místě ve světě a pomáhá hledat radu u někoho zkušeného místo tichého trápení.
-Tranzit | Severní uzel | Slunce | Kvinkunx | Několik týdnů, kdy {1} slaďuje vlastní ambice s tím, co od {1:něj|ní} čekají druzí, a vyplatí se ustoupit tam, kde jde jen o prestiž.
+Tranzit | Severní uzel | Slunce | Kvinkunx | Několik týdnů {1} slaďuje vlastní ambice s tím, co od {1:něj|ní} čekají druzí, a vyplatí se ustoupit tam, kde jde jen o prestiž.
 Tranzit | Severní uzel | Slunce | Polosextil | Krátké období přináší podporu od otcovské postavy nebo vlivného známého, kterou ale {1} musí {1:sám|sama} vyhledat a využít.
 Tranzit | Severní uzel | Slunce | Polokvadrát | Sebevědomí v těchto týdnech kolísá a úsudek o vlastních silách snadno sklouzne, proto je lepší důležité kroky podložit radou zkušenějšího.
 Tranzit | Severní uzel | Slunce | Seskvikvadrát | Na čas se postavení nebo uznání zdá nejisté a jde o to udržet si důstojnost, i když {1} zrovna nestojí v popředí.
@@ -567,7 +567,7 @@ Tranzit | Severní uzel | Měsíc | Kvinkunx | Rodinné povinnosti a vlastní ci
 Tranzit | Severní uzel | Měsíc | Polosextil | Domov se teď hodí k novému začátku, třeba úpravě bydlení nebo novému rodinnému zvyku, jen to chce vlastní chuť a první krok.
 Tranzit | Severní uzel | Měsíc | Polokvadrát | Nálada se zatahuje a představivost přikresluje obavy, které skutečnost nepotvrzuje, takže je moudré dopřát si klid a neřešit rodinné věci v rozladění.
 Tranzit | Severní uzel | Měsíc | Seskvikvadrát | Napětí v rodině, často kolem matky nebo jiné ženské postavy, žádá trpělivost a ochotu nenechat se vtáhnout do staré citové hry.
-Tranzit | Severní uzel | Merkur | Kvinkunx | Domluvy a plány se během měsíce opakovaně mění a {1} se musí přizpůsobovat novým informacím, místo aby {1:trval|trvala} na původní verzi.
+Tranzit | Severní uzel | Merkur | Kvinkunx | Domluvy a plány se během několika týdnů opakovaně mění a {1} se musí přizpůsobovat novým informacím, místo aby {1:trval|trvala} na původní verzi.
 Tranzit | Severní uzel | Merkur | Polosextil | Rozhovor se sourozencem, sousedem nebo kolegou přinese užitečný podnět, když ho {1} {1:sám|sama} začne.
 Tranzit | Severní uzel | Merkur | Polokvadrát | Papíry, smlouvy a vzkazy se snadno zamotají, a proto je dobré všechno důležité ověřit a nepodepisovat ve spěchu.
 Tranzit | Severní uzel | Merkur | Seskvikvadrát | Námitky druhých nutí znovu promyslet starý názor a {1} z toho vytěží nejvíc, když spor využije k domyšlení věci, ne k obhajobě.
@@ -577,7 +577,7 @@ Tranzit | Severní uzel | Venuše | Polokvadrát | Snadno se plete, co {1} v lá
 Tranzit | Severní uzel | Venuše | Seskvikvadrát | Ve vztahu se na čas objeví pocit, že si s partnerem nerozumí, a víc pomůže klidné vyjasnění očekávání než velká gesta.
 Tranzit | Severní uzel | Mars | Kvinkunx | Pustit se do všeho najednou se nevyplácí a {1} musí sílu průběžně dávkovat podle toho, co okolnosti skutečně dovolí.
 Tranzit | Severní uzel | Mars | Polosextil | Krátké období přeje novému projektu nebo sportu, pokud {1} vloží energii do jedné věci a dotáhne ji do konce.
-Tranzit | Severní uzel | Mars | Polokvadrát | Nutkání pustit se do velkých věcí přichází náhle a podráždění se snadno obrátí proti okolí, takže se vyplatí zpomalit a dbát na opatrnost v pohybu i v jednání.
+Tranzit | Severní uzel | Mars | Polokvadrát | Nutkání pustit se do velkých věcí přichází náhle a podráždění se snadno obrátí proti okolí, takže se vyplatí zpomalit a pohybovat se i jednat s rozvahou.
 Tranzit | Severní uzel | Mars | Seskvikvadrát | Nové podniky narážejí na odpor lidí nebo okolností a důležité je rozlišit, kdy vytrvat a kdy krok odložit.
 Tranzit | Severní uzel | Jupiter | Kvinkunx | Nadšení pro cestu nebo studium se setkává s prozaickými náklady a dobrý plán vznikne až po několika úpravách.
 Tranzit | Severní uzel | Jupiter | Polosextil | Rozhovor o víře, studiu nebo cestě přinese podnět, který stojí za to rozvinout dřív, než nadšení vyprchá.
@@ -588,30 +588,30 @@ Tranzit | Severní uzel | Saturn | Polosextil | Poctivá práce z minulých let 
 Tranzit | Severní uzel | Saturn | Polokvadrát | Překážky a nároky autorit na čas kalí náladu a {1} vidí věci černěji, než jsou, proto je lepší nerozhodovat o budoucnosti pod tímto tlakem.
 Tranzit | Severní uzel | Saturn | Seskvikvadrát | Jednání s úřadem, šéfem nebo jinou autoritou se vleče a zkouší trpělivost, ale klidný a důsledný postup přinese víc než odpor.
 Tranzit | Severní uzel | Uran | Kvinkunx | Nečekané změny plánů nutí několik týdnů improvizovat a {1} obstojí, když nic zásadního neukvapí a nové možnosti nejdřív v klidu zváží.
-Tranzit | Severní uzel | Uran | Polosextil | Náhodné setkání nebo zájem o techniku či nový obor přinese osvěžení, které se ujme, pokud ho {1} hned nezahodí.
+Tranzit | Severní uzel | Uran | Polosextil | Náhodné setkání nebo nový zájem, třeba o techniku či jiný obor, přinese osvěžení, a stojí za to u něj vydržet i po prvním nadšení.
 Tranzit | Severní uzel | Uran | Polokvadrát | Neklid a chuť vybočit z řady vedou k riskantním krokům, a vyplatí se chránit si dobré jméno a nepouštět se do ničeho jen pro vzrušení.
 Tranzit | Severní uzel | Uran | Seskvikvadrát | Náhlý zvrat naruší rozjeté plány a dá se brát jako podnět ke změně, ne jako důvod bourat všechno kolem.
 Tranzit | Severní uzel | Neptun | Kvinkunx | Sny a každodenní povinnosti se těžko potkávají a {1} potřebuje opakovaně ověřovat, zda jde za skutečným cílem, nebo jen za představou.
 Tranzit | Severní uzel | Neptun | Polosextil | Tvůrčí nápad nebo tichá chvíle rozjímání přinese inspiraci, kterou stojí za to zachytit na papír, dokud je živá.
 Tranzit | Severní uzel | Neptun | Polokvadrát | Představivost přikrášluje lidi i nabídky a úsudek se snadno zamlží, proto je dobré nové známosti a slibné obchody nechat chvíli uzrát.
-Tranzit | Severní uzel | Neptun | Seskvikvadrát | Na čas se rozostří, kam {1} směřuje, a pomáhá opřít se o radu někoho spolehlivého a nepodléhat vábení útěku do snění.
+Tranzit | Severní uzel | Neptun | Seskvikvadrát | Na čas se rozostří, kam {1} směřuje, a pomáhá opřít se o radu někoho spolehlivého a neutíkat před nejasnostmi do snění.
 Tranzit | Severní uzel | Pluto | Kvinkunx | Okolnosti nutí změnit plán, s nímž {1} {1:počítal|počítala}, a lepší než vzdor je přizpůsobit se a hledat, co nová situace umožňuje.
 Tranzit | Severní uzel | Pluto | Polosextil | Je to vhodná chvíle zbavit se jednoho zlozvyku nebo vyřešit odkládanou věc kolem společných peněz, pokud se do toho {1} pustí rozhodně.
 Tranzit | Severní uzel | Pluto | Polokvadrát | Ve vztahu nebo v práci se vyostří spor o kontrolu a {1} si uchová víc sil, když ustoupí z boje, který nelze vyhrát.
 Tranzit | Severní uzel | Pluto | Seskvikvadrát | Něco, co se dlouho drželo silou, se v těchto týdnech láme a nejméně sil stojí pustit to bez snahy mít poslední slovo.
 Tranzit | Severní uzel | Chiron | Kvinkunx | Setkání, která se dotknou starého zranění, přicházejí z nečekané strany, a {1} průběžně hledá, kolik péče dát druhým a kolik jí potřebuje {1:sám|sama}.
 Tranzit | Severní uzel | Chiron | Polosextil | Nové známosti postupně ukazují, jak se dá stará bolest proměnit v porozumění pro druhé, a {1} z toho vytěží, když se nebude bát ukázat vlastní zranitelnost.
-Tranzit | Severní uzel | Chiron | Polokvadrát | Stará křivda se připomene dřív, než ji {1} stihne odbýt, a vnitřní neklid {1:ho|ji} tlačí konečně se k ní postavit, místo aby ji znovu {1:obcházel|obcházela}.
+Tranzit | Severní uzel | Chiron | Polokvadrát | Stará křivda se nečekaně připomene a vnitřní neklid {1a} tlačí, aby se k ní konečně {1:postavil|postavila}, místo aby ji znovu {1:obcházel|obcházela}.
 Tranzit | Severní uzel | Chiron | Seskvikvadrát | Poznámka nebo nezdar, který by {1} jindy {1:přešel|přešla}, se na čas dotkne citlivého místa a vyvolá prudší reakci, takže pomůže nejdřív pojmenovat, která stará rána se ozvala.
-Tranzit | Severní uzel | Severní uzel | Kvinkunx | Necelých osm let po uzlovém návratu nebo stejnou dobu před dalším stojí Severní uzel nedaleko místa, kde byl při narození Jižní, a {1} průběžně ladí, co si z dosavadní cesty ponechat a co už nesedí.
+Tranzit | Severní uzel | Severní uzel | Kvinkunx | Necelých osm let po uzlovém návratu nebo stejně dlouho před dalším přichází doba, kdy {1} průběžně ladí, co si z dosavadní cesty ponechat a co už {1:mu|jí} nesedí.
 Tranzit | Severní uzel | Severní uzel | Polosextil | Nové podněty k růstu se ozývají asi rok a půl od uzlového návratu, před ním nebo po něm, a aby se ujaly, potřebují trpělivé úsilí a ochotu učit se za pochodu.
 Tranzit | Severní uzel | Severní uzel | Polokvadrát | Něco přes dva roky od uzlového návratu, ať před ním, nebo po něm, sílí neklid z toho, že staré zvyky brzdí krok vpřed, a právě tento tlak {1a} přiměje ke konkrétní změně.
 Tranzit | Severní uzel | Severní uzel | Seskvikvadrát | Vztahy a závazky z minulých let se zhruba sedm let od uzlového návratu, před ním i po něm, ozývají s nečekanou naléhavostí a {1} musí rozhodnout, co dořešit a co nechat jít.
 Tranzit | Severní uzel | Ascendent | Kvinkunx | Vlastní plány a ohledy na partnera nebo blízké se během několika týdnů těžko potkávají a {1} je dolaďuje krok za krokem, aniž by kterékoli straně {1:ustoupil|ustoupila} úplně.
 Tranzit | Severní uzel | Ascendent | Polosextil | Pro nový vzhled, styl nebo způsob vystupování je teď příhodná doba, ohlas však přijde, jen když {1} odloží ostych a ukáže se.
 Tranzit | Severní uzel | Ascendent | Polokvadrát | Pocit, že o všem rozhodují druzí, {1a} dráždí a nutí ozvat se, protože další tichý ústupek by {1:ho|ji} stál víc než krátká nepohoda.
-Tranzit | Severní uzel | Ascendent | Seskvikvadrát | Napětí mezi tím, co {1} chce pro sebe, a tím, co od {1:něj|ní} čeká partner, se na čas vyhrotí, a pomůže říct svou potřebu klidně dřív, než přeteče.
+Tranzit | Severní uzel | Ascendent | Seskvikvadrát | Napětí mezi tím, co {1} chce pro sebe, a tím, co od {1:něj|ní} čeká partner, se na čas vyhrotí, a pomůže říct svou potřebu v klidu dřív, než se nespokojenost nahromadí.
 Tranzit | Severní uzel | Medium coeli | Kvinkunx | Pracovní nabídka nebo nový úkol přichází ve chvíli nevhodné pro rodinu a {1} hledá uspořádání, v němž zvládne obojí, třeba za cenu dočasných kompromisů.
 Tranzit | Severní uzel | Medium coeli | Polosextil | Ambice v práci dostávají vítr do plachet a s nadřízenými se dobře domlouvá, výsledek však závisí na tom, zda {1} vloží do nového kroku vlastní úsilí.
-Tranzit | Severní uzel | Medium coeli | Polokvadrát | Domácí starosti v tomto měsíci ukrajují z pracovního nasazení a výtka nadřízeného snadno podráždí, přitom víc pomůže otevřeně říct, kolik času teď potřebuje rodina.
+Tranzit | Severní uzel | Medium coeli | Polokvadrát | Domácí starosti v těchto týdnech ukrajují z pracovního nasazení a výtka nadřízeného snadno podráždí, přitom víc pomůže otevřeně říct, kolik času teď potřebuje rodina.
 Tranzit | Severní uzel | Medium coeli | Seskvikvadrát | Přesvědčení o tom, kam má vést pracovní dráha, se otřese, a vyplatí se nerozhodovat o odchodu ani o změně oboru ve vzrušení, dokud se neusadí i to, co se děje doma.

@@ -22,7 +22,7 @@ Progrese denní | Ascendent | Mars | Seskvikvadrát | Spor, který by se jindy d
 Progrese denní | Ascendent | Jupiter | Kvinkunx | Nabídky a pozvání se během pár dnů hrnou z míst, která spolu nesouvisejí, a {1} musí vybírat, čemu dá přednost a co odmítne.
 Progrese denní | Ascendent | Jupiter | Polosextil | Ochota vidět v lidech to dobré může nyní přinést užitečné spojenectví, když {1} {1:sám|sama} udělá krok k bližšímu seznámení.
 Progrese denní | Ascendent | Jupiter | Polokvadrát | Chuť si dopřát a mít všeho víc {1a} pár dní pobízí k přemíře v jídle, výdajích i plánech, a míru je třeba hlídat vědomě.
-Progrese denní | Ascendent | Jupiter | Seskvikvadrát | Velkorysé gesto nebo přehnané sebevědomí může krátce narazit na lidi, kteří ho nesdílejí, a kus pokory {1d} ušetří zbytečné rozladění.
+Progrese denní | Ascendent | Jupiter | Seskvikvadrát | S velkým plánem nebo štědrým slibem teď {1} snadno narazí u lidí, kteří takové nadšení nesdílejí, a vyplatí se ověřit, jestli má pevný obsah, nebo jen pěkný obal.
 Progrese denní | Ascendent | Saturn | Kvinkunx | Povinnosti vůči druhým a vlastní únava se teď nedají sladit a {1} na několik dní pečlivě volí, co odloží a co splní hned.
 Progrese denní | Ascendent | Saturn | Polosextil | Vážnější rozhovor nebo závazek má cenu vzít poctivě, protože pevný krok z těchto dnů se později ukáže jako dobrý základ.
 Progrese denní | Ascendent | Saturn | Polokvadrát | Pocit, že všechno musí unést a zvládnout {1:sám|sama}, se teď promítá do jednání s lidmi, a právě tehdy je důležité požádat o pomoc a neuzavírat se.

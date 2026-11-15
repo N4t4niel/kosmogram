@@ -80,7 +80,7 @@ Slunce | Uran | Opozice | Touha po svobodě se střetává se vztahy a závazky 
 Slunce | Uran | Kvadratura | {1} bývá {1:neklidný a nezávislý|neklidná a nezávislá}, snadno se vzbouří proti pravidlům a může mít pocit, že pravdu má {1:on|ona} a zbytek světa se mýlí. Změny přicházejí náhle a může {1:ho|ji} svádět zbořit to, co {1:sám pracně vybudoval|sama pracně vybudovala}, právě když to začíná fungovat. Pokud svou originalitu vloží do něčeho konkrétního a naučí se spolupracovat, přináší to vynalézavost a s věkem i zájem o širší lidské otázky.
 Slunce | Uran | Trigon | Originalita a vlastní vůle spolu dobře vycházejí. {1} vidí věci v celku, umí organizovat a lidé {1:ho|ji} ochotně následují, protože je znát, že za něčím stojí. Změny zvládá bez velkých otřesů. Jen lehkost, s jakou {1:mu|jí} to jde, {1:ho|ji} může svádět k tomu, aby své nadání plně {1:nerozvinul|nerozvinula}.
 Slunce | Uran | Sextil | {1} je {1:otevřený|otevřená} novým myšlenkám a umí je přinést do života tak, aby jim ostatní rozuměli a přijali je. Přitahuje {1:ho|ji} technika a pokrokové skupiny. Stojí za to zkoušet i to, co jde za hranici pohodlí.
-Slunce | Uran | Kvinkunx | Potřeba svobody se nesnadno slaďuje s každodenním životem a {1} občas jedná tak nečekaně, že překvapí i {1:sám|sama} sebe.
+Slunce | Uran | Kvinkunx | Potřeba svobody se těžko slaďuje s očekáváním druhých, takže {1} se brání, dokazuje, že ví víc, nebo jedná tak nečekaně, že překvapí i sebe.
 Slunce | Uran | Polosextil | Do osobnosti vstupuje nenápadná chuť zkoušet věci po svém.
 Slunce | Uran | Polokvadrát | Neklid {1a} občas popohání k náhlým změnám plánů.
 Slunce | Uran | Seskvikvadrát | Vnitřní neklid vede k prudkým změnám, které by si {1} {1:měl|měla} předem promyslet.
@@ -100,7 +100,7 @@ Slunce | Pluto | Opozice | Síla a intenzita se často ukazují skrze druhé lid
 Slunce | Pluto | Kvadratura | Vůle je tu silná a neústupná a {1} se snadno přetahuje o vliv s lidmi, kteří mají moc. Napětí v sobě dlouho drží a pak se uvolní najednou a prudce. Tlak na druhé v nich budí odpor, takže si často nejvíc uškodí {1:sám|sama}. Krize {1:ho|ji} učí zacházet s vlastní silou, naslouchat a v pravou chvíli povolit. Pak z nich vychází odolnější a s autoritou, která má pevný základ.
 Slunce | Pluto | Trigon | {1} má hloubku, soustředění a klid v krizích. Umí se proměnit bez velkých otřesů a dokáže být pro druhé oporou. Stojí za to tuto schopnost vědomě rozvíjet.
 Slunce | Pluto | Sextil | {1} umí vidět pod povrch a využít to prakticky, například v psychologii, výzkumu nebo v práci, kde jde o změnu. Proměny {1:mu|jí} jdou lépe postupně než násilím.
-Slunce | Pluto | Kvinkunx | Hluboké tlaky se obtížně slučují s běžným životem a {1} občas pociťuje potřebu radikálně něco změnit.
+Slunce | Pluto | Kvinkunx | Hluboké tlaky se obtížně slučují s běžným životem, takže {1} se žene bez oddechu, bývá k sobě {1:přísný|přísná} a občas cítí potřebu radikálně něco změnit.
 Slunce | Pluto | Polosextil | Osobnost nese tichou vytrvalost a smysl pro to, co se skrývá za povrchem.
 Slunce | Pluto | Polokvadrát | Mocenské napětí vede {1a} k potřebě mít věci pod kontrolou.
 Slunce | Pluto | Seskvikvadrát | Přetlak {1a} nutí opustit, co už neslouží, a je dobré to udělat včas.

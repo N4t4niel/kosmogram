@@ -100,8 +100,8 @@ Jupiter | Ascendent | Polokvadrát | Snaha zapůsobit {1a} vede k přehnaným sl
 Jupiter | Ascendent | Seskvikvadrát | Přehnaná bezstarostnost ve vystupování občas zakryje to, co {1} skutečně potřebuje říct.
 
 Jupiter | Medium coeli | Konjunkce | Jupiter stojí blízko vrcholu horoskopu a {1} bývá v povolání vidět a {1:rád|ráda} přebírá velké úkoly. Může získat dobré jméno díky rozhledu, štědrosti a poctivosti. Velké plány potřebuje doplnit praktickými kroky.
-Jupiter | Medium coeli | Opozice | Jupiter stojí blízko dna horoskopu a skutečným zdrojem víry a štěstí je domov a vnitřní život. Navenek může {1} působit skromněji, než odpovídá {1:jeho|její} vnitřní jistotě, a proto {1:mu|jí} prospěje přenést své přesvědčení i do práce.
-Jupiter | Medium coeli | Kvadratura | Touha po smyslu a rozmachu se střetává s nároky povolání. {1} je {1:neklidný|neklidná} a často mění směr. Vytrvalost {1:mu|jí} pomůže víc než velké změny a teprve s ní získá jasnou představu o své práci.
+Jupiter | Medium coeli | Opozice | Jupiter stojí blízko dna horoskopu a domov a rodina jsou pro {1a} velkým zdrojem jistoty i radosti. V práci {1:ho|ji} přesto táhne ctižádost a {1:rád|ráda} působí velkoryse, nesnese ale, když {1:ho|ji} někdo omezuje. Přímé názory mohou ostatní odradit, a tak se vyplatí volit slova.
+Jupiter | Medium coeli | Kvadratura | Touha po rozmachu se střetává s nároky povolání, {1} je {1:ctižádostivý|ctižádostivá} a v práci {1:mu|jí} jde i o hmotný výsledek. Nesnese, když {1:ho|ji} něco svazuje, a proto často mění směr. Přímé názory {1:mu|jí} ale mohou ubrat podporu, takže se vyplatí vážit slova a vytrvat.
 Jupiter | Medium coeli | Trigon | Pracovní dráha a osobní růst se přirozeně doplňují a {1} má pocit, že dělá něco smysluplného. Dobré jméno získává bez velkého úsilí. Stojí za to stanovit si cíle, které vyžadují skutečnou námahu.
 Jupiter | Medium coeli | Sextil | Příležitosti k postupu přicházejí krok za krokem a {1} je umí využít, když se nespokojí s pohodlím. Pomáhají {1:mu|jí} kontakty, vzdělání a dobrá pověst.
 Jupiter | Medium coeli | Kvinkunx | {1} musí velké plány stále přizpůsobovat tomu, co {1:jeho|její} pracovní role dovoluje.

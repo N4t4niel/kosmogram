@@ -39,7 +39,7 @@ Merkur | Mars | Opozice | Názory se tu často střetávají s názory druhých 
 Merkur | Mars | Kvadratura | Mysl je pohotová, ale snadno vzplane, a ostrá slova vyletí dřív, než je {1} stačí zvážit. Závěry bývají ukvapené a okolí se může cítit dotčeno. Když ostrost zamíří na věc místo na lidi, dokáže pojmenovat a napravit to, co opravdu nefunguje.
 Merkur | Mars | Trigon | Myšlení a jednání spolu dobře spolupracují. {1} rychle chápe, pohotově odpovídá a má zručné ruce, daří se {1:mu|jí} tam, kde je potřeba rozhodnout a hned jednat. Pozor jen na to, aby pro rychlost {1:neklouzal|neklouzala} po povrchu.
 Merkur | Mars | Sextil | {1} umí myšlenku rychle proměnit v čin a své názory hájí věcně a s energií. Hodí se to pro debaty, řemeslo, techniku i všude, kde je třeba reagovat bez dlouhého váhání.
-Merkur | Mars | Kvinkunx | Slova a činy se míjejí, takže {1} někdy mluví tam, kde {1:měl|měla} jednat, nebo jedná dřív, než si věc promyslí.
+Merkur | Mars | Kvinkunx | Slova a činy se míjejí: {1} jedná dřív, než si věc promyslí, nabírá si příliš úkolů a své vědění pak nestačí využít.
 Merkur | Mars | Polosextil | Do myšlení tiše vstupuje ráznost, která pomáhá říct věc jasně a včas.
 Merkur | Mars | Polokvadrát | Podráždění se snadno promítá do řeči, takže {1} občas odsekne i tam, kde to nebylo nutné.
 Merkur | Mars | Seskvikvadrát | Přetlak v hlavě vede k prudkým slovům a ke sporům o maličkosti, proto pomáhá chvíli počkat s odpovědí.
@@ -69,7 +69,7 @@ Merkur | Uran | Opozice | {1} {1:rád|ráda} zpochybňuje názory druhých a v r
 Merkur | Uran | Kvadratura | Myšlení je velmi rychlé a neklidné, přeskakuje a těžko se drží jednoho tématu. Proto je dobré dopřát nervům klid a dost spánku. {1} je {1:nezávislý, netaktně upřímný|nezávislá, netaktně upřímná} a snadno se vzpírá autoritě. Když svou nervovou energii vloží do konkrétní věci, může se z {1:něj|ní} stát {1:ten|ta}, kdo přináší nové řešení.
 Merkur | Uran | Trigon | {1} uvažuje samostatně a bez předsudků, nové myšlenky chápe rychle a umí je dát do srozumitelné podoby. Přitahuje {1:ho|ji} technika, věda a pokrokové názory. {1:Rád|Ráda} si ponechává volnost a nesnáší, když {1:mu|jí} někdo vnucuje svůj pohled.
 Merkur | Uran | Sextil | {1} je {1:otevřený|otevřená} novým nápadům a dokáže je vtipně a srozumitelně předat dál. Hodí se k technice, moderním oborům a všude, kde je potřeba vymyslet nový postup.
-Merkur | Uran | Kvinkunx | Nečekané nápady těžko zapadají do běžného řádu a {1} se učí, kdy je sdílet a kdy je nechat dozrát.
+Merkur | Uran | Kvinkunx | Nápady přicházejí v nárazech a těžko zapadají do řádu, takže {1} se učí kázni: kdy je sdílet, kdy nechat dozrát a kdy se nepřepínat.
 Merkur | Uran | Polosextil | Mysl má tichou chuť dívat se na věci z neobvyklé strany.
 Merkur | Uran | Polokvadrát | Neklidná mysl občas přeruší rozhovor nebo plán náhlým nápadem, který druhé zaskočí.
 Merkur | Uran | Seskvikvadrát | Nervové napětí vede k prudkým výrokům a k tvrdému lpění na vlastní pravdě, proto je dobré dopřát hlavě pravidelný odpočinek.
@@ -89,7 +89,7 @@ Merkur | Pluto | Opozice | Slovo se tu stává nástrojem vlivu a {1} se často 
 Merkur | Pluto | Kvadratura | Mysl se zakousne do věci a jen těžko ji pustí. {1} ostře vidí skryté úmysly, někdy je ale vidí i tam, kde nejsou. V rozhovoru může tlačit na to, aby {1:měl|měla} poslední slovo, nebo používat slova jako páku. Úkolem je přesvědčovat poctivě. Největší užitek přináší tato síla ve výzkumu, v psychologii a všude, kde je potřeba dojít až ke kořenům.
 Merkur | Pluto | Trigon | {1} přemýšlí hluboce a strategicky a dokáže rozluštit i velmi složité problémy. Mluví uvážlivě a {1:jeho|její} slova mají váhu. Přirozeně vidí pod povrch, a proto se hodí k výzkumu, poradenství a pátrání.
 Merkur | Pluto | Sextil | {1} umí dojít k jádru věci a využít to prakticky. Dobře se {1:mu|jí} daří v bádání, v psychologii a při řešení problémů, kde jiní ztratili trpělivost.
-Merkur | Pluto | Kvinkunx | Hluboké myšlenky a běžné povídání se nesnadno potkávají a {1} musí hledat, s kým a jak mluvit o tom, co {1:ho|ji} zaměstnává.
+Merkur | Pluto | Kvinkunx | Hluboké myšlenky se těžko vejdou do všedních rozhovorů, {1} se snadno zaplétá do cizích záležitostí a od sebe i druhých čeká víc, než je únosné.
 Merkur | Pluto | Polosextil | Mysl tiše získává vytrvalost a potřebu dojít věcem na kloub.
 Merkur | Pluto | Polokvadrát | Podezíravost a potřeba mít informace pod kontrolou {1d} občas kazí jinak obyčejný rozhovor.
 Merkur | Pluto | Seskvikvadrát | Myšlenky se dostávají do přetlaku, {1} se k jedné věci stále vrací a učí se opustit názor, který už nedrží.
@@ -126,10 +126,10 @@ Merkur | Ascendent | Seskvikvadrát | Snaha všechno okomentovat a vysvětlit {1
 
 Merkur | Medium coeli | Konjunkce | Merkur stojí blízko vrcholu horoskopu a povolání se opírá o slovo a myšlení. {1} je vidět díky tomu, co říká, píše nebo učí, a často zastává víc rolí najednou. Pomáhá {1:mu|jí} držet jednu jasnou dráhu.
 Merkur | Medium coeli | Opozice | Merkur stojí blízko dna horoskopu, a tak se mysl nejvíc rozvíjí v soukromí. {1} hodně přemýšlí o rodině a kořenech, doma čte, píše nebo pracuje a odtud čerpá pro své veřejné působení.
-Merkur | Medium coeli | Kvadratura | Soukromé přemýšlení a pracovní nároky se tu navzájem zkoušejí. {1} snadno mění plány kariéry a musí si ujasnit, co vlastně chce sdělit světu.
+Merkur | Medium coeli | Kvadratura | Když se {1} zabere do vlastních myšlenek, v debatě snadno zapomene nechat mluvit ostatní. Své nápady navíc ne vždy podá tak, aby jim druzí rozuměli. V soukromí se nebojí mluvit, před veřejností se ale může zpočátku ostýchat, což s věkem obvykle mizí. Takt a trpělivost při jednání v práci se vyplatí vědomě pěstovat.
 Merkur | Medium coeli | Trigon | Schopnost jasně myslet a mluvit přirozeně podporuje povolání a dobré jméno. {1} umí správně pojmenovat své cíle a jednat s těmi, kdo rozhodují.
 Merkur | Medium coeli | Sextil | Komunikační schopnosti se dají dobře využít pro kariéru. Příležitosti přicházejí díky kontaktům, psaní a dovednosti věci vysvětlit.
-Merkur | Medium coeli | Kvinkunx | Pracovní role vyžaduje stálé hledání toho, jak skloubit vlastní myšlenky s tím, co se od {1g} čeká.
+Merkur | Medium coeli | Kvinkunx | V napětí {1} snadno řekne něco dřív, než to domyslí, a tak se {1:mu|jí} v pracovním jednání vyplatí na chvíli zastavit a teprve pak mluvit.
 Merkur | Medium coeli | Polosextil | Mezi myšlením a životní dráhou je nenápadná vazba, kterou posiluje každá nová dovednost.
 Merkur | Medium coeli | Polokvadrát | Nedorozumění v práci a ve společnosti {1a} nutí zpřesnit, co vlastně říká a chce.
 Merkur | Medium coeli | Seskvikvadrát | Neklidná mysl {1a} žene k dalšímu učení a ke změnám v práci, když má pocit, že stojí na místě.

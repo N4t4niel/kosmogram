@@ -114,7 +114,7 @@ Mars | Medium coeli | Opozice | Mars stojí blízko dna horoskopu a nejsilnějš
 Mars | Medium coeli | Kvadratura | Vlastní způsob jednání se střetává s nároky povolání a s autoritami. {1} může mít spory s nadřízenými nebo {1:mu|jí} dokončení práce brzdí netrpělivost. Když si zvolí cíle, které za to stojí, udělá {1:ho|ji} toto tření {1:odolným a výkonným|odolnou a výkonnou}.
 Mars | Medium coeli | Trigon | Síla a pracovní dráha se přirozeně doplňují. {1} má výdrž, přirozenou autoritu a příležitosti přicházejí díky {1:jeho|její} iniciativě. Je dobré nespokojit se s pohodlným výkonem a dávat si vyšší cíle.
 Mars | Medium coeli | Sextil | Energie dobře slouží pracovním cílům, {1} postupuje věcně a soustředěně. Největší výsledky přijdou, když si vědomě vybere jednu oblast a do ní vloží víc úsilí.
-Mars | Medium coeli | Kvinkunx | Styl, jakým {1} pracuje, se musí neustále přizpůsobovat tomu, co po {1:něm|ní} chce {1:jeho|její} role.
+Mars | Medium coeli | Kvinkunx | {1} jde za pracovními cíli s velkou silou a snadno se dostává do sporu s autoritami, proto se {1:mu|jí} vyplatí přidat k rázné povaze i trochu taktu.
 Mars | Medium coeli | Polosextil | Stálá chuť něco dělat {1a} nenápadně posouvá v práci dopředu.
 Mars | Medium coeli | Polokvadrát | Spory o postup {1a} nutí lépe si vybrat, kde se vyplatí bojovat.
 Mars | Medium coeli | Seskvikvadrát | Touha po postupu {1a} tlačí do spěchu a zbytečných střetů s nadřízenými.

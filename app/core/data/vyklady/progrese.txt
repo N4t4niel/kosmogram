@@ -78,7 +78,7 @@ Progrese | Slunce | Medium coeli | Sextil | Pracovní postup, nový kontakt nebo
 # Progresivní Měsíc: asi dva až tři měsíce, nálady, domov a každodenní život.
 Progrese | Měsíc | Slunce | Konjunkce | Asi jednou za sedmadvacet let se city sejdou s vůlí v jednom bodě a začíná nový úsek. {1} lépe ví, co chce, a plány, které teď vzniknou, mají pevný základ. Když {1:ho|ji} vyčerpávají jiné starosti, je lepší začínat pozvolna a šetřit síly.
 Progrese | Měsíc | Slunce | Opozice | Citové vyvrcholení, kdy se ukazuje, co za poslední roky dozrálo. Nálady jsou silnější, v rodině nebo s otcem se mohou vynořit nevyřešené věci a vyplatí se dbát na odpočinek.
-Progrese | Měsíc | Slunce | Kvadratura | Pár měsíců, kdy to, co {1} cítí, nejde dohromady s tím, co chce. Přibývá podrážděnosti a únavy, a proto je třeba nerozhodovat o důležitých věcech pod tlakem nálady.
+Progrese | Měsíc | Slunce | Kvadratura | Pár měsíců, kdy to, co {1} cítí, nejde dohromady s tím, co chce, a něco staršího se uzavírá nebo si žádá odpoutání. Přibývá podrážděnosti a únavy, a proto je třeba nerozhodovat o důležitých věcech pod tlakem nálady.
 Progrese | Měsíc | Slunce | Trigon | Lehké měsíce, kdy jsou vůle a city v souladu a {1} se cítí dobře ve své kůži. Přeje to jednání s nadřízenými, rodinným věcem i veřejnému vystupování.
 Progrese | Měsíc | Slunce | Sextil | Několik příznivých měsíců pro malé změny doma, v práci i ve vztazích. Stojí za to oslovit někoho, kdo může pomoci, a nečekat, že se věc pohne sama.
 Progrese | Měsíc | Měsíc | Konjunkce | Měsíc se po sedmadvaceti letech vrací na své místo a uzavírá velký kruh citového života. Ožívají staré potřeby a témata z dětství a často se mění bydlení, zvyky nebo okruh lidí kolem.

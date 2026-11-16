@@ -189,7 +189,11 @@ fn views_work_with_and_without_birth_time() {
         assert_eq!(r.cusps.is_empty(), !known);
         assert_eq!(r.rows.iter().any(|b| b.name == "Ascendent"), known);
         views::transits(&p, "2026-11-04", "12:00", &s).unwrap();
-        views::progressions(&p, "2026-11-04", &s).unwrap();
+        let pr = views::progressions(&p, "2026-11-04", &s).unwrap();
+        let moon = &pr.sections[0];
+        assert_eq!(moon.title, "Progresivní Měsíc");
+        assert_eq!(moon.items.len(), if known { 2 } else { 1 }, "{:?}", moon.items.iter().map(|i| &i.title).collect::<Vec<_>>());
+        assert!(moon.items.iter().all(|i| !i.text.is_empty() && !i.text.contains('{')));
         assert!(!views::events(&p, 2026, 11, false, &s).unwrap().is_empty());
         views::events(&p, 2026, 0, true, &s).unwrap();
         views::relation(&p, &person(true), &s).unwrap();

@@ -103,7 +103,7 @@ Solární | Uran | 8. dům | Nečekaně se mohou změnit společné peníze, dlu
 Solární | Uran | 9. dům | Dosavadní přesvědčení se otřásají a {1a} lákají neobvyklé myšlenky, cesty a nové obory. Hledá vlastní odpovědi a má počítat s tím, že náhle nalezená pravda nemusí být konečná.
 Solární | Uran | 10. dům | Pracovní dráha může dostat nečekaný obrat, přichází změna postavení, zaměstnání nebo touha pracovat na vlastní pěst. Změnu se vyplatí promyslet a nepálit za sebou mosty ve sporu s nadřízenými.
 Solární | Uran | 11. dům | Do života vstupují noví a neobvyklí přátelé a mění se skupiny, ke kterým {1} patří, i plány do budoucna. Stojí za to ujasnit si, s kým opravdu sdílí hodnoty, a počítat s tím, že některé vztahy odejdou.
-Solární | Uran | 12. dům | Pod povrchem se hýbe to, co {1} dosud {1:nevnímal|nevnímala}, a neklid přichází bez zjevné příčiny. Vnitřní objevy potřebují čas, tvorbu a rozjímání a je dobré nenechat se unést nervozitou.
+Solární | Uran | 12. dům | Letos {1} navenek působí klidně, ale uvnitř se toho hýbe hodně: nové myšlenky, touhy nebo nadání, se kterými se zatím nikomu nesvěřuje. Držet je v tajnosti ale stojí sílu a snadno z toho vzniká vnitřní napětí a neklid. Vnitřní objevy potřebují čas a klid, a až dozrají, je dobré je nenechat navždy schované, případně si o nich promluvit s někým důvěryhodným.
 
 Solární | Neptun | 1. dům | Hranice vlastního já se rozvolňují, {1} vnímá jemněji a snadno přebírá nálady okolí. Hodí se to k tvorbě a soucitu, oporou je ale pevný denní řád a péče o své síly.
 Solární | Neptun | 2. dům | V penězích je méně jasno, {1} může podlehnout iluzím o příjmu nebo cizím slibům a ztrácet přehled. Vyplatí se vést si pečlivé záznamy a hledat jistotu i v jiných hodnotách než ve věcech.
@@ -173,7 +173,7 @@ Solární | Ascendent | Ryby | Rok je měkký, citlivý a otevřený soucitu, um
 Solární | Měsíc | Beran | Citově se rok nese v touze po novém začátku a {1} reaguje rychle a spontánně. Minulost se snáz nechává za sebou, odvaha ale není totéž co ukvapenost.
 Solární | Měsíc | Býk | Měsíci se tu daří a rok přináší citovou stálost a touhu zapustit kořeny. Pohodu dávají domov, příroda a jistota, rok ale svádí k utěšování se pohodlím.
 Solární | Měsíc | Blíženci | Citový život je neklidný, zvědavý a rozdělený mezi mnoho podnětů. Pocity se nejlépe zpracují v rozhovoru. {1} by se ale {1:neměl|neměla} zahltit a čas má patřit i tomu, co se slovy vyřešit nedá.
-Solární | Měsíc | Rak | Měsíc je ve svém znamení a citová potřeba rodiny a domova je velmi silná. Přináší to vřelost a pocit sounáležitosti, ale také přecitlivělost a návrat starých zranění.
+Solární | Měsíc | Rak | Měsíc je ve svém znamení a rok se točí kolem domova, rodiny a péče. {1} má chuť o blízké pečovat a {1:sám|sama} potřebuje cítit, že o {1:něj|ni} někdo pečuje. Do popředí se mohou dostat děti, rodičovská role nebo bydlení. Přináší to vřelost a pocit sounáležitosti, jen je dobré nebrat si všechno tolik k srdci.
 Solární | Měsíc | Lev | Nálada roku je vřelá, hravá a sebejistá a {1} touží po radosti a uznání. Daří se tvorbě i lásce, dobrá nálada ale nemá záviset na tom, jak reagují ostatní.
 Solární | Měsíc | Panna | Citově se rok nese v potřebě být {1:užitečný|užitečná}, mít pořádek a věci pod kontrolou. Jistotu dává dobře odvedená práce a zdravé návyky, rok ale svádí k úzkostlivosti a hledání chyb.
 Solární | Měsíc | Váhy | Citová pohoda v tomto roce závisí na vztazích, souladu a dobré společnosti. {1} působí přitažlivěji a víc spolupracuje, spory se ale mají řešit, ne jen uhlazovat.

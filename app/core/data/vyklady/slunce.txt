@@ -60,7 +60,7 @@ Slunce | Jupiter | Opozice | {1} má velké plány a touhu růst, ale snadno se 
 Slunce | Jupiter | Kvadratura | Touha po něčem větším nutí {1a} překonávat hranice a je s {1:ním|ní} veselo, někdy ale za cenu přehnaných výdajů, slibů nebo sebejistoty. Vyplatí se dbát na míru v jídle, pití a utrácení a nedůvěřovat nabídkám rychlého zisku. Štěstí a růst přicházejí, když se k nadšení přidá trpělivost.
 Slunce | Jupiter | Trigon | {1} má přirozenou důvěru v život, dobrý úsudek a široký, snášenlivý pohled na svět. Žene {1:ho|ji} spíš poznání než ctižádost, nepotřebuje mnoho a to, co potřebuje, se obvykle najde. Snadno získává přátele a nejvíc {1:mu|jí} dává vzdělání a myšlenková práce. Stinnou stránkou je pohodlnost: nadání má velké, ale když {1:ho|ji} nic nepopohání, snadno zůstane nevyužité.
 Slunce | Jupiter | Sextil | {1} umí rozpoznat a využít příležitosti k růstu. Pomáhá {1:mu|jí} vzdělání, širší rozhled a dobré vztahy s lidmi, kteří mají vliv.
-Slunce | Jupiter | Kvinkunx | Touha po růstu se nepotkává snadno s tím, co je reálné, a {1} se učí najít správnou míru.
+Slunce | Jupiter | Kvinkunx | {1} si není {1:jistý|jistá} vlastními schopnostmi, a tak bere na sebe víc úkolů a cizích povinností, než je zdravé, dokud se nenaučí najít správnou míru a věřit tomu, co opravdu umí.
 Slunce | Jupiter | Polosextil | Do povahy vstupuje optimismus a chuť učit se a {1} z nich má největší užitek, když je rozvíjí vědomě.
 Slunce | Jupiter | Polokvadrát | Nespokojenost žene {1a} k větším plánům, než je v danou chvíli rozumné.
 Slunce | Jupiter | Seskvikvadrát | Přílišná sebedůvěra nebo neklid vedou k přehánění, ale také k odvážným krokům.

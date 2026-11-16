@@ -55,7 +55,7 @@ Pluto | Ascendent | Opozice | Pluto stojí u Descendentu, a proto se moc a prom�
 Pluto | Ascendent | Kvadratura | Vnitřní síla a způsob, jakým {1} vystupuje, jsou tu v napětí. Snadno se dostává do sporů o vliv, hlavně s lidmi, kteří nad {1:ním|ní} mají moc. Druhé lidi často vidí jako mocnější, než ve skutečnosti jsou, a proto se před nimi hůř otevírá. Když se zodpovědně vypořádá s vlastní mocí, získá zralou a promyšlenou osobní autoritu.
 Pluto | Ascendent | Trigon | {1} přirozeně působí sebejistě a má bystrý psychologický odhad, okolí přitom {1:jeho|její} sílu cítí i bez velkých slov. V krizi umí zachovat klid a dokáže se obnovit. Pozor na pohodlí, které {1:mu|jí} brání jít ještě hlouběji.
 Pluto | Ascendent | Sextil | Vlastní sílu má {1} kdykoli k dispozici a dobře odhadne, jakou stopu zanechává u lidí, se kterými jedná. Dokáže ji nasadit ve chvíli, kdy na tom opravdu záleží. Ne každému je taková síla příjemná, a tak {1:ho|ji} někteří lidé berou s rezervou.
-Pluto | Ascendent | Kvinkunx | Vnitřní tlak se špatně ukazuje navenek a {1} se učí přizpůsobit své vystupování tomu, co se v {1:něm|ní} opravdu děje.
+Pluto | Ascendent | Kvinkunx | {1} mívá pocit, že druzí nad {1:ním|ní} mají moc, a na svých názorech přitom tvrdě trvá, proto se učí prosazovat je klidněji a unést, když se v něčem mýlí.
 Pluto | Ascendent | Polosextil | Do vystupování se tiše přidává vážnost a soustředěnost, kterou si lidé zapamatují.
 Pluto | Ascendent | Polokvadrát | Potřeba mít situaci v rukou {1a} ve styku s lidmi občas zbytečně napíná.
 Pluto | Ascendent | Seskvikvadrát | Snaha působit silně vede k tvrdšímu vystupování, než {1} zamýšlí, a stojí {1:ho|ji} to sílu.

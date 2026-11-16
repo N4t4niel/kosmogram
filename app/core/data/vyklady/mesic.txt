@@ -33,7 +33,7 @@ Měsíc | Merkur | Opozice | Hlava a srdce se tu staví proti sobě a {1} často
 Měsíc | Merkur | Kvadratura | Mysl je bystrá a ostrá, ale neklidná, a nálada snadno ovlivňuje úsudek. {1} umí pohotově odpovědět, někdy však řekne víc, než {1:chtěl|chtěla}, a sklon k drbům nebo jízlivosti {1:mu|jí} může uškodit. Pomáhá soustavné učení a zvyk nechat věci chvíli uležet.
 Měsíc | Merkur | Trigon | Rozum a zdravý cit spolu dobře spolupracují. {1} uvažuje jasně a přitom lidsky, snadno se učí, umí poutavě vyprávět a přirozeně se domluví s každým.
 Měsíc | Merkur | Sextil | {1} umí dát svým pocitům slova a má praktický úsudek. Hodí se {1:mu|jí} to ve škole, v psaní i při zařizování domácnosti.
-Měsíc | Merkur | Kvinkunx | Pocity a rozum si špatně rozumějí a {1} musí často dohledávat, co vlastně chce říct.
+Měsíc | Merkur | Kvinkunx | Když se {1} rozruší, přestává věci posuzovat s odstupem a i nevinnou poznámku si vztáhne na sebe, proto je dobré nechat první reakci odeznít.
 Měsíc | Merkur | Polosextil | Pocit a slovo jsou spolu tiše propojené, díky čemuž {1} časem lépe pojmenuje, co prožívá.
 Měsíc | Merkur | Polokvadrát | To, co {1} cítí, a to, co si myslí, se rozchází, takže se {1:mu|jí} obavy točí v hlavě a ruší soustředění.
 Měsíc | Merkur | Seskvikvadrát | Citový přetlak se dere do řeči, takže {1} někdy vysloví první, co {1:ho|ji} napadne, dřív než si věc ujasní.
@@ -103,7 +103,7 @@ Měsíc | Pluto | Opozice | Silné city se přenášejí do vztahů, kde se snad
 Měsíc | Pluto | Kvadratura | {1} prožívá city nutkavě a může v {1:něm|ní} dlouho doutnat křivda nebo hněv. Rodinné prostředí mohlo být napjaté a naučilo {1:ho|ji} mít se na pozoru. Když staré pocity přestane dusit, najde v sobě velkou sílu a schopnost začít znovu.
 Měsíc | Pluto | Trigon | {1} se nebojí hlubokých pocitů a dobře vycítí, co se v druhých skrývá. Umí projít změnou bez velkých otřesů a lidé {1:mu|jí} důvěřují v krizi, protože neuhne.
 Měsíc | Pluto | Sextil | {1} má psychologický cit a umí pomoci, když se někdo ocitne v těžkostech. Tuto sílu ale musí vědomě rozvíjet.
-Měsíc | Pluto | Kvinkunx | Hluboké pocity se těžko vejdou do obyčejných dnů a {1} je občas vnímá jako tíhu, kterou neumí vysvětlit.
+Měsíc | Pluto | Kvinkunx | Silné city se tu mísí se strachem z odmítnutí, a tak {1} snadno ustupuje cizím nárokům, dokud se nenaučí klidně a bez viny říct ne.
 Měsíc | Pluto | Polosextil | City mají tichou pronikavost, díky které {1} vycítí víc, než se říká.
 Měsíc | Pluto | Polokvadrát | Pocity nejistoty vedou {1a} k tomu, že drží blízké i domácnost pevněji, než je potřeba.
 Měsíc | Pluto | Seskvikvadrát | Potlačené emoce se mohou hromadit, až si vynutí změnu v domově nebo ve vztahu, proto se vyplatí mluvit o nich včas.

@@ -61,9 +61,9 @@ Progrese | Jupiter | Chiron | Kvadratura | Nadšení a zklamání se střídají
 Progrese | Jupiter | Chiron | Trigon | Vlastní zranitelnost se pozvolna stává zdrojem moudrosti a smyslu. Roky přejí učení a rozhovorům, které pomáhají i druhým.
 Progrese | Jupiter | Chiron | Sextil | Kurz, cesta nebo dobrý rádce pomohou pojmenovat, co {1a} dlouho trápí. Často stačí pustit se do toho a nečekat na dokonalou chvíli.
 Progrese | Jupiter | Severní uzel | Konjunkce | Víra a učení se dlouhodobě potkávají se směrem, kterým má {1} růst. Hodí se mít jasný cíl a vyhledávat lidi, kteří rozšiřují obzor.
-Progrese | Jupiter | Severní uzel | Opozice | Jupiter stojí na Jižním uzlu a zvyklá přesvědčení se zdají snadná a příjemná. Celé roky je dobré nespoléhat jen na staré jistoty a přidávat k nim něco nového.
-Progrese | Jupiter | Severní uzel | Kvadratura | Názory a hodnoty se dlouho rozcházejí s cestou, kterou {1} cítí jako svou. Na životních křižovatkách je dobré nedělat ukvapené závěry.
-Progrese | Jupiter | Severní uzel | Trigon | Rozhled, studium a důvěra v delším čase nenápadně podporují životní směr. Růst tu jde snáz, když se {1} nespokojí jen s pohodlím.
+Progrese | Jupiter | Severní uzel | Opozice | Jupiter stojí na Jižním uzlu a zvyklá přesvědčení se zdají snadná a příjemná. Na spojence, společníky a velkorysé nabídky teď není takový spoleh jako dřív, proto je dobré nerozšiřovat podnikání ani závazky naslepo. Celé roky se vyplatí nespoléhat jen na staré jistoty a přidávat k nim něco nového.
+Progrese | Jupiter | Severní uzel | Kvadratura | Názory a hodnoty se dlouho rozcházejí s cestou, kterou {1} cítí jako svou. Pozornost si žádají společníci, smlouvy a úřední záležitosti, protože pomoc zvenku teď nebývá spolehlivá a velké sliby se snadno nenaplní. Opatrnost se hodí i ve vztazích s rodinou partnera. Na životních křižovatkách je dobré nedělat ukvapené závěry.
+Progrese | Jupiter | Severní uzel | Trigon | Rozhled, studium a důvěra v delším čase nenápadně podporují životní směr. Oporou bývají lidé a společenství, ke kterým {1} patří, a dobré zprávy přicházejí i z rodiny. Růst jde snáz, když se {1} nespokojí jen s pohodlím a nepřehání to s požitky ani s rozmachem.
 Progrese | Jupiter | Severní uzel | Sextil | Vzdělání a cesty dávají v těchto letech příležitost posunout se vpřed. Přijde jako nabídka, kterou je třeba přijmout.
 Progrese | Jupiter | Ascendent | Konjunkce | Jupiter u Ascendentu řadu let dodává vystupování otevřenost a vřelost. Lidé {1d} snáz důvěřují, jen je dobré neslibovat víc, než je možné.
 Progrese | Jupiter | Ascendent | Opozice | Jupiter stojí na Descendentu a řadu let přivádí do života štědré partnery a spolupracovníky. Osvědčuje se nespoléhat na ně úplně a nenafukovat očekávání od vztahu.
@@ -135,7 +135,7 @@ Progrese | Saturn | Chiron | Sextil | Staré zranění se dá v těchto letech z
 Progrese | Saturn | Severní uzel | Konjunkce | Saturn stojí u Severního uzlu a růst dlouho vede přes odpovědnost a zrání. Oporou bývají starší nebo zkušenější lidé, jejichž rada má v těchto letech váhu. Vztahy s okolím jsou vážnější a {1} se někdy cítí {1:osamělý|osamělá}, proto se vyplatí nenést všechno {1:sám|sama}.
 Progrese | Saturn | Severní uzel | Opozice | Saturn stojí na Jižním uzlu a zvyklé povinnosti i opatrnost drží {1a} u známého. Časem je potřeba rozpoznat, co z toho už neslouží.
 Progrese | Saturn | Severní uzel | Kvadratura | Saturn stojí napříč osou uzlů a opatrnost se celé roky střetává se směrem růstu. Na křižovatkách je třeba rozhodnout, zda dát přednost jistotě.
-Progrese | Saturn | Severní uzel | Trigon | Vytrvalost a smysl pro řád v dlouhém čase podporují životní směr. Pokrok je tichý, ale drží.
+Progrese | Saturn | Severní uzel | Trigon | Vytrvalost a smysl pro řád v dlouhém čase podporují životní směr. Pomáhají rady lidí, kteří mají víc zkušeností nebo vlivu, a prohlubuje se i vztah s některým z rodičů. Pokrok je tichý, ale drží.
 Progrese | Saturn | Severní uzel | Sextil | Závazek nebo pevný režim tu dávají růstu oporu. V těchto letech se vyplácí zvolit jednu cestu a nerozptylovat se.
 Progrese | Saturn | Ascendent | Konjunkce | Saturn u Ascendentu dodává vystupování na mnoho let vážnost a zdrženlivost. {1} působí spolehlivě, jen by {1:neměl|neměla} být k sobě zbytečně {1:přísný|přísná}.
 Progrese | Saturn | Ascendent | Opozice | Saturn stojí na Descendentu a vztahy i spolupráce se postupně stávají vážnými závazky. Partner bývá starší nebo náročný. Pomáhá otevřeně mluvit o tom, co kdo nese.
@@ -204,10 +204,10 @@ Progrese | Uran | Chiron | Opozice | Reakce okolí dlouho dráždí pocit, že {
 Progrese | Uran | Chiron | Kvadratura | Střídání přizpůsobení a vzpoury provází {1a} desítky let. Lepší je tento pohyb vnímat vědomě a hledat střední cestu.
 Progrese | Uran | Chiron | Trigon | Vlastní odlišnost se dlouhodobě stává silou, se kterou lze pomáhat. Uplatní se v neobvyklých způsobech léčení, učení nebo péče.
 Progrese | Uran | Chiron | Sextil | Neobvyklý přístup {1d} v dlouhém čase pomáhá se zranitelností, kterou nese. Stojí za to vyzkoušet to, co ostatní nepovažují za běžné.
-Progrese | Uran | Severní uzel | Konjunkce | Uran stojí u Severního uzlu a životní směr pozvolna vede k větší svobodě. Zkouší se tím i blízké vztahy, a tak cesta vyžaduje odvahu ke změnám a dohodu o tom, kolik volnosti kdo potřebuje.
+Progrese | Uran | Severní uzel | Konjunkce | Uran stojí u Severního uzlu a životní směr pozvolna vede k větší svobodě. V těchto letech {1} snáz navazuje nová přátelství, často s lidmi, kteří jsou něčím neobvyklí, a ve skupinách a spolcích nachází oporu i nečekané podněty. Cesta vyžaduje odvahu ke změnám a v blízkých vztazích dohodu o tom, kolik volnosti kdo potřebuje.
 Progrese | Uran | Severní uzel | Opozice | Uran stojí na Jižním uzlu a {1} má léta po ruce známé řešení: když {1:ho|ji} něco svazuje, náhle odejde. Nečekané změny v přátelstvích nebo ve skupinách, kam patří, ukazují, kde se tím připravuje o růst. Originální nápady jsou silou, která přinese užitek, když je dotáhne do trvalé podoby.
 Progrese | Uran | Severní uzel | Kvadratura | Uran stojí napříč osou uzlů a na životních křižovatkách se ozývá náhlý neklid. {1} se může cítit {1:nepochopený|nepochopená} a pomáhá {1:mu|jí} jít vlastním tempem.
-Progrese | Uran | Severní uzel | Trigon | Nezávislost a nové myšlenky přirozeně podporují životní cestu. Růst se tu otevírá přes vlastní, neotřelý přístup.
+Progrese | Uran | Severní uzel | Trigon | Nezávislost a nové myšlenky přirozeně podporují životní cestu. Růst se otevírá přes vlastní, neotřelý přístup a přes nové přátele a skupiny, se kterými přicházejí nečekané a příjemné zkušenosti.
 Progrese | Uran | Severní uzel | Sextil | Nečekaná setkání nebo moderní nástroje {1d} v delším čase pomáhají postoupit. Stačí jim dát šanci.
 Progrese | Uran | Ascendent | Konjunkce | Uran u Ascendentu dává {1d} dlouhodobě nezaměnitelné, neobvyklé vystupování. Přináší to originalitu i neklid, který je třeba nosit s nadhledem.
 Progrese | Uran | Ascendent | Opozice | Uran stojí na Descendentu a vztahy jsou desítky let plné překvapení a potřeby volnosti. Partnerství vydrží, když {1} nečeká jen stálost a domluví si prostor.
@@ -349,8 +349,8 @@ Progrese | Pluto | Chiron | Kvadratura | Zkušenosti s mocí nebo ztrátou zanec
 Progrese | Pluto | Chiron | Trigon | Odolnost roste z toho, co {1} {1:prožil|prožila}, a dá se nabídnout i druhým. Přeje to pomáhajícím oborům.
 Progrese | Pluto | Chiron | Sextil | Hluboká práce se starým zraněním tu dobře navazuje na každodenní život. Postačí nezůstat na povrchu.
 Progrese | Pluto | Severní uzel | Konjunkce | Pluto stojí u Severního uzlu a růst dlouho vede k hloubce a zásadním změnám. Často je spouští setkání s vlivnou osobou nebo skupinou, které změní směr života. Cesta není lehká a vyžaduje odvahu pustit staré jistoty.
-Progrese | Pluto | Severní uzel | Opozice | Pluto stojí na Jižním uzlu a staré vzorce moci či kontroly mají velkou sílu. Dlouhodobé zrání spočívá v jejich vědomém opuštění.
-Progrese | Pluto | Severní uzel | Kvadratura | Pluto stojí napříč osou uzlů a {1} se učí rozlišovat, co {1:ho|ji} skutečně posouvá. Vědomé přemýšlení o moci a zranitelnosti tu trvá léta.
+Progrese | Pluto | Severní uzel | Opozice | Pluto stojí na Jižním uzlu a staré vzorce moci či kontroly mají velkou sílu. Nejvíc se ozývají ve vztahu nebo ve spolupráci, kde se bojuje o vliv nebo kde na {1a} padá těžká zátěž. Dlouhodobé zrání spočívá ve vědomém opuštění těchto vzorců.
+Progrese | Pluto | Severní uzel | Kvadratura | Pluto stojí napříč osou uzlů a {1} se učí rozlišovat, co {1:ho|ji} skutečně posouvá. Ve vztazích nebo ve spolupráci se snadno rozhoří přetahování o vliv a {1} může nést víc, než je spravedlivé. Vědomé přemýšlení o moci a zranitelnosti tu trvá léta.
 Progrese | Pluto | Severní uzel | Trigon | Hloubka a poctivost dlouhodobě podporují životní cestu. {1} roste díky setkání s lidmi nebo skupinou, které {1:ho|ji} vnitřně promění, a díky odvaze nebát se pravdy o sobě.
 Progrese | Pluto | Severní uzel | Sextil | Odvaha podívat se pod povrch {1d} celá léta pomáhá pokročit. Stačí nevyhýbat se tomu, co je nutné změnit.
 Progrese | Pluto | Ascendent | Konjunkce | Pluto u Ascendentu dává {1d} po dlouhá léta silné, pronikavé vystupování. Vyvolává výrazné reakce, a proto stojí za to tuto sílu vést s mírou.
@@ -423,7 +423,7 @@ Progrese | Chiron | Chiron | Sextil | Pohyb Chironu v progresi je za život př�
 Progrese | Chiron | Severní uzel | Konjunkce | Cesta růstu a citlivé místo se roky potkávají. To, co {1} řeší pro sebe, se později stává užitečným i pro druhé.
 Progrese | Chiron | Severní uzel | Opozice | Chiron stojí na Jižním uzlu a staré zranění je známé a blízké. Časem pomáhá nezůstat u něj a jít dál směrem, který je nový.
 Progrese | Chiron | Severní uzel | Kvadratura | Chiron stojí napříč osou uzlů a citlivé téma se připomíná na každém rozcestí. Vhodné je přijmout, že právě tam se {1} rozhoduje.
-Progrese | Chiron | Severní uzel | Trigon | Zkušenost se slabým místem tiše podporuje životní směr. {1} roste tím, že ji nenechá ležet.
+Progrese | Chiron | Severní uzel | Trigon | Zkušenost se slabým místem tiše podporuje životní směr. Při hojení starých ran {1d} v těchto letech pomáhají lidé, kteří tomu rozumějí, a {1} pak umí stejnou oporu nabídnout i druhým.
 Progrese | Chiron | Severní uzel | Sextil | Pomoc druhým nebo vlastní léčení dávají v delším čase příležitost posunout se. Stačí se nabídnout.
 Progrese | Chiron | Ascendent | Konjunkce | Chiron u Ascendentu dává dlouhodobě najevo citlivost, kterou {1} nemůže skrývat. Otevřenost tu pomáhá víc než snaha vypadat bez chyby.
 Progrese | Chiron | Ascendent | Opozice | Chiron stojí na Descendentu a vztahy jsou místem, kde {1a} dlouho bolí pocit nepřijetí. Užitečné je hledat partnery, s nimiž lze mluvit o slabostech.

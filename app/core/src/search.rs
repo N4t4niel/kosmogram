@@ -96,6 +96,12 @@ pub fn find_hits(natal: &Chart, place: (f64, f64), from_jd: f64, to_jd: f64, mod
     merge(found)
 }
 
+/// Transits of the chosen bodies only (the daily view includes the Moon, which `movers` leaves out).
+pub fn find_transits_of(natal: &Chart, place: (f64, f64), from_jd: f64, to_jd: f64, bodies: &[usize], s: &Settings) -> Result<Vec<Hit>, String> {
+    let ctx = Ctx { mode: Mode::Transit, natal_jd: natal.jd_ut, lat: place.0, lon: place.1, s };
+    merge(bodies.iter().map(|&m| scan(&ctx, natal, m, from_jd, to_jd)).collect())
+}
+
 /// The same search on the calling thread, kept as the reference that tests compare `find_hits` with.
 pub fn find_hits_serial(natal: &Chart, place: (f64, f64), from_jd: f64, to_jd: f64, mode: Mode, s: &Settings) -> Result<Vec<Hit>, String> {
     let ctx = Ctx { mode, natal_jd: natal.jd_ut, lat: place.0, lon: place.1, s };

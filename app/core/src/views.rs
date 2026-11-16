@@ -6,7 +6,7 @@ use crate::ephem;
 use crate::interpret::{self, Kind, Section};
 use crate::model::{Person, Place, Settings};
 use crate::names;
-use crate::search::{find_hits, Hit, Mode};
+use crate::search::{find_hits, find_transits_of, Hit, Mode};
 use crate::timeconv::{jd_to_local, local_to_moment, offset_label, parse_date, parse_time, Moment};
 use crate::wheel::{render, Line};
 use chrono::{Datelike, NaiveDate};
@@ -180,6 +180,35 @@ pub fn transits(p: &Person, date: &str, time: &str, s: &Settings) -> Result<Char
     let sections = personal(p, vec![interpret::active_moving(&active, "Co teď působí", interpret::TRANSIT), interpret::transit_places(&t, &n)]);
     let info = vec![format!("Tranzity k {}, {time}", cz_date(date)), "Uvnitř radix, vně planety pro zvolený den.".into()];
     Ok(ChartPanel { title: format!("Tranzity: {}", p.name), svg, rows: rows(&t), cusps: vec![], aspects: active, sections, info, rings: MOVING, inner_rows: rows(&n) })
+}
+
+/// Fast bodies whose exact contacts the daily view lists: the Moon (major aspects only, it makes many a day)
+/// and the Sun to Mars, which reach a natal point exactly on that day.
+const TODAY_FAST: [usize; 4] = [0, 2, 3, 4];
+
+/// One day for one person: the Moon and the exact contacts of the fast bodies with the natal chart.
+/// The wheel shows the sky at `time`; the lists cover the whole day in `APP_TZ`.
+pub fn today(p: &Person, date: &str, time: &str, s: &Settings) -> Result<ChartPanel, String> {
+    let (n, _) = natal(p, s)?;
+    let t = cast(moment_at(date, time)?.jd_ut, None, s)?;
+    let day = parse_date(date)?;
+    let (from, to) = (jd_of_midnight(day)?, jd_of_midnight(day.succ_opt().ok_or("Neplatné datum")?)?);
+    let place = (p.place.lat, p.place.lon);
+    let stamp = |h: Hit| {
+        let r = if h.retro { " (zpětně)" } else { "" };
+        (format!("{} {} – {} – {}{r}", jd_to_local(h.jd, APP_TZ).format("%H:%M"), h.mover_name, h.aspect_name.to_lowercase(), h.natal_name), h)
+    };
+    let moon: Vec<_> = find_transits_of(&n, place, from, to, &[MOON], s)?.into_iter().filter(|h| h.aspect < MAJOR_ASPECTS).map(stamp).collect();
+    let fast: Vec<_> = find_transits_of(&n, place, from, to, &TODAY_FAST, s)?.into_iter().map(stamp).collect();
+    let mut active: Vec<Aspect> = between(&t, &n, s, false).into_iter().filter(|a| a.a == MOON && a.aspect_index < MAJOR_ASPECTS && a.orb <= ACTIVE_TRANSIT_ORB).collect();
+    active.sort_by(|x, y| x.orb.total_cmp(&y.orb));
+    let svg = render(&n, Some(&t), &line_list(&active, &t, &n));
+    let sections = personal(p, vec![interpret::today_moon(&t, &n), interpret::day_hits(&moon, "Měsíc k radixu během dne"), interpret::day_hits(&fast, "Přesné tranzity rychlých planet")])
+        .into_iter()
+        .filter(|sec| !sec.items.is_empty())
+        .collect();
+    let info = vec![format!("Den {}, kolo v {time}", cz_date(date)), "Uvnitř radix, vně planety ve zvolenou chvíli. Časy aspektů jsou časy přesnosti.".into()];
+    Ok(ChartPanel { title: format!("Dnes: {}", p.name), svg, rows: rows(&t), cusps: vec![], aspects: active, sections, info, rings: MOVING, inner_rows: rows(&n) })
 }
 
 /// Secondary progressions for the given date.

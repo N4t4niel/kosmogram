@@ -199,6 +199,15 @@ fn views_work_with_and_without_birth_time() {
         assert_eq!(moon.title, "Progresivní Měsíc");
         assert_eq!(moon.items.len(), if known { 2 } else { 1 }, "{:?}", moon.items.iter().map(|i| &i.title).collect::<Vec<_>>());
         assert!(moon.items.iter().all(|i| !i.text.is_empty() && !i.text.contains('{')));
+        let day = views::today(&p, "2026-11-04", "12:00", &s).unwrap();
+        let moon = &day.sections[0];
+        assert_eq!(moon.title, "Měsíc dnes");
+        // Phase and sign for everyone, the natal house only with a birth time.
+        assert_eq!(moon.items.len(), if known { 3 } else { 2 }, "{:?}", moon.items.iter().map(|i| &i.title).collect::<Vec<_>>());
+        let hits = day.sections.iter().find(|x| x.title == "Měsíc k radixu během dne").expect("Měsíc tvoří za den několik aspektů");
+        let times: Vec<&str> = hits.items.iter().map(|i| &i.title[..5]).collect();
+        assert!(times.windows(2).all(|w| w[0] <= w[1]) && times.iter().all(|t| t.as_bytes()[2] == b':'), "{times:?}");
+        assert!(day.sections.iter().flat_map(|x| &x.items).all(|i| !i.text.is_empty() && !i.text.contains('{')));
         assert!(!views::events(&p, 2026, 11, false, &s).unwrap().is_empty());
         views::events(&p, 2026, 0, true, &s).unwrap();
         views::relation(&p, &person(true), &s).unwrap();

@@ -109,6 +109,15 @@ fn required() -> Vec<String> {
             k.push(format!("Tranzit | {b} | {h}. dům"));
         }
     }
+    // Panel Dnes: the transiting Moon in a natal house and its major aspects to every natal point.
+    for h in 1..=12 {
+        k.push(format!("Tranzit | Měsíc | {h}. dům"));
+    }
+    for n in &o {
+        for a in &asp[..5] {
+            k.push(format!("Tranzit | Měsíc | {n} | {a}"));
+        }
+    }
     for b in ["Merkur", "Venuše", "Mars", "Jupiter", "Saturn", "Uran", "Neptun", "Pluto", "Chiron"] {
         k.push(format!("{b} | Zpětný pohyb"));
     }

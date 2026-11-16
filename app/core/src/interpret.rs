@@ -44,6 +44,12 @@ pub struct Section {
     pub items: Vec<Item>,
 }
 
+/// "ve 3. domě" but "v 5. domě": the numeral is read as an ordinal (druhém, třetím, čtvrtém, dvanáctém).
+fn in_house(h: usize) -> String {
+    let pre = if matches!(h, 2 | 3 | 4 | 12) { "ve" } else { "v" };
+    format!("{pre} {h}. domě")
+}
+
 fn has_house(b: &Body) -> bool {
     !matches!(OBJECTS[b.index].kind, ObjKind::Asc | ObjKind::Mc)
 }
@@ -176,7 +182,7 @@ pub fn progressed_moon(progressed: &Chart, natal: &Chart) -> Section {
         items.extend(marked(format!("Progresivní Měsíc {}", SIGNS_LOC[m.sign]), &format!("{PROGRESSION} | {} | {}", m.name, m.sign_name), Mark { outer: vec![m.index], ..Default::default() }));
         if let Some(cusps) = natal.cusps.as_ref() {
             let h = crate::chart::house_of(m.lon, cusps);
-            items.extend(marked(format!("Progresivní Měsíc v {h}. domě radixu"), &format!("{PROGRESSION} | {} | {h}. dům", m.name), Mark { outer: vec![m.index], house: Some(h), ..Default::default() }));
+            items.extend(marked(format!("Progresivní Měsíc {} radixu", in_house(h)), &format!("{PROGRESSION} | {} | {h}. dům", m.name), Mark { outer: vec![m.index], house: Some(h), ..Default::default() }));
         }
     }
     Section { title: "Progresivní Měsíc".into(), items }
@@ -193,10 +199,40 @@ pub fn transit_places(transit: &Chart, natal: &Chart) -> Section {
         items.extend(marked(format!("{} {}", b.name, SIGNS_LOC[b.sign]), &format!("{TRANSIT} | {} | {}", b.name, b.sign_name), Mark { outer: vec![b.index], ..Default::default() }));
         if let Some(cusps) = natal.cusps.as_ref() {
             let h = crate::chart::house_of(b.lon, cusps);
-            items.extend(marked(format!("{} v {h}. domě radixu", b.name), &format!("{TRANSIT} | {} | {h}. dům", b.name), Mark { outer: vec![b.index], house: Some(h), ..Default::default() }));
+            items.extend(marked(format!("{} {} radixu", b.name, in_house(h)), &format!("{TRANSIT} | {} | {h}. dům", b.name), Mark { outer: vec![b.index], house: Some(h), ..Default::default() }));
         }
     }
     Section { title: "Planety ve znameních a domech".into(), items }
+}
+
+/// The Moon of the day for one person: its phase and sign as in the sky reading (the same for everyone)
+/// and the natal house it passes through, which needs a known birth time.
+pub fn today_moon(transit: &Chart, natal: &Chart) -> Section {
+    let mut items = Vec::new();
+    let body = |i: usize| transit.bodies.iter().find(|b| b.index == i);
+    if let (Some(m), Some(s)) = (body(MOON), body(0)) {
+        let angle = crate::chart::norm360(m.lon - s.lon);
+        let n = (angle / 45.0) as usize % 8;
+        let speed = m.speed - s.speed;
+        let speed = if speed > 9.0 { speed } else { MEAN_ELONGATION_SPEED };
+        let outer = Mark { outer: vec![m.index], ..Default::default() };
+        items.extend(marked(format!("Fáze Měsíce: {} ({})", PHASE_TITLES[n], moon_state(angle, speed)), &format!("Obloha | Fáze | {}", PHASES[n]), Mark { outer: vec![s.index, m.index], ..Default::default() }));
+        items.extend(marked(format!("Měsíc {}", SIGNS_LOC[m.sign]), &format!("Obloha | Měsíc | {}", m.sign_name), outer.clone()));
+        if let Some(cusps) = natal.cusps.as_ref() {
+            let h = crate::chart::house_of(m.lon, cusps);
+            items.extend(marked(format!("Měsíc {} radixu", in_house(h)), &format!("{TRANSIT} | {} | {h}. dům", m.name), Mark { house: Some(h), ..outer }));
+        }
+    }
+    Section { title: "Měsíc dnes".into(), items }
+}
+
+/// Exact transits of one day, each with its local time already in `title`.
+pub fn day_hits(hits: &[(String, Hit)], title: &str) -> Section {
+    let items = hits
+        .iter()
+        .filter_map(|(t, h)| Some(Item { title: t.clone(), text: moving_text(TRANSIT, h.mover, h.aspect, h.natal)?.to_string(), mark: Mark::aspect(h.mover, h.natal, true, false) }))
+        .collect();
+    Section { title: title.into(), items }
 }
 
 /// How the planets of `who` fall into the houses of `host`.
@@ -467,7 +503,7 @@ pub fn houses(c: &Chart) -> Section {
             }
             if let Some(ruler) = c.bodies.iter().find(|b| b.index == SIGN_RULER[sign]) {
                 if let Some(in_house) = ruler.house {
-                    items.extend(marked(format!("Vládce {h}. domu ({}) v {in_house}. domě", ruler.name), &format!("Vládce | {h}. dům | {in_house}. dům"), Mark::body(ruler.index, Some(h))));
+                    items.extend(marked(format!("Vládce {h}. domu ({}) {}", ruler.name, self::in_house(in_house)), &format!("Vládce | {h}. dům | {in_house}. dům"), Mark::body(ruler.index, Some(h))));
                 }
             }
         }

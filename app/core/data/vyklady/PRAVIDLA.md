@@ -23,6 +23,8 @@ Tranzity a progrese (první část je druh, pak hýbající se těleso, bod radi
     Progrese | Měsíc | 4. dům | text     (progresivní Měsíc v domě radixu)
     Tranzit | Saturn | Lev | text        (tranzitující Mars až Pluto ve znamení)
     Tranzit | Saturn | 7. dům | text     (tranzitující Mars až Pluto v domě radixu)
+    Tranzit | Měsíc | 4. dům | text      (tranzitující Měsíc v domě radixu, panel Dnes)
+    Tranzit | Měsíc | Venuše | Trigon | text   (tranzitující Měsíc k radixu, jen hlavní aspekty, panel Dnes)
 
 Vztahy a další pohledy:
 

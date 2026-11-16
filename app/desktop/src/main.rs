@@ -124,6 +124,11 @@ async fn transits(person: Person, date: String, time: String, settings: Settings
 }
 
 #[tauri::command]
+async fn today(person: Person, date: String, time: String, settings: Settings) -> R<views::ChartPanel> {
+    views::today(&person, &date, &time, &settings)
+}
+
+#[tauri::command]
 async fn progressions(person: Person, date: String, settings: Settings) -> R<views::ChartPanel> {
     views::progressions(&person, &date, &settings)
 }
@@ -220,7 +225,7 @@ fn main() {
         })
         .invoke_handler(tauri::generate_handler![
             set_unsaved, close_app, search_places, load_data, save_person, delete_person, save_settings, set_zoom, save_sky_place, house_systems,
-            sky, radix, transits, progressions, events, relation, name_forms, solar_return, lunar_return, backup_info, export_backup, import_backup,
+            sky, radix, today, transits, progressions, events, relation, name_forms, solar_return, lunar_return, backup_info, export_backup, import_backup,
             check_update, install_update
         ])
         .run(tauri::generate_context!())

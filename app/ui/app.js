@@ -127,7 +127,8 @@ $("tabs").addEventListener("click", (e) => {
   const b = e.target.closest("button");
   if (!b) return;
   state.tab = b.dataset.tab;
-  state.sub = 0;
+  // The day view is read mostly as text, so it opens on the reading.
+  state.sub = state.tab === "today" ? 2 : 0;
   document.querySelectorAll("#tabs button").forEach((x) => x.classList.toggle("on", x === b));
   refresh();
 });
@@ -159,6 +160,7 @@ async function refresh() {
       panel = await invoke("sky", { place: sky.place, date: sky.date, time: sky.time, settings });
     }
     if (state.tab === "radix") panel = await invoke("radix", { person: p, settings });
+    if (state.tab === "today") panel = await invoke("today", { person: p, date: when.date, time: when.time, settings });
     if (state.tab === "transit") panel = await invoke("transits", { person: p, date: when.date, time: when.time, settings });
     if (state.tab === "prog") panel = await invoke("progressions", { person: p, date: when.progDate, settings });
     if (state.tab === "solar") panel = await invoke("solar_return", { person: p, year: solar.year, place: solar.place, settings });
@@ -194,6 +196,10 @@ function renderControls() {
   if (state.tab === "transit") {
     c.innerHTML = field("Den", `<input type="date" id="c-date" value="${when.date}">`) + field("Čas", `<input type="time" id="c-time" value="${when.time}">`) + `<button id="c-now">Teď</button>`;
   }
+  if (state.tab === "today") {
+    c.innerHTML = `<button id="c-dprev" title="O den zpět">◀ Den zpět</button>` + field("Den", `<input type="date" id="c-date" value="${when.date}">`) + field("Čas", `<input type="time" id="c-time" value="${when.time}">`) +
+      `<button id="c-dnext" title="O den dopředu">Den dopředu ▶</button><button id="c-now">Teď</button>`;
+  }
   if (state.tab === "prog") c.innerHTML = field("Den", `<input type="date" id="c-pdate" value="${when.progDate}">`) + `<button id="c-pnow">Dnes</button>`;
   if (state.tab === "rel") {
     const others = allPeople().filter((p) => p.id !== state.current.id);
@@ -222,6 +228,12 @@ $("controls").addEventListener("click", (e) => {
   const now = new Date();
   if (e.target.id === "c-now") { when.date = isoDate(now); when.time = `${pad(now.getHours())}:${pad(now.getMinutes())}`; refresh(); }
   if (e.target.id === "c-pnow") { when.progDate = isoDate(now); refresh(); }
+  if (e.target.id === "c-dprev" || e.target.id === "c-dnext") {
+    const d = new Date(`${when.date}T12:00`);
+    d.setDate(d.getDate() + (e.target.id === "c-dnext" ? 1 : -1));
+    when.date = isoDate(d);
+    refresh();
+  }
 });
 
 // ---------- result panel ----------

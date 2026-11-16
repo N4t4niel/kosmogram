@@ -62,7 +62,8 @@ def key_error(p):
     if p[0] == "Progrese" and len(p) == 3:
         return None if p[1] == "Měsíc" and (p[2] in SIGNS or HOUSE.match(p[2])) else "špatný klíč"
     if p[0] == "Tranzit" and len(p) == 3:
-        ok = p[1] in ("Mars", "Jupiter", "Saturn", "Uran", "Neptun", "Pluto") and (p[2] in SIGNS or HOUSE.match(p[2]))
+        # Mars to Pluto in a sign or a natal house; the transiting Moon only in a house (panel Dnes).
+        ok = (p[1] in ("Mars", "Jupiter", "Saturn", "Uran", "Neptun", "Pluto") and (p[2] in SIGNS or HOUSE.match(p[2]))) or (p[1] == "Měsíc" and HOUSE.match(p[2]))
         return None if ok else "špatný klíč"
     if p[0] in ("Tranzit", "Progrese"):
         if len(p) != 4 or p[1] not in BODIES or p[2] not in BODIES or p[3] not in ASPECTS:

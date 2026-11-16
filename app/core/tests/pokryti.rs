@@ -95,6 +95,12 @@ fn required() -> Vec<String> {
             }
         }
     }
+    for s in SIGNS {
+        k.push(format!("Progrese | Měsíc | {s}"));
+    }
+    for h in 1..=12 {
+        k.push(format!("Progrese | Měsíc | {h}. dům"));
+    }
     for b in ["Merkur", "Venuše", "Mars", "Jupiter", "Saturn", "Uran", "Neptun", "Pluto", "Chiron"] {
         k.push(format!("{b} | Zpětný pohyb"));
     }

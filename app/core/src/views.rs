@@ -190,7 +190,7 @@ pub fn progressions(p: &Person, date: &str, s: &Settings) -> Result<ChartPanel, 
     let c = progressed(n.jd_ut, target.jd_ut, place, s)?;
     let active: Vec<Aspect> = between(&c, &n, s, false).into_iter().filter(|a| a.orb <= ACTIVE_PROGRESSION_ORB).collect();
     let svg = render(&n, Some(&c), &line_list(&active, &c, &n));
-    let sections = personal(p, vec![interpret::active_moving(&active, "Progrese k radixu (orb do 1°)", interpret::progression_family(s))]);
+    let sections = personal(p, vec![interpret::progressed_moon(&c, &n), interpret::active_moving(&active, "Progrese k radixu (orb do 1°)", interpret::progression_family(s))]);
     let axes = if s.solar_arc_angles {
         "Osy a domy: solární oblouk, asi 1° za rok."
     } else {

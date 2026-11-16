@@ -168,6 +168,20 @@ pub fn active_moving(list: &[Aspect], title: &str, family: &str) -> Section {
     Section { title: title.into(), items }
 }
 
+/// The progressed Moon spends about two and a half years in each sign and natal house, which sets the mood of that stretch.
+/// The house needs the natal cusps, so without a birth time only the sign is read.
+pub fn progressed_moon(progressed: &Chart, natal: &Chart) -> Section {
+    let mut items = Vec::new();
+    if let Some(m) = progressed.bodies.iter().find(|b| b.index == MOON) {
+        items.extend(marked(format!("Progresivní Měsíc {}", SIGNS_LOC[m.sign]), &format!("{PROGRESSION} | {} | {}", m.name, m.sign_name), Mark { outer: vec![m.index], ..Default::default() }));
+        if let Some(cusps) = natal.cusps.as_ref() {
+            let h = crate::chart::house_of(m.lon, cusps);
+            items.extend(marked(format!("Progresivní Měsíc v {h}. domě radixu"), &format!("{PROGRESSION} | {} | {h}. dům", m.name), Mark { outer: vec![m.index], house: Some(h), ..Default::default() }));
+        }
+    }
+    Section { title: "Progresivní Měsíc".into(), items }
+}
+
 /// How the planets of `who` fall into the houses of `host`.
 /// `drawn` says the guest is the outer ring of the wheel and the host's houses are the ones drawn.
 pub fn overlay(guest: &Chart, host: &Chart, owner: &Name, host_person: &Name, drawn: bool) -> Section {

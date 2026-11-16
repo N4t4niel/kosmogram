@@ -52,7 +52,7 @@ const HELP_TOURS = {
   prog: [
     { at: "tabs", title: "Progrese", text: "Pomalý vnitřní vývoj člověka: jeden den po narození odpovídá jednomu roku života.", tab: "prog" },
     { at: "controls", title: "Den", text: "Zvolte den, ke kterému se má progrese spočítat." },
-    { at: "detail", title: "Výklad", text: "Progrese s orbem do 1°.", sub: 2 },
+    { at: "detail", title: "Výklad", text: "Progresivní Měsíc ve znamení a domě radixu a progrese s orbem do 1°.", sub: 2 },
     { at: "detail", title: "Kalendář", text: "Přesné zásahy po měsících nebo za celý rok.", sub: 3 },
   ],
   solar: [
@@ -103,13 +103,14 @@ const HELP_TOPICS = [
   {
     id: "novinky", area: "start", title: "Co je nového",
     summary: "Co přinesla která verze.",
-    keys: "novinky změny verze 1.0 1.0.1 1.1 co je nového lunární návrat jméno obloha výklad kliknutí kolo sbalit",
+    keys: "novinky změny verze 1.0 1.0.1 1.1 co je nového progresivní Měsíc lunární návrat jméno obloha výklad kliknutí kolo sbalit",
     html: `
 <h3>Verze 1.1</h3>
 <ul>
   <li><b>Lunární návrat.</b> Nová záložka ukáže horoskop na měsíc, od jednoho návratu Měsíce k dalšímu. V Nastavení ji můžete skrýt. <a data-topic="lunar">Více</a>.</li>
   <li><b>Výklad oblohy.</b> Obloha má nově i výklad: fázi Měsíce, znamení, kterými planety procházejí, zpětné planety a těsné aspekty dne. <a data-topic="obloha">Více</a>.</li>
   <li><b>Kolo reaguje.</b> Kliknutím na planetu, dům nebo čáru aspektu se ukáže popisek s odkazem do výkladu. Když najedete myší na řádek tabulky nebo na výklad, kolo zvýrazní, čeho se týká. <a data-topic="kolo">Více</a>.</li>
+  <li><b>Progresivní Měsíc.</b> Výklad progresí nově popisuje, ve kterém znamení a domě radixu stojí progresivní Měsíc a co to období přináší. <a data-topic="progrese">Více</a>.</li>
   <li><b>Sbalování výkladu.</b> Kliknutím na fialový nadpis se oddíl výkladu sbalí nebo rozbalí.</li>
   <li><b>Jména ve výkladech.</b> Osobní výklady píšou jméno člověka a správně ho skloňují.</li>
   <li><b>Ověřené texty.</b> Všechny výklady prošly jazykovou úpravou a kontrolou významu podle astrologické literatury.</li>
@@ -264,13 +265,14 @@ const HELP_TOPICS = [
   {
     id: "progrese", area: "views", title: "Progrese", tour: "prog",
     summary: "Jeden den po narození odpovídá jednomu roku života.",
-    keys: "sekundární progrese vývoj den za rok orb 1",
+    keys: "sekundární progrese vývoj den za rok orb 1 progresivní Měsíc znamení dům",
     html: `
 <p>Sekundární progrese popisují pomalý vnitřní vývoj. Vychází z pravidla, že <b>jeden den po narození odpovídá jednomu roku života</b>.</p>
 {{dayYear}}
 <ul>
   <li>Uvnitř je radix, vně progresivní polohy.</li>
-  <li>Výklad ukazuje progrese s <b>orbem do 1°</b>.</li>
+  <li>Výklad začíná <b>progresivním Měsícem</b>: ve kterém znamení a ve kterém domě radixu stojí. V každém zůstává asi dva a půl roku a udává citový tón tohoto období. Dům se ukáže jen se známým časem narození.</li>
+  <li>Pak následují progrese s <b>orbem do 1°</b>.</li>
   <li><b>Kalendář</b> vypíše přesné zásahy pro zvolený měsíc nebo rok. Sem patří i progresivní Měsíc a, pokud je znám čas narození, osy.</li>
 </ul>
 <p>Pohyb Ascendentu a MC se dá počítat dvěma způsoby. Rozdíl popisuje téma <a data-topic="osy">Progrese os</a>.</p>`,

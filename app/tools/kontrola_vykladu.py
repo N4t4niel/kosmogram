@@ -59,6 +59,8 @@ def key_error(p):
         return sky_key_error(p)
     if p[0] in OVERVIEW:
         return None if OVERVIEW[p[0]](p) else "špatný klíč"
+    if p[0] == "Progrese" and len(p) == 3:
+        return None if p[1] == "Měsíc" and (p[2] in SIGNS or HOUSE.match(p[2])) else "špatný klíč"
     if p[0] in ("Tranzit", "Progrese"):
         if len(p) != 4 or p[1] not in BODIES or p[2] not in BODIES or p[3] not in ASPECTS:
             return "špatný klíč"

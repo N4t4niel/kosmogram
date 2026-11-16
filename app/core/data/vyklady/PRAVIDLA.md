@@ -21,6 +21,8 @@ Tranzity a progrese (první část je druh, pak hýbající se těleso, bod radi
     Progrese denní | Ascendent | Slunce | Konjunkce | text
     Progrese | Měsíc | Rak | text        (progresivní Měsíc ve znamení)
     Progrese | Měsíc | 4. dům | text     (progresivní Měsíc v domě radixu)
+    Tranzit | Saturn | Lev | text        (tranzitující Mars až Pluto ve znamení)
+    Tranzit | Saturn | 7. dům | text     (tranzitující Mars až Pluto v domě radixu)
 
 Vztahy a další pohledy:
 

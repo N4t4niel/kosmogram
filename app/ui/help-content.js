@@ -47,7 +47,7 @@ const HELP_TOURS = {
     { at: "tabs", title: "Tranzity", text: "Co planety dělají teď vzhledem k horoskopu z narození.", tab: "transit" },
     { at: "controls", title: "Den a čas", text: "Zvolte okamžik, pro který se má počítat. Teď vrátí aktuální čas." },
     { at: "wheel", title: "Dvě kola", text: "Uvnitř je radix, vně planety pro zvolený den." },
-    { at: "detail", title: "Co teď působí", text: "Tranzity s orbem do 2°. Nejvýraznější jsou nahoře.", sub: 2 },
+    { at: "detail", title: "Výklad", text: "Tranzity s orbem do 2°, nejvýraznější nahoře, a pod nimi Mars až Pluto ve znameních a domech radixu.", sub: 2 },
   ],
   prog: [
     { at: "tabs", title: "Progrese", text: "Pomalý vnitřní vývoj člověka: jeden den po narození odpovídá jednomu roku života.", tab: "prog" },
@@ -103,7 +103,7 @@ const HELP_TOPICS = [
   {
     id: "novinky", area: "start", title: "Co je nového",
     summary: "Co přinesla která verze.",
-    keys: "novinky změny verze 1.0 1.0.1 1.1 co je nového progresivní Měsíc lunární návrat jméno obloha výklad kliknutí kolo sbalit",
+    keys: "novinky změny verze 1.0 1.0.1 1.1 co je nového progresivní Měsíc tranzity ve znameních a domech lunární návrat jméno obloha výklad kliknutí kolo sbalit",
     html: `
 <h3>Verze 1.1</h3>
 <ul>
@@ -111,6 +111,7 @@ const HELP_TOPICS = [
   <li><b>Výklad oblohy.</b> Obloha má nově i výklad: fázi Měsíce, znamení, kterými planety procházejí, zpětné planety a těsné aspekty dne. <a data-topic="obloha">Více</a>.</li>
   <li><b>Kolo reaguje.</b> Kliknutím na planetu, dům nebo čáru aspektu se ukáže popisek s odkazem do výkladu. Když najedete myší na řádek tabulky nebo na výklad, kolo zvýrazní, čeho se týká. <a data-topic="kolo">Více</a>.</li>
   <li><b>Progresivní Měsíc.</b> Výklad progresí nově popisuje, ve kterém znamení a domě radixu stojí progresivní Měsíc a co to období přináší. <a data-topic="progrese">Více</a>.</li>
+  <li><b>Planety ve znameních a domech.</b> Výklad tranzitů nově popisuje, kterým znamením a domem radixu procházejí Mars až Pluto a co to období přináší. <a data-topic="tranzity">Více</a>.</li>
   <li><b>Sbalování výkladu.</b> Kliknutím na fialový nadpis se oddíl výkladu sbalí nebo rozbalí.</li>
   <li><b>Jména ve výkladech.</b> Osobní výklady píšou jméno člověka a správně ho skloňují.</li>
   <li><b>Ověřené texty.</b> Všechny výklady prošly jazykovou úpravou a kontrolou významu podle astrologické literatury.</li>
@@ -250,7 +251,7 @@ const HELP_TOPICS = [
   {
     id: "tranzity", area: "views", title: "Tranzity", tour: "transit",
     summary: "Co planety na obloze dělají s horoskopem z narození.",
-    keys: "tranzit přechod aktuální působí teď orb 2",
+    keys: "tranzit přechod aktuální působí teď orb 2 planeta ve znamení v domě Mars Jupiter Saturn Uran Neptun Pluto",
     html: `
 <p>Tranzit je aspekt mezi planetou na dnešní obloze a tělesem nebo osou v radixu. Ukazuje, která témata jsou zrovna ve hře.</p>
 {{double}}
@@ -259,6 +260,7 @@ const HELP_TOPICS = [
   <li>Do výkladu <b>Co teď působí</b> se dostanou tranzity s <b>orbem do 2°</b>.</li>
   <li><b>Měsíc</b> se do výkladu nepočítá, pohybuje se tak rychle, že tranzit trvá jen hodiny.</li>
   <li>Nahoře jsou nejvýraznější tranzity: pomalé planety a přesnější aspekty mají větší váhu.</li>
+  <li>Oddíl <b>Planety ve znameních a domech</b> popisuje, kterým znamením a domem radixu právě procházejí Mars, Jupiter, Saturn, Uran, Neptun a Pluto. Mars v jednom znamení pobude asi šest týdnů, Jupiter rok, Saturn dva až tři roky a vzdálené planety mnoho let. Domy se ukážou jen se známým časem narození. Slunce, Merkur, Venuše a Měsíc projdou znamením i domem za dny až týdny, proto tu nejsou.</li>
 </ul>
 <p>Den a čas se zadává v českém čase. Pro přehled za delší období použijte <a data-topic="kalendar">Kalendář</a>.</p>`,
   },

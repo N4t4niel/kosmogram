@@ -182,6 +182,23 @@ pub fn progressed_moon(progressed: &Chart, natal: &Chart) -> Section {
     Section { title: "Progresivní Měsíc".into(), items }
 }
 
+/// Mars to Pluto stay in one sign or natal house for weeks to years, long enough to colour that stretch of life.
+/// The faster bodies pass through in days and are left out.
+const TRANSIT_PLACE_BODIES: [usize; 6] = [4, 5, 6, 7, 8, 9];
+
+/// Where the transiting Mars to Pluto stand: sign always, natal house only with a known birth time.
+pub fn transit_places(transit: &Chart, natal: &Chart) -> Section {
+    let mut items = Vec::new();
+    for b in transit.bodies.iter().filter(|b| TRANSIT_PLACE_BODIES.contains(&b.index)) {
+        items.extend(marked(format!("{} {}", b.name, SIGNS_LOC[b.sign]), &format!("{TRANSIT} | {} | {}", b.name, b.sign_name), Mark { outer: vec![b.index], ..Default::default() }));
+        if let Some(cusps) = natal.cusps.as_ref() {
+            let h = crate::chart::house_of(b.lon, cusps);
+            items.extend(marked(format!("{} v {h}. domě radixu", b.name), &format!("{TRANSIT} | {} | {h}. dům", b.name), Mark { outer: vec![b.index], house: Some(h), ..Default::default() }));
+        }
+    }
+    Section { title: "Planety ve znameních a domech".into(), items }
+}
+
 /// How the planets of `who` fall into the houses of `host`.
 /// `drawn` says the guest is the outer ring of the wheel and the host's houses are the ones drawn.
 pub fn overlay(guest: &Chart, host: &Chart, owner: &Name, host_person: &Name, drawn: bool) -> Section {

@@ -188,7 +188,12 @@ fn views_work_with_and_without_birth_time() {
         assert!(r.svg.starts_with("<svg"));
         assert_eq!(r.cusps.is_empty(), !known);
         assert_eq!(r.rows.iter().any(|b| b.name == "Ascendent"), known);
-        views::transits(&p, "2026-11-04", "12:00", &s).unwrap();
+        let tr = views::transits(&p, "2026-11-04", "12:00", &s).unwrap();
+        let places = &tr.sections[1];
+        assert_eq!(places.title, "Planety ve znameních a domech");
+        // Mars to Pluto by sign, and by natal house only with a birth time.
+        assert_eq!(places.items.len(), if known { 12 } else { 6 }, "{:?}", places.items.iter().map(|i| &i.title).collect::<Vec<_>>());
+        assert!(places.items.iter().all(|i| !i.text.is_empty() && !i.text.contains('{')));
         let pr = views::progressions(&p, "2026-11-04", &s).unwrap();
         let moon = &pr.sections[0];
         assert_eq!(moon.title, "Progresivní Měsíc");

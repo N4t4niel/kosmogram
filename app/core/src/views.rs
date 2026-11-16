@@ -177,7 +177,7 @@ pub fn transits(p: &Person, date: &str, time: &str, s: &Settings) -> Result<Char
     }
     active.sort_by(|x, y| y.power.total_cmp(&x.power));
     let svg = render(&n, Some(&t), &line_list(&active, &t, &n));
-    let sections = personal(p, vec![interpret::active_moving(&active, "Co teď působí", interpret::TRANSIT)]);
+    let sections = personal(p, vec![interpret::active_moving(&active, "Co teď působí", interpret::TRANSIT), interpret::transit_places(&t, &n)]);
     let info = vec![format!("Tranzity k {}, {time}", cz_date(date)), "Uvnitř radix, vně planety pro zvolený den.".into()];
     Ok(ChartPanel { title: format!("Tranzity: {}", p.name), svg, rows: rows(&t), cusps: vec![], aspects: active, sections, info, rings: MOVING, inner_rows: rows(&n) })
 }

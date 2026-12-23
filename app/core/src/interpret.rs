@@ -469,7 +469,7 @@ fn moon_state(angle: f64, speed: f64) -> String {
     } else {
         ", ubývá".into()
     };
-    format!("Měsíc {when}, osvětlený z {lit:.0} %{trend}, {angle:.0}° od Slunce")
+    format!("Měsíc {when}, osvětlený na {lit:.0} %{trend}, {angle:.0}° od Slunce")
 }
 
 fn moon_phase(c: &Chart) -> Option<Item> {

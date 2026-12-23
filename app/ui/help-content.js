@@ -109,16 +109,21 @@ const HELP_TOPICS = [
   {
     id: "novinky", area: "start", title: "Co je nového",
     summary: "Co přinesla která verze.",
-    keys: "novinky změny verze 1.0 1.0.1 1.1 co je nového dnes denní přehled progresivní Měsíc tranzity ve znameních a domech lunární návrat jméno obloha výklad kliknutí kolo sbalit",
+    keys: "novinky změny verze 1.0 1.0.1 1.1 1.2 co je nového dnes denní přehled progresivní Měsíc tranzity ve znameních a domech lunární návrat jméno obloha výklad kliknutí kolo sbalit",
     html: `
+<h3>Verze 1.2</h3>
+<ul>
+  <li><b>Dnes.</b> Nová záložka u každého člověka: fáze Měsíce, znamení a dům radixu, kterým Měsíc prochází, jeho aspekty během dne s časem přesnosti a přesné tranzity rychlých planet. <a data-topic="dnes">Více</a>.</li>
+  <li><b>Progresivní Měsíc.</b> Výklad progresí nově popisuje, ve kterém znamení a domě radixu stojí progresivní Měsíc a co to období přináší. <a data-topic="progrese">Více</a>.</li>
+  <li><b>Planety ve znameních a domech.</b> Výklad tranzitů nově popisuje, kterým znamením a domem radixu procházejí Mars až Pluto a co to období přináší. <a data-topic="tranzity">Více</a>.</li>
+  <li><b>Vlastní text pro každý aspekt.</b> Menší aspekty v tranzitech, progresích a vztazích a aspekty v solárním a lunárním návratu mají nově vlastní výklad místo obecných vět.</li>
+  <li><b>Přesnější texty.</b> Výklady prošly další kontrolou podle astrologické literatury a stovky z nich jsou přepsané přirozenější češtinou.</li>
+</ul>
 <h3>Verze 1.1</h3>
 <ul>
   <li><b>Lunární návrat.</b> Nová záložka ukáže horoskop na měsíc, od jednoho návratu Měsíce k dalšímu. V Nastavení ji můžete skrýt. <a data-topic="lunar">Více</a>.</li>
   <li><b>Výklad oblohy.</b> Obloha má nově i výklad: fázi Měsíce, znamení, kterými planety procházejí, zpětné planety a těsné aspekty dne. <a data-topic="obloha">Více</a>.</li>
   <li><b>Kolo reaguje.</b> Kliknutím na planetu, dům nebo čáru aspektu se ukáže popisek s odkazem do výkladu. Když najedete myší na řádek tabulky nebo na výklad, kolo zvýrazní, čeho se týká. <a data-topic="kolo">Více</a>.</li>
-  <li><b>Progresivní Měsíc.</b> Výklad progresí nově popisuje, ve kterém znamení a domě radixu stojí progresivní Měsíc a co to období přináší. <a data-topic="progrese">Více</a>.</li>
-  <li><b>Dnes.</b> Nová záložka u každého člověka: fáze Měsíce, znamení a dům radixu, kterým Měsíc prochází, jeho aspekty během dne s časem přesnosti a přesné tranzity rychlých planet. <a data-topic="dnes">Více</a>.</li>
-  <li><b>Planety ve znameních a domech.</b> Výklad tranzitů nově popisuje, kterým znamením a domem radixu procházejí Mars až Pluto a co to období přináší. <a data-topic="tranzity">Více</a>.</li>
   <li><b>Sbalování výkladu.</b> Kliknutím na fialový nadpis se oddíl výkladu sbalí nebo rozbalí.</li>
   <li><b>Jména ve výkladech.</b> Osobní výklady píšou jméno člověka a správně ho skloňují.</li>
   <li><b>Ověřené texty.</b> Všechny výklady prošly jazykovou úpravou a kontrolou významu podle astrologické literatury.</li>
@@ -252,7 +257,7 @@ const HELP_TOPICS = [
 <p>Výklad má čtyři části: <b>Celkový obraz</b>, <b>Planety ve znameních a domech</b>, <b>Domy a jejich vládci</b> a <b>Aspekty</b>.</p>
 <h3>Fáze Měsíce</h3>
 <p>Celkový obraz začíná fází Měsíce. Astrologie dělí měsíční cyklus na osm fází po 45°. Každá začíná přesným okamžikem a trvá dál, takže <b>fáze úplňku</b> sahá od úplňku až zhruba do 3,7 dne po něm. Proto se může lišit od kalendáře, který úplněk píše jen v jeden den.</p>
-<p>V závorce je, jak Měsíc vypadal doopravdy, například „Měsíc 3 dny po úplňku, osvětlený z 92 %, ubývá, 213° od Slunce“. Výklad se řídí astrologickou fází.</p>
+<p>V závorce je, jak Měsíc vypadal doopravdy, například „Měsíc 3 dny po úplňku, osvětlený na 92 %, ubývá, 213° od Slunce“. Výklad se řídí astrologickou fází.</p>
 <p>Pod tabulkou poloh jsou údaje, se kterými program počítal: čas, posun od UTC a souřadnice. Pokud je poloha nebo čas nejistý, přečtete si tam upozornění, viz <a data-topic="cas">Čas narození a časová pásma</a>.</p>`,
   },
   {

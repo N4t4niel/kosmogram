@@ -1,4 +1,5 @@
-﻿# Builds signed installers for x64 and ARM64 and latest.json for the updater; with -Publish creates the GitHub release.
+﻿# Builds signed installers for x64 and ARM64 and latest.json for the updater; with -Publish creates the GitHub release
+# and then deletes the build outputs (target, target-test).
 #
 #   powershell -File tools\release.ps1 -Notes "Co je nového" [-Publish]
 #
@@ -75,4 +76,13 @@ if ($Publish) {
   gh release create $tag @assets --repo $Repo --title "Kosmogram $($version -replace '\.0$','')" --notes $Notes
   if ($LASTEXITCODE) { throw "gh release create selhal" }
   Write-Host "Vydání $tag je na https://github.com/$Repo/releases/tag/$tag"
+
+  # Cargo never removes old build outputs, so they grow to tens of GB. The installers are already in dist.
+  # The release is out by now, so a locked file only gives a warning.
+  foreach ($dir in "$app\target", "$app\target-test") {
+    if (Test-Path $dir) {
+      try { Remove-Item $dir -Recurse -Force -Confirm:$false }
+      catch { Write-Warning "Složku $dir se nepodařilo celou smazat: $_" }
+    }
+  }
 }
